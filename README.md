@@ -41,3 +41,12 @@ Cite the release DOI in the paper (the exact data you described); use the concep
 ## Licence
 
 CC0 1.0. Please cite the release you used.
+
+## Identification keys
+
+Each release also archives every public identification key as PDF, in English and in Italian (`-en.pdf`, `-it.pdf`), made from the website by
+`scripts/keys-pdf.mjs` (headless Chrome opens `https://syrphidaeitaly.com/#/key/<id>?format=full&pdf=1`,
+the same layout as the key's "Print / PDF" button). The PDFs are attached to the GitHub release
+as `SoI-<version>-keys.zip`, so Zenodo archives them under the release DOI; only the list
+(`releases/<version>/keys/keys.csv`) is kept in the repository. The keys are meant to be used:
+the citation printed in each PDF asks to cite the database (and the SoI paper, once published).

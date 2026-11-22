@@ -1,3 +1,5 @@
 .release-version
 .release-skip
 node_modules/
+releases/*/keys/*.pdf
+releases/*/SoI-*-keys.zip
