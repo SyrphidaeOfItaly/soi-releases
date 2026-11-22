@@ -44,6 +44,7 @@ jobs:
         if: env.SKIP != '1'
         run: |
           npm install --no-audit --no-fund
+          npx playwright --version
           npx playwright install --with-deps chromium
           node scripts/keys-pdf.mjs "$VERSION" >> "releases/$VERSION/notes.md"
 
