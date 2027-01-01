@@ -1,0 +1,1469 @@
+id,name,authorship,rank,status,valid_name,original_combination,subfamily,genus,year
+1095290,Anasimyia,"Schiner, 1864",genus,valid,,,Eristalinae,Anasimyia,1864
+1095337,Anasimyia contracta,"Claussen & Torp, 1980",species,valid,,Anasimyia contracta,Eristalinae,Anasimyia,1980
+1095338,Anasimyia lunulata,"(Meigen, 1822)",species,valid,,Helophilus lunulata,Eristalinae,Anasimyia,1822
+1095368,Anasimyia transfuga,"(Linnaeus, 1758)",species,valid,,Musca transfuga,Eristalinae,Anasimyia,1758
+1277214,Anocheila,"Hellén, 1949",genus,invalid,Melanostoma,Cheilosia (Anocheila),Syrphinae,Melanostoma,1949
+1269433,Antiopa,"Meigen, 1800",genus,invalid,Chrysotoxum,Antiopa,Syrphinae,Chrysotoxum,1800
+1173767,Aphritis,"Latreille, 1804",genus,invalid,Microdon,Aphritis,Microdontinae,Microdon,1804
+1206950,Arctophila,"Schiner, 1860",genus,invalid,Sericomyia,Arctophila,Eristalinae,Sericomyia,1860
+1174419,Ascia,"Meigen, 1822",genus,invalid,Neoascia,Ascia,Eristalinae,Neoascia,1822
+1095371,Baccha,"Fabricius, 1805",genus,valid,,Baccha,Syrphinae,Baccha,1805
+1269082,Baccha abbreviata,"Meigen, 1822",species,invalid,Baccha elongata,Baccha abbreviata,Syrphinae,Baccha,1822
+1095372,Baccha elongata,"(Fabricius, 1775)",species,valid,,Syrphus elongata,Syrphinae,Baccha,1775
+1269134,Baccha klugii,"Meigen, 1830",species,invalid,Baccha elongata,Baccha klugii,Syrphinae,Baccha,1830
+1269135,Baccha nigricornis,"Schummel, 1841",species,invalid,Baccha elongata,Baccha nigricornis,Syrphinae,Baccha,1841
+1269129,Baccha nigripennis,"Meigen, 1822",species,invalid,Baccha elongata,Baccha nigripennis,Syrphinae,Baccha,1822
+1214852,Baccha obscuripennis,"Meigen, 1822",species,invalid,Baccha elongata,Baccha obscuripennis,Syrphinae,Baccha,1822
+1269081,Baccha perexilis,"(Harris, 1780)",species,invalid,Baccha elongata,Musca perexilis,Syrphinae,Baccha,1780
+1269130,Baccha scutellata,"Meigen, 1822",species,invalid,Baccha elongata,Baccha scutellata,Syrphinae,Baccha,1822
+1269131,Baccha sphegina,"Meigen, 1822",species,invalid,Baccha elongata,Baccha sphegina,Syrphinae,Baccha,1822
+1269132,Baccha tabida,"Meigen, 1822",species,invalid,Baccha elongata,Baccha tabida,Syrphinae,Baccha,1822
+1269133,Baccha vitripennis,"Meigen, 1822",species,invalid,Baccha elongata,Baccha vitripennis,Syrphinae,Baccha,1822
+1268906,Bacchina,"Williston, 1896",genus,invalid,Baccha,Bacchina,Syrphinae,Baccha,1896
+1095370,Bacchini,"Bigot, 1883",tribe,valid,,,Syrphinae,,1883
+1243163,Bacchiopsis,"Matsumura, 1916",genus,invalid,Doros,Bacchiopsis,Syrphinae,Doros,1916
+1171936,Beszella,"Hippa, 1968",genus,invalid,Eupeodes,Scaeva (Beszella),Syrphinae,Eupeodes,1968
+1095376,Blera,"Billberg, 1820",genus,valid,,Blera,Eristalinae,Blera,1820
+1095377,Blera fallax,"(Linnaeus, 1758)",species,valid,,Musca fallax,Eristalinae,Blera,1758
+1095696,Blerina,"Thompson, 1972",subtribe,valid,,Blera group,Eristalinae,,1972
+1242016,Brachymyia,"Williston, 1882",genus,invalid,Sphecomyia,Brachymyia,Eristalinae,Sphecomyia,1882
+1242017,Brachymyia lupina,,species,valid,,,Eristalinae,Brachymyia,
+1095449,Brachyopa,"Meigen, 1822",genus,valid,,Brachyopa,Eristalinae,Brachyopa,1822
+1235924,Brachyopa arcuata,"(Panzer, 1798)",species,invalid,Brachyopa maculipennis,Musca arcuata,Eristalinae,Brachyopa,1798
+1095450,Brachyopa bicolor,"(Fallén, 1817)",species,valid,,Rhingia bicolor,Eristalinae,Brachyopa,1817
+1095629,Brachyopa conica,"(Panzer, 1798)",species,invalid,Brachyopa panzeri,Musca conica,Eristalinae,Brachyopa,1798
+1095624,Brachyopa dorsata,"Zetterstedt, 1837",species,valid,,Brachyopa dorsata,Eristalinae,Brachyopa,1837
+1095626,Brachyopa insensilis,"Collin, 1939",species,valid,,Brachyopa insensilis,Eristalinae,Brachyopa,1939
+1095627,Brachyopa maculipennis,"Thompson, 1980",species,valid,,Brachyopa maculipennis,Eristalinae,Brachyopa,1980
+1095628,Brachyopa panzeri,"Goffe, 1945",species,valid,,Brachyopa panzeri,Eristalinae,Brachyopa,1945
+1095632,Brachyopa pilosa,"Collin, 1939",species,valid,,Brachyopa pilosa,Eristalinae,Brachyopa,1939
+1236232,Brachyopa plena,"Collin, 1939",species,valid,,Brachyopa plena,Eristalinae,Brachyopa,1939
+1095633,Brachyopa scutellaris,"Robineau-Desvoidy, 1843",species,valid,,Brachyopa scutellaris,Eristalinae,Brachyopa,1843
+1095634,Brachyopa testacea,"(Fallén, 1817)",species,valid,,Rhingia testacea,Eristalinae,Brachyopa,1817
+1095636,Brachyopa vittata,"Zetterstedt, 1843",species,valid,,Brachyopa vittata,Eristalinae,Brachyopa,1843
+1099777,Brachyopina,"Williston, 1885",subtribe,valid,,,Eristalinae,,1885
+1095417,Brachyopini,"Williston, 1885",tribe,valid,,Brachyopinae,Eristalinae,,1885
+1095728,Brachypalpoides,"Hippa, 1978",genus,valid,,Brachypalpoides,Eristalinae,Brachypalpoides,1978
+1095732,Brachypalpoides lentus,"(Meigen, 1822)",species,valid,,Xylota lentus,Eristalinae,Brachypalpoides,1822
+1095743,Brachypalpus,"Macquart, 1834",genus,valid,,Brachypalpus,Eristalinae,Brachypalpus,1834
+1095751,Brachypalpus chrysites,"Egger, 1860",species,valid,,Brachypalpus chrysites,Eristalinae,Brachypalpus,1860
+1095863,Brachypalpus laphriformis,"(Fallén, 1816)",species,valid,,Syrphus laphriformis,Eristalinae,Brachypalpus,1816
+1095865,Brachypalpus valgus,"(Panzer, 1797)",species,valid,,Syrphus valgus,Eristalinae,Brachypalpus,1797
+1096012,Caliprobola,"Rondani, 1845",genus,valid,,Caliprobola,Eristalinae,Caliprobola,1845
+1096013,Caliprobola speciosa,"(Rossi, 1790)",species,valid,,Syrphus speciosa,Eristalinae,Caliprobola,1790
+1095923,Callicera,"Panzer, 1809",genus,valid,,Callicera,Eristalinae,Callicera,1809
+1095924,Callicera aenea,"(Fabricius, 1777)",species,valid,,Bibio aenea,Eristalinae,Callicera,1777
+1095929,Callicera aurata,"(Rossi, 1790)",species,valid,,Syrphus aurata,Eristalinae,Callicera,1790
+1233820,Callicera bertolonii,"Rondani, 1857",species,invalid,Callicera fagesii,Callicera bertolonii,Eristalinae,Callicera,1857
+1095959,Callicera fagesii,"Guérin-Méneville, 1844",species,valid,,Callicera fagesii,Eristalinae,Callicera,1844
+1095960,Callicera macquarti,"Rondani, 1844",species,valid,,Callicera macquarti,Eristalinae,Callicera,1844
+1233199,Callicera panzerii,"Rondani, 1844",species,invalid,Callicera aenea,Callicera panzerii,Eristalinae,Callicera,1844
+1233821,Callicera porrii,"Rondani, 1857",species,invalid,Callicera fagesii,Callicera porrii,Eristalinae,Callicera,1857
+1233822,Callicera roseri,"Rondani, 1844",species,invalid,Callicera aurata,Callicera roseri,Eristalinae,Callicera,1844
+1095961,Callicera rufa,"Schummel, 1841",species,valid,,Callicera rufa,Eristalinae,Callicera,1841
+1095962,Callicera spinolae,"Rondani, 1844",species,valid,,Callicera spinolae,Eristalinae,Callicera,1844
+1095922,Callicerini,"Brues & Melander, 1932",tribe,valid,,Calliceratinae,Eristalinae,,1932
+1174941,Campeneura,"Rondani, 1856",genus,invalid,Orthonevra,Campeneura,Eristalinae,Orthonevra,1856
+1188935,Catabomba,"Osten-Sacken, 1877",genus,invalid,Scaeva,Catabomba,Syrphinae,Scaeva,1877
+1096051,Ceria,"Fabricius, 1794",genus,invalid,Ceriana,Ceria,Eristalinae,Ceriana,1794
+1096052,Ceriana,"Rafinesque, 1815",genus,valid,,Ceriana,Eristalinae,Ceriana,1815
+1238522,Ceriana clavicornis,,species,valid,,,Eristalinae,Ceriana,
+1096053,Ceriana conopsoides,"(Linnaeus, 1758)",species,valid,,Musca conopsoides,Eristalinae,Ceriana,1758
+1096056,Ceriana vespiformis,"(Latreille, 1804)",species,valid,,Ceria vespiformis,Eristalinae,Ceriana,1804
+1096023,Cerioidini,"Wahlgren, 1909",tribe,valid,,Cerioidinae,Eristalinae,,1909
+1096392,Chalcomyia,"Williston, 1885",genus,valid,,Chalcomyia,Eristalinae,Chalcomyia,1885
+1096391,Chalcosyrphus,"Curran, 1925",genus,valid,,Chalcomyia (Chalcosyrphus),Eristalinae,Chalcosyrphus,1925
+1096417,Chalcosyrphus (Chalcosyrphus),"Curran, 1925",subgenus,valid,,Chalcosyrphus,Eristalinae,Chalcosyrphus,1925
+1096407,Chalcosyrphus (Xylotina),"Hippa, 1978",subgenus,valid,,Chalcosyrphus (Xylotina),Eristalinae,Chalcosyrphus,1978
+1096408,Chalcosyrphus (Xylotina) nemorum,"(Fabricius, 1805)",species,valid,,Milesia nemorum,Eristalinae,Chalcosyrphus,1805
+1096410,Chalcosyrphus (Xylotodes),"Shannon, 1926",subgenus,valid,,Xylotodes,Eristalinae,Chalcosyrphus,1926
+1096412,Chalcosyrphus (Xylotodes) piger,"(Fabricius, 1794)",species,valid,,Syrphus piger,Eristalinae,Chalcosyrphus,1794
+1096402,Chalcosyrphus (Xylotomima),"Shannon, 1926",subgenus,valid,,Xylotomima,Eristalinae,Chalcosyrphus,1926
+1096405,Chalcosyrphus (Xylotomima) femoratus,"(Linnaeus, 1758)",species,valid,,Musca femoratus,Eristalinae,Chalcosyrphus,1758
+1096414,Chalcosyrphus (Xylotomima) valgus,"(Gmelin, 1790)",species,valid,,Syrphus valgus,Eristalinae,Chalcosyrphus,1790
+1096404,Chalcosyrphus (Xylotomima) vectors,,species,valid,,,Eristalinae,Chalcosyrphus,
+1242054,Chalcosyrphus atra,,species,valid,,,Eristalinae,Chalcosyrphus,
+1096522,Cheilosia,"Meigen, 1822",genus,valid,,Cheilosia,Eristalinae,Cheilosia,1822
+1523062,Cheilosia (Cartosyrphus),"Bigot, 1883",subgenus,invalid,Cheilosia (Cheilosia),Cheilosia (Cartosyrphus),Eristalinae,Cheilosia,1883
+1523069,Cheilosia (Chaetochilosia),"Enderlein, 1936",subgenus,invalid,Cheilosia (Cheilosia),Chilosia [sic] (Chaetochilosia),Eristalinae,Cheilosia,1936
+1096543,Cheilosia (Cheilosia),"Meigen, 1822",subgenus,valid,,Cheilosia,Eristalinae,Cheilosia,1822
+1096547,Cheilosia (Cheilosia) aerea,"Dufour, 1848",species,valid,,Cheilosia aerea,Eristalinae,Cheilosia,1848
+1523135,Cheilosia (Cheilosia) aestivalis,"Becker, 1894",species,invalid,Cheilosia (Cheilosia) melanura,Chilosia [sic] aestivalis,Eristalinae,Cheilosia,1894
+1096628,Cheilosia (Cheilosia) alba,"Vujic & Claussen, 2000",species,valid,,Cheilosia (Cheilosia) alba,Eristalinae,Cheilosia,2000
+1233152,Cheilosia (Cheilosia) albicheta,"Rondani, 1868",species,invalid,Cheilosia (Cheilosia) impressa,Cheilosia (Cheilosia) albicheta,Eristalinae,Cheilosia,1868
+1096635,Cheilosia (Cheilosia) albipila,"Meigen, 1838",species,valid,,Cheilosia albipila,Eristalinae,Cheilosia,1838
+1233150,Cheilosia (Cheilosia) albiseta,"Meigen, 1838",species,invalid,Cheilosia (Cheilosia) impressa,Cheilosia (Cheilosia) albiseta,Eristalinae,Cheilosia,1838
+1233151,Cheilosia (Cheilosia) albiseta,"Rondani, 1865",species,invalid,Cheilosia (Cheilosia) impressa,Cheilosia (Cheilosia) albiseta,Eristalinae,Cheilosia,1865
+1096637,Cheilosia (Cheilosia) albitarsis,"(Meigen, 1822)",species,valid,,Syrphus albitarsis,Eristalinae,Cheilosia,1822
+1221251,Cheilosia (Cheilosia) amicorum,"van der Goot, 1964",species,invalid,Cheilosia (Cheilosia) hypena,Cheilosia amicorum,Eristalinae,Cheilosia,1964
+1582833,Cheilosia (Cheilosia) atra,"Gimmerthal, 1842",species,invalid,Cheilosia (Cheilosia) pagana,Cheilosia atra,Eristalinae,Cheilosia,1842
+1540653,Cheilosia (Cheilosia) aurata,"(Fabricius, 1805)",species,invalid,Cheilosia (Cheilosia) canicularis,Eristalis aurata,Eristalinae,Cheilosia,1805
+1540656,Cheilosia (Cheilosia) auripila,"Meigen, 1838",species,invalid,Cheilosia (Cheilosia) canicularis,Cheilosia auripila,Eristalinae,Cheilosia,1838
+1096937,Cheilosia (Cheilosia) balkana,"Vujic, 1994",species,valid,,,Eristalinae,Cheilosia,1994
+1097140,Cheilosia (Cheilosia) barbata,"Loew, 1857",species,valid,,Cheilosia barbata,Eristalinae,Cheilosia,1857
+1097142,Cheilosia (Cheilosia) bergenstammi,"Becker, 1894",species,valid,,Chilosia [sic] bergenstammi,Eristalinae,Cheilosia,1894
+1097156,Cheilosia (Cheilosia) bracusi,"Vujic & Claussen, 1994",species,valid,,Cheilosia bracusi,Eristalinae,Cheilosia,1994
+1097158,Cheilosia (Cheilosia) brunnipennis,"Becker, 1894",species,valid,,Chilosia [sic] brunnipennis,Eristalinae,Cheilosia,1894
+1097164,Cheilosia (Cheilosia) canicularis,"(Panzer, 1801)",species,valid,,Syrphus canicularis,Eristalinae,Cheilosia,1801
+1097167,Cheilosia (Cheilosia) carbonaria,"Egger, 1860",species,valid,,Cheilosia carbonaria,Eristalinae,Cheilosia,1860
+1097253,Cheilosia (Cheilosia) chloris,"(Meigen, 1822)",species,valid,,Syrphus chloris,Eristalinae,Cheilosia,1822
+1097747,Cheilosia (Cheilosia) chlorus [sic],"Meigen, 1822",species,unavailable,Cheilosia (Cheilosia) chloris,Syrphus chlorus [sic],Eristalinae,Cheilosia,1822
+1541012,Cheilosia (Cheilosia) coracina,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Cheilosia) cynocephala,Eristalis coracina,Eristalinae,Cheilosia,1843
+1097653,Cheilosia (Cheilosia) cynocephala,"Loew, 1840",species,valid,,Cheilosia cynocephala,Eristalinae,Cheilosia,1840
+1540674,Cheilosia (Cheilosia) dilutior,"Strobl, 1897",species,invalid,Cheilosia (Cheilosia) canicularis,Chilosia [sic] canicularis var. dilutior,Eristalinae,Cheilosia,1897
+1550771,Cheilosia (Cheilosia) dimidiata,"(Zetterstedt, 1849)",species,invalid,Cheilosia (Cheilosia) fraterna,Eristalis dimidiata,Eristalinae,Cheilosia,1849
+1221261,Cheilosia (Cheilosia) erythrostoma,"Rondani, 1868",species,invalid,Cheilosia (Cheilosia) aerea,Cheilosia erythrostoma,Eristalinae,Cheilosia,1868
+1224828,Cheilosia (Cheilosia) erytrocheila,"Rondani, 1868",species,invalid,Cheilosia (Cheilosia) barbata,Cheilosia erytrocheila,Eristalinae,Cheilosia,1868
+1540937,Cheilosia (Cheilosia) flavicornis,"(Fabricius, 1781)",species,invalid,Cheilosia (Cheilosia) chloris,Syrphus flavicornis,Eristalinae,Cheilosia,1781
+1524254,Cheilosia (Cheilosia) flavimana,"Meigen, 1838",species,invalid,Cheilosia (Cheilosia) albitarsis,,Eristalinae,Cheilosia,1838
+1096544,Cheilosia (Cheilosia) flavipes,"(Panzer, 1797)",species,valid,,Syrphus flavipes,Eristalinae,Cheilosia,1797
+1582839,Cheilosia (Cheilosia) floccosa,"Verrall, 1901",species,invalid,Cheilosia (Cheilosia) pagana,Chilosia [sic] pulchripes var. floccosa,Eristalinae,Cheilosia,1901
+1097874,Cheilosia (Cheilosia) fraterna,"(Meigen, 1830)",species,valid,,Syrphus fraternus,Eristalinae,Cheilosia,1830
+1097884,Cheilosia (Cheilosia) frontalis,"Loew, 1857",species,valid,,Cheilosia frontalis,Eristalinae,Cheilosia,1857
+1580896,Cheilosia (Cheilosia) funeralis,"(Meigen, 1822)",species,invalid,Cheilosia (Cheilosia) mutabilis,Syrphus funeralis,Eristalinae,Cheilosia,1822
+1224829,Cheilosia (Cheilosia) gemina,"Becker, 1894",species,invalid,Cheilosia (Cheilosia) aerea,Chilosia [sic] gemina,Eristalinae,Cheilosia,1894
+1580822,Cheilosia (Cheilosia) geniculata,"Strobl, 1909",species,invalid,Cheilosia (Cheilosia) impressa,Chilosia [sic] impressa var. geniculata,Eristalinae,Cheilosia,1909
+1097891,Cheilosia (Cheilosia) gigantea,"(Zetterstedt, 1838)",species,valid,,Eristalis gigantea,Eristalinae,Cheilosia,1838
+1550770,Cheilosia (Cheilosia) gilvipes,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Cheilosia) flavipes,Eristalis gilvipes,Eristalinae,Cheilosia,1843
+1224851,Cheilosia (Cheilosia) glirina,"Rondani, 1857",species,invalid,Cheilosia (Cheilosia) proxima,Cheilosia glirina,Eristalinae,Cheilosia,1857
+1097907,Cheilosia (Cheilosia) griseiventris,"Loew, 1857",species,valid,,Cheilosia griseiventris,Eristalinae,Cheilosia,1857
+1097916,Cheilosia (Cheilosia) grossa,"(Fallén, 1817)",species,valid,,Eristalis grossa,Eristalinae,Cheilosia,1817
+1098323,Cheilosia (Cheilosia) himantopus,"(Panzer, 1797)",species,valid,,Syrphus himantopus,Eristalinae,Cheilosia,1797
+1098326,Cheilosia (Cheilosia) hypena,"Becker, 1894",species,valid,,Chilosia [sic] hypena,Eristalinae,Cheilosia,1894
+1098333,Cheilosia (Cheilosia) impressa,"Loew, 1840",species,valid,,Cheilosia impressa,Eristalinae,Cheilosia,1840
+1540676,Cheilosia (Cheilosia) innominata,"Becker, 1907",species,invalid,Cheilosia (Cheilosia) canicularis,Chilosia [sic] canicularis var. innominata,Eristalinae,Cheilosia,1907
+1524255,Cheilosia (Cheilosia) innupta,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Cheilosia) albitarsis,Eristalis innupta,Eristalinae,Cheilosia,1843
+1580846,Cheilosia (Cheilosia) kusunaii,"Matsumura, 1911",species,invalid,Cheilosia (Cheilosia) impressa,Cheilosia kusunaii,Eristalinae,Cheilosia,1911
+1098450,Cheilosia (Cheilosia) latifrons,"(Zetterstedt, 1843)",species,valid,,Eristalis latifrons,Eristalinae,Cheilosia,1843
+1098454,Cheilosia (Cheilosia) lenis,"Becker, 1894",species,valid,,Chilosia [sic] lenis,Eristalinae,Cheilosia,1894
+1540941,Cheilosia (Cheilosia) limbata,"Macquart, 1829",species,invalid,Cheilosia (Cheilosia) chloris,Cheilosia (Cheilosia) limbata,Eristalinae,Cheilosia,1829
+1580901,Cheilosia (Cheilosia) linearis,"(Roser, 1840)",species,invalid,Cheilosia (Cheilosia) mutabilis,Syrphus linearis,Eristalinae,Cheilosia,1840
+1582835,Cheilosia (Cheilosia) maculicornis,"(Bonsdorff, 1861)",species,invalid,Cheilosia (Cheilosia) pagana,Eristalis maculicornis,Eristalinae,Cheilosia,1861
+1582836,Cheilosia (Cheilosia) magnicornis,"(Bonsdorff, 1861)",species,invalid,Cheilosia (Cheilosia) pagana,Eristalis magnicornis,Eristalinae,Cheilosia,1861
+1098598,Cheilosia (Cheilosia) melanopa,"(Zetterstedt, 1843)",species,valid,,Eristalis melanopa,Eristalinae,Cheilosia,1843
+1098602,Cheilosia (Cheilosia) melanura,"Becker, 1889",species,valid,,Chilosia [sic] melanura,Eristalinae,Cheilosia,1889
+1540678,Cheilosia (Cheilosia) montium,"Szilády, 1938",species,invalid,Cheilosia (Cheilosia) canicularis,Chilosia [sic] canicularis var. montium,Eristalinae,Cheilosia,1938
+1098620,Cheilosia (Cheilosia) mutabilis,"(Fallén, 1817)",species,valid,,Eristalis mutabilis,Eristalinae,Cheilosia,1817
+1098946,Cheilosia (Cheilosia) nebulosa,"Verrall, 1871",species,valid,,Chilosia [sic] nebulosa,Eristalinae,Cheilosia,1871
+1582838,Cheilosia (Cheilosia) nigropilosa,"Strobl, 1898",species,invalid,Cheilosia (Cheilosia) pagana,Chilosia [sic] pulchripes var. nigropilosa,Eristalinae,Cheilosia,1898
+1540659,Cheilosia (Cheilosia) nowickii,"Loew, 1870",species,invalid,Cheilosia (Cheilosia) canicularis,Chilosia [sic] nowickii,Eristalinae,Cheilosia,1870
+1580816,Cheilosia (Cheilosia) olivacea,"(Zetterstedt, 1838)",species,invalid,Cheilosia (Cheilosia) gigantea,Eristalis olivacea,Eristalinae,Cheilosia,1838
+1098956,Cheilosia (Cheilosia) pagana,"(Meigen, 1822)",species,valid,,Syrphus paganus,Eristalinae,Cheilosia,1822
+1099233,Cheilosia (Cheilosia) pedestris,"Becker, 1894",species,valid,,Chilosia [sic] pedestris,Eristalinae,Cheilosia,1894
+1580900,Cheilosia (Cheilosia) placida,"Meigen, 1838",species,invalid,Cheilosia (Cheilosia) mutabilis,Cheilosia (Cheilosia) placida,Eristalinae,Cheilosia,1838
+1233107,Cheilosia (Cheilosia) praecox,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Cheilosia) urbanus,Eristalis praecox,Eristalinae,Cheilosia,1843
+1580898,Cheilosia (Cheilosia) pratensis,"(Meigen, 1822)",species,invalid,Cheilosia (Cheilosia) mutabilis,Syrphus pratensis,Eristalinae,Cheilosia,1822
+1099245,Cheilosia (Cheilosia) proxima,"(Zetterstedt, 1843)",species,valid,,Eristalis proxima,Eristalinae,Cheilosia,1843
+1099250,Cheilosia (Cheilosia) psilophthalma,"Becker, 1894",species,valid,,Chilosia [sic] psilophthalma,Eristalinae,Cheilosia,1894
+1582834,Cheilosia (Cheilosia) pulchripes,"Loew, 1857",species,invalid,Cheilosia (Cheilosia) pagana,Cheilosia (Cheilosia) pulchripes,Eristalinae,Cheilosia,1857
+1224856,Cheilosia (Cheilosia) pusilla,"Rondani, 1857",species,invalid,Cheilosia (Cheilosia) mutabilis,Cheilosia pusilla,Eristalinae,Cheilosia,1857
+1099349,Cheilosia (Cheilosia) ranunculi,"Doczkal, 2000",species,valid,,Cheilosia ranunculi,Eristalinae,Cheilosia,2000
+1099351,Cheilosia (Cheilosia) rhynchops,"Egger, 1860",species,valid,,Cheilosia rhynchops,Eristalinae,Cheilosia,1860
+1541016,Cheilosia (Cheilosia) rostrata,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Cheilosia) cynocephala,Eristalis rostrata,Eristalinae,Cheilosia,1843
+1224864,Cheilosia (Cheilosia) subalpina,"Rondani, 1857",species,invalid,Cheilosia (Cheilosia) pagana,Cheilosia subalpina,Eristalinae,Cheilosia,1857
+1099526,Cheilosia (Cheilosia) urbanus,"(Meigen, 1822)",species,valid,,Syrphus urbanus,Eristalinae,Cheilosia,1822
+1099532,Cheilosia (Cheilosia) variabilis,"(Panzer, 1798)",species,valid,,Syrphus variabilis,Eristalinae,Cheilosia,1798
+1099535,Cheilosia (Cheilosia) velutina,"Loew, 1840",species,valid,,Cheilosia velutina,Eristalinae,Cheilosia,1840
+1099765,Cheilosia (Cheilosia) vernalis,"(Fallén, 1817)",species,valid,,Eristalis vernalis,Eristalinae,Cheilosia,1817
+1524253,Cheilosia (Cheilosia) vidua,"(Meigen, 1822)",species,invalid,Cheilosia (Cheilosia) albitarsis,Syrphus vidua,Eristalinae,Cheilosia,1822
+1099772,Cheilosia (Cheilosia) vujici,"Claussen & Doczkal, 1998",species,valid,,Cheilosia vujici,Eristalinae,Cheilosia,1998
+1099774,Cheilosia (Cheilosia) vulpina,"(Meigen, 1822)",species,valid,,Syrphus vulpina,Eristalinae,Cheilosia,1822
+1540679,Cheilosia (Cheilosia) zonata,"Szilády, 1938",species,invalid,Cheilosia (Cheilosia) canicularis,Chilosia [sic] canicularis var. zonata,Eristalinae,Cheilosia,1938
+1097151,Cheilosia (Chilosia [sic]),"Agassiz, 1846",subgenus,invalid,Cheilosia (Cheilosia),Chilosia [sic],Eristalinae,Cheilosia,1846
+1098380,Cheilosia (Convocheila),"Barkalov, 2002",subgenus,valid,,Cheilosia (Convocheila),Eristalinae,Cheilosia,2002
+1580858,Cheilosia (Convocheila) albibarbis,"(Bigot, 1884)",species,invalid,Cheilosia (Convocheila) laticornis,Cartosyrphus albibarbis,Eristalinae,Cheilosia,1884
+1098381,Cheilosia (Convocheila) cumanica,,species,valid,,,Eristalinae,Cheilosia,
+1580881,Cheilosia (Convocheila) hirtiventris,"(Bigot, 1884)",species,invalid,Cheilosia (Convocheila) laticornis,Cartosyrphus hirtiventris,Eristalinae,Cheilosia,1884
+1098382,Cheilosia (Convocheila) laticornis,"Rondani, 1857",species,valid,,Cheilosia laticornis,Eristalinae,Cheilosia,1857
+1224836,Cheilosia (Convocheila) latifacies,"Loew, 1857",species,invalid,Cheilosia (Convocheila) laticornis,Cheilosia latifacies,Eristalinae,Cheilosia,1857
+1580879,Cheilosia (Convocheila) nigrociliata,"Strobl, 1909",species,invalid,Cheilosia (Convocheila) laticornis,Chilosia [sic] latifacies var. nigrociliata,Eristalinae,Cheilosia,1909
+1224838,Cheilosia (Convocheila) superciliata,"Rondani, 1868",species,invalid,Cheilosia (Convocheila) laticornis,Cheilosia superciliata,Eristalinae,Cheilosia,1868
+1523071,Cheilosia (Dasychilosia),"Enderlein, 1936",subgenus,invalid,Cheilosia (Cheilosia),Chilosia [sic] (Dasychilosia),Eristalinae,Cheilosia,1936
+1098566,Cheilosia (Eucartosyrphus),"Barkalov, 2002",subgenus,valid,,Cheilosia (Eucartosyrphus),Eristalinae,Cheilosia,2002
+1580888,Cheilosia (Eucartosyrphus) geniculata,"(Zetterstedt, 1855)",species,invalid,Cheilosia (Eucartosyrphus) longula,Eristalis geniculata,Eristalinae,Cheilosia,1855
+1098568,Cheilosia (Eucartosyrphus) longula,"(Zetterstedt, 1838)",species,valid,,Eristalis longulus,Eristalinae,Cheilosia,1838
+1580892,Cheilosia (Eucartosyrphus) plumulifera,"Loew, 1857",species,invalid,Cheilosia (Eucartosyrphus) longula,Cheilosia plumulifera,Eristalinae,Cheilosia,1857
+1099439,Cheilosia (Eucartosyrphus) ruffipes,"(Preyssler, 1793)",species,valid,,Syrphus ruffipes,Eristalinae,Cheilosia,1793
+1099446,Cheilosia (Eucartosyrphus) scutellata,"(Fallén, 1817)",species,valid,,Eristalis scutellata,Eristalinae,Cheilosia,1817
+1233128,Cheilosia (Eucartosyrphus) soror,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Eucartosyrphus) ruffipes,Eristalis soror,Eristalinae,Cheilosia,1843
+1098328,Cheilosia (Floccocheila),"Barkalov, 2002",subgenus,valid,,Cheilosia (Floccocheila),Eristalinae,Cheilosia,2002
+1098329,Cheilosia (Floccocheila) illustrata,"(Harris, 1780)",species,valid,,Musca illustrata,Eristalinae,Cheilosia,1780
+1580820,Cheilosia (Floccocheila) rupestris,"(Panzer, 1798)",species,invalid,Cheilosia (Floccocheila) illustrata,Syrphus rupestris,Eristalinae,Cheilosia,1798
+1097259,Cheilosia (Montanocheila),"Barkalov, 2002",subgenus,valid,,Cheilosia (Montanocheila),Eristalinae,Cheilosia,2002
+1097260,Cheilosia (Montanocheila) alpina,"(Zetterstedt, 1838)",species,valid,,Eristalis alpina,Eristalinae,Cheilosia,1838
+1540950,Cheilosia (Montanocheila) chrysocomoides,"Strobl, 1910",species,invalid,Cheilosia (Montanocheila) chrysocomus,Chilosia [sic] chrysocomoides,Eristalinae,Cheilosia,1910
+1097261,Cheilosia (Montanocheila) chrysocomus,"(Meigen, 1822)",species,valid,,Syrphus chrysocomus,Eristalinae,Cheilosia,1822
+1098613,Cheilosia (Montanocheila) montana,"Egger, 1860",species,valid,,Cheilosia montana,Eristalinae,Cheilosia,1860
+1540945,Cheilosia (Montanocheila) phantoma,"(Zetterstedt, 1838)",species,invalid,Cheilosia (Montanocheila) chrysocomus,Eristalis phantoma,Eristalinae,Cheilosia,1838
+1099239,Cheilosia (Montanocheila) pictipennis,"Egger, 1860",species,valid,,Cheilosia pictipennis,Eristalinae,Cheilosia,1860
+1099459,Cheilosia (Montanocheila) subpictipennis,"Claussen, 1998",species,valid,,Cheilosia subpictipennis,Eristalinae,Cheilosia,1998
+1098615,Cheilosia (Neocheilosia),"Barkalov, 1983",subgenus,valid,,Neocheilosia,Eristalinae,Cheilosia,1983
+1580893,Cheilosia (Neocheilosia) luteicornis,"(Zetterstedt, 1838)",species,invalid,Cheilosia (Neocheilosia) morio,Eristalis luteicornis,Eristalinae,Cheilosia,1838
+1098617,Cheilosia (Neocheilosia) morio,"(Zetterstedt, 1838)",species,valid,,Eristalis morio,Eristalinae,Cheilosia,1838
+1523075,Cheilosia (Neocheilosia) scanica,,species,valid,,,Eristalinae,Cheilosia,
+1098336,Cheilosia (Nigrocheilosia),"Shatalkin, 1975",subgenus,invalid,Cheilosia (Taeniochilosia),Cheilosia (Nigrocheilosia),Eristalinae,Cheilosia,1975
+1099451,Cheilosia (Pollinocheila),"Barkalov, 2002",subgenus,valid,,Cheilosia (Pollinocheila),Eristalinae,Cheilosia,2002
+1099453,Cheilosia (Pollinocheila) fasciata,"Schiner & Egger, 1853",species,valid,,Cheilosia fasciata,Eristalinae,Cheilosia,1853
+1099454,Cheilosia (Pollinocheila) semifasciata,"Becker, 1894",species,valid,,Chilosia [sic] semifasciata,Eristalinae,Cheilosia,1894
+1523066,Cheilosia (Stenocheilosia),"Matsumura, 1916",subgenus,invalid,Cheilosia (Cheilosia),Cheilosia (Stenocheilosia),Eristalinae,Cheilosia,1916
+1523067,Cheilosia (Stenocheilosia) isshikii,,species,valid,,,Eristalinae,Cheilosia,
+1096617,Cheilosia (Taeniochilosia),"Oldenberg, 1916",subgenus,valid,,Cheilosia (Taeniochilosia),Eristalinae,Cheilosia,1916
+1096625,Cheilosia (Taeniochilosia) ahenea,"(Roser, 1840)",species,valid,,Syrphus ahenea,Eristalinae,Cheilosia,1840
+1096641,Cheilosia (Taeniochilosia) alpestris,"Becker, 1894",species,valid,,Chilosia [sic] alpestris,Eristalinae,Cheilosia,1894
+1096648,Cheilosia (Taeniochilosia) antiqua,"(Meigen, 1822)",species,valid,,Syrphus antiqua,Eristalinae,Cheilosia,1822
+1522925,Cheilosia (Taeniochilosia) aristata,"Barkalov & Stahls, 1997",species,valid,,Cheilosia (Nigrocheilosia) aristata,Eristalinae,Cheilosia,1997
+1096618,Cheilosia (Taeniochilosia) atriseta,"Oldenberg, 1916",species,valid,,Chilosia [sic] atriseta,Eristalinae,Cheilosia,1916
+1097161,Cheilosia (Taeniochilosia) caerulescens,"(Meigen, 1822)",species,valid,,Syrphus caerulescens,Eristalinae,Cheilosia,1822
+1580907,Cheilosia (Taeniochilosia) castaneiventris,"(Bigot, 1884)",species,invalid,Cheilosia (Taeniochilosia) nigripes,Cartosyrphus castaneiventris,Eristalinae,Cheilosia,1884
+1097526,Cheilosia (Taeniochilosia) clausseni,"Barkalov & Stahls, 1997",species,valid,,Cheilosia (Nigrocheilosia) clausseni,Eristalinae,Cheilosia,1997
+1097528,Cheilosia (Taeniochilosia) crassiseta,"Loew, 1859",species,valid,,Cheilosia crassiseta,Eristalinae,Cheilosia,1859
+1097655,Cheilosia (Taeniochilosia) derasa,"Loew, 1857",species,valid,,Cheilosia derasa,Eristalinae,Cheilosia,1857
+1097657,Cheilosia (Taeniochilosia) faucis,"Becker, 1894",species,valid,,Chilosia [sic] faucis,Eristalinae,Cheilosia,1894
+1097886,Cheilosia (Taeniochilosia) gagatea,"Loew, 1857",species,valid,,Cheilosia gagatea,Eristalinae,Cheilosia,1857
+1097911,Cheilosia (Taeniochilosia) grisella,"Becker, 1894",species,valid,,Chilosia [sic] grisella,Eristalinae,Cheilosia,1894
+1097925,Cheilosia (Taeniochilosia) hercyniae,"Loew, 1857",species,valid,,Cheilosia hercyniae,Eristalinae,Cheilosia,1857
+1098335,Cheilosia (Taeniochilosia) impudens,"Becker, 1894",species,valid,,Chilosia [sic] impudens,Eristalinae,Cheilosia,1894
+1098364,Cheilosia (Taeniochilosia) insignis,"Loew, 1857",species,valid,,Cheilosia insignis,Eristalinae,Cheilosia,1857
+1098372,Cheilosia (Taeniochilosia) laevis,"Becker, 1894",species,invalid,Cheilosia (Taeniochilosia) laeviseta,Cheilosia laevis,Eristalinae,Cheilosia,1894
+1098374,Cheilosia (Taeniochilosia) laevis,"Bigot, 1884",species,valid,,Cheilosia laevis,Eristalinae,Cheilosia,1884
+1098826,Cheilosia (Taeniochilosia) laevis,"Becker, 1894",species,unavailable,Cheilosia (Taeniochilosia) laeviseta,Chilosia [sic] laevis,Eristalinae,Cheilosia,1894
+1098368,Cheilosia (Taeniochilosia) laeviseta,"Claussen, 1987",species,valid,,Cheilosia laeviseta,Eristalinae,Cheilosia,1987
+1098376,Cheilosia (Taeniochilosia) laeviventris,"Loew, 1857",species,valid,,Cheilosia laeviventris,Eristalinae,Cheilosia,1857
+1098557,Cheilosia (Taeniochilosia) loewi,"Becker, 1894",species,valid,,Chilosia [sic] loewi,Eristalinae,Cheilosia,1894
+1580905,Cheilosia (Taeniochilosia) lugubris,"(Zetterstedt, 1838)",species,invalid,Cheilosia (Taeniochilosia) nigripes,Eristalis lugubris,Eristalinae,Cheilosia,1838
+1098585,Cheilosia (Taeniochilosia) marginata,"Becker, 1894",species,valid,,Chilosia [sic] marginata,Eristalinae,Cheilosia,1894
+1221258,Cheilosia (Taeniochilosia) meridionalis,"van der Goot, 1969",species,invalid,Cheilosia (Taeniochilosia) crassiseta,Cheilosia crassiseta meridionalis,Eristalinae,Cheilosia,1969
+1580908,Cheilosia (Taeniochilosia) minuta,"Hellén, 1914",species,invalid,Cheilosia (Taeniochilosia) nigripes,Chilosia [sic] tropicus var. minuta,Eristalinae,Cheilosia,1914
+1098948,Cheilosia (Taeniochilosia) nigripes,"(Meigen, 1822)",species,valid,,Syrphus nigripes,Eristalinae,Cheilosia,1822
+1098952,Cheilosia (Taeniochilosia) nivalis,"Becker, 1894",species,valid,,Chilosia [sic] nivalis,Eristalinae,Cheilosia,1894
+1099229,Cheilosia (Taeniochilosia) pedemontana,"Rondani, 1857",species,valid,,Cheilosia pedemontana,Eristalinae,Cheilosia,1857
+1099235,Cheilosia (Taeniochilosia) personata,"Loew, 1857",species,valid,,Cheilosia personata,Eristalinae,Cheilosia,1857
+1099241,Cheilosia (Taeniochilosia) pilifer,"Becker, 1894",species,valid,,Chilosia [sic] pilifer,Eristalinae,Cheilosia,1894
+1098340,Cheilosia (Taeniochilosia) pubera,"(Zetterstedt, 1838)",species,valid,,Eristalis pubera,Eristalinae,Cheilosia,1838
+1099441,Cheilosia (Taeniochilosia) sahlbergi,"Becker, 1894",species,valid,,Chilosia [sic] sahlbergi,Eristalinae,Cheilosia,1894
+1580906,Cheilosia (Taeniochilosia) schmidtii,"(Zetterstedt, 1843)",species,invalid,Cheilosia (Taeniochilosia) nigripes,Eristalis schmidtii,Eristalinae,Cheilosia,1843
+1540629,Cheilosia (Taeniochilosia) signata,"Egger, 1860",species,invalid,Cheilosia (Taeniochilosia) caerulescens,Cheilosia signata,Eristalinae,Cheilosia,1860
+1524257,Cheilosia (Taeniochilosia) sparsa,"Loew, 1857",species,invalid,Cheilosia (Taeniochilosia) antiqua,Cheilosia sparsa,Eristalinae,Cheilosia,1857
+1099462,Cheilosia (Taeniochilosia) tonsa,"Sack, 1938",species,valid,,Chilosia [sic] tonsa,Eristalinae,Cheilosia,1938
+1580903,Cheilosia (Taeniochilosia) tropica,"(Meigen, 1822)",species,invalid,Cheilosia (Taeniochilosia) nigripes,Syrphus tropicus,Eristalinae,Cheilosia,1822
+1099529,Cheilosia (Taeniochilosia) vangaveri,"Timon-David, 1937",species,valid,,Chilosia [sic] vangaveri,Eristalinae,Cheilosia,1937
+1099763,Cheilosia (Taeniochilosia) venosa,"Loew, 1857",species,valid,,Cheilosia venosa,Eristalinae,Cheilosia,1857
+1099767,Cheilosia (Taeniochilosia) vicina,"(Zetterstedt, 1849)",species,valid,,Eristalis vicina,Eristalinae,Cheilosia,1849
+1523133,Cheilosia aestivalis,"Strobl, 1893",species,valid,,Chilosia [sic] aestivalis,Eristalinae,Cheilosia,1893
+1221253,Cheilosia baldensis,"Marcuzzi, 1941",species,valid,,Chilosia [sic] baldensis,Eristalinae,Cheilosia,1941
+1221255,Cheilosia brachiptera,"Palma, 1864",species,valid,,Cheilosia brachiptera,Eristalinae,Cheilosia,1864
+1540603,Cheilosia braueri,"Becker, 1894",species,valid,,Chilosia [sic] braueri,Eristalinae,Cheilosia,1894
+1540618,Cheilosia chalybeata,"(Meigen, 1822)",species,invalid,Cheilosia (Taeniochilosia) caerulescens,Syrphus chalybeata,Eristalinae,Cheilosia,1822
+1224827,Cheilosia erythrocheila [sic],"Rondani, 1868",species,unavailable,Cheilosia (Cheilosia) barbata,Cheilosia erythrocheila [sic],Eristalinae,Cheilosia,
+1550774,Cheilosia flaviceps,"Szilády, 1938",species,invalid,Cheilosia (Cheilosia) frontalis,Cheilosia flaviceps,Eristalinae,Cheilosia,1938
+1540586,Cheilosia geniculata,"(Roser, 1840)",species,invalid,Cheilosia (Cheilosia) barbata,Syrphus geniculata,Eristalinae,Cheilosia,1840
+1224832,Cheilosia honesta,"Rondani, 1868",species,invalid,Cheilosia (Cheilosia) barbata,Cheilosia honesta,Eristalinae,Cheilosia,1868
+1580818,Cheilosia lasiopa,"Kowarz, 1885",species,valid,,Chilosia [sic] lasiopa,Eristalinae,Cheilosia,1885
+1550773,Cheilosia rufitibia,"Egger, 1860",species,invalid,Cheilosia (Cheilosia) fraterna,Cheilosia rufitibia,Eristalinae,Cheilosia,1860
+1233109,Cheilosia ruralis,"(Meigen, 1822)",species,invalid,Cheilosia (Cheilosia) mutabilis,Syrphus ruralis,Eristalinae,Cheilosia,1822
+1233131,Cheilosia schineri,"Egger, 1860",species,valid,,Cheilosia schineri,Eristalinae,Cheilosia,1860
+1099456,Cheilosia siciliana,"Becker, 1894",species,valid,,Chilosia [sic] siciliana,Eristalinae,Cheilosia,1894
+1233142,Cheilosia testacicornis,"Rondani, 1857",species,unavailable,Cheilosia testacicornis,Cheilosia testacicornis,Eristalinae,Cheilosia,1857
+1233148,Cheilosia violaceozonata,"Palma, 1864",species,valid,,Cheilosia violaceozonata,Eristalinae,Cheilosia,1864
+1540592,Cheilosia vulnerata,"(Panzer, 1798)",species,valid,,Syrphus vulnerata,Eristalinae,Cheilosia,1798
+1096420,Cheilosiina,"Williston, 1885",subtribe,valid,,,Eristalinae,,1885
+1169762,Chrysochlamys,"Rondani, 1856",genus,unavailable,Chrysochlamys,Chrysochlamys,Eristalinae,Chrysochlamys,1856
+1169754,Chrysoclamis,"Walker, 1851",genus,invalid,Ferdinandea,Chrysoclamis,Eristalinae,Ferdinandea,1851
+1169662,Chrysoclamys [sic],"Rondani, 1856",genus,invalid,Ferdinandea,Chrysoclamys [sic],Eristalinae,Ferdinandea,1856
+1099778,Chrysogaster,"Meigen, 1803",genus,valid,,Chrysogaster,Eristalinae,Chrysogaster,1803
+1099780,Chrysogaster basalis,"Loew, 1857",species,valid,,Chrysogaster basalis,Eristalinae,Chrysogaster,1857
+1099779,Chrysogaster cemiteriorum,"(Linnaeus, 1758)",species,valid,,Musca cemiteriorum,Eristalinae,Chrysogaster,1758
+1099848,Chrysogaster chalybeata,"Meigen, 1822",species,invalid,Chrysogaster cemiteriorum,Chrysogaster chalybeata,Eristalinae,Chrysogaster,1822
+1099847,Chrysogaster coemiteriorum [sic],"(Linnaeus, 1767)",species,invalid,Chrysogaster cemiteriorum,Musca coemiteriorum [sic],Eristalinae,Chrysogaster,1767
+1099846,Chrysogaster cremiteriorum [sic],"(Linnaeus, 1761)",species,invalid,Chrysogaster cemiteriorum,Musca cremiteriorum [sic],Eristalinae,Chrysogaster,1761
+1236289,Chrysogaster macquarti,"Loew, 1843",species,invalid,Melanogaster aerosa,Chrysogaster macquarti,Eristalinae,Melanogaster,1843
+1099969,Chrysogaster solstitialis,"(Fallén, 1817)",species,valid,,Eristalis solstitialis,Eristalinae,Chrysogaster,1817
+1099971,Chrysotoxum,"Meigen, 1803",genus,valid,,Chrysotoxum,Syrphinae,Chrysotoxum,1803
+1272161,Chrysotoxum affine,"Giglio-Tos, 1890",species,invalid,Chrysotoxum lessonae,Chrysotoxum lessonae var. affine,Syrphinae,Chrysotoxum,1890
+1269470,Chrysotoxum albopilosum,"Strobl, 1893",species,invalid,Chrysotoxum fasciolatum,Chrysotoxum fasciolatum var. albopilosum,Syrphinae,Chrysotoxum,1893
+1214854,Chrysotoxum alpinum,"Rondani, 1865",species,invalid,Chrysotoxum arcuatum,Crysotoxum [sic] alpinum,Syrphinae,Chrysotoxum,1865
+1269443,Chrysotoxum angustifasciatum,"Mik, 1897",species,invalid,Chrysotoxum arcuatum,Chrysotoxum arcuatum var. angustifasciatum,Syrphinae,Chrysotoxum,1897
+1270446,Chrysotoxum annulatum,"Loew, 1840",species,invalid,Chrysotoxum festivum,Chrysotoxum arcuatum var. annulatum,Syrphinae,Chrysotoxum,1840
+1099972,Chrysotoxum arcuatum,"(Linnaeus, 1758)",species,valid,,Musca arcuatum,Syrphinae,Chrysotoxum,1758
+1100118,Chrysotoxum bicinctum,"(Linnaeus, 1758)",species,valid,,Musca bicincta,Syrphinae,Chrysotoxum,1758
+1214881,Chrysotoxum bigoti,"Giglio-Tos, 1890",species,invalid,Chrysotoxum elegans,Chrysotoxum bigoti,Syrphinae,Chrysotoxum,1890
+1233384,Chrysotoxum biguttatum,"Matsumura, 1911",species,valid,,Chrysotoxum biguttatum,Syrphinae,Chrysotoxum,1911
+1269952,Chrysotoxum bipunctatum,"(Müller, 1776)",species,invalid,Chrysotoxum festivum,Musca bipunctatum,Syrphinae,Chrysotoxum,1776
+1269447,Chrysotoxum callosum,"(Harris, 1776)",species,invalid,Chrysotoxum bicinctum,Musca callosum,Syrphinae,Chrysotoxum,1776
+1100131,Chrysotoxum cautum,"(Harris, 1778)",species,valid,,Musca cautum,Syrphinae,Chrysotoxum,1778
+1214887,Chrysotoxum chrysopolita,"Rondani, 1845",species,invalid,Chrysotoxum octomaculatum,Chrysotoxum chrysopolita,Syrphinae,Chrysotoxum,1845
+1100133,Chrysotoxum cisalpinum,"Rondani, 1845",species,valid,,Chrysotoxum cisalpinum,Syrphinae,Chrysotoxum,1845
+1214890,Chrysotoxum collinum,"Rondani, 1857",species,invalid,Chrysotoxum vernale,Chrysotoxum collinum,Syrphinae,Chrysotoxum,1857
+1233385,Chrysotoxum coloradense,"Greene, 1918",species,valid,,Chrysotoxum coloradense,Syrphinae,Chrysotoxum,1918
+1233386,Chrysotoxum continum,"Bezzi, 1915",species,valid,,Chrysotoxum continum,Syrphinae,Chrysotoxum,1915
+1233387,Chrysotoxum coreanum,"Shiraki, 1930",species,valid,,Chrysotoxum coreanum,Syrphinae,Chrysotoxum,1930
+1269468,Chrysotoxum costale,"Wiedemann, 1822",species,invalid,Chrysotoxum fasciolatum,Chrysotoxum costale,Syrphinae,Chrysotoxum,1822
+1233388,Chrysotoxum derivatum,"Walker, 1849",species,valid,,Chrysotoxum derivatum,Syrphinae,Chrysotoxum,1849
+1100134,Chrysotoxum elegans,"Loew, 1841",species,valid,,Chrysotoxum elegans,Syrphinae,Chrysotoxum,1841
+1272233,Chrysotoxum elegans,"(Villers, 1789)",species,invalid,Chrysotoxum octomaculatum,Musca elegans,Syrphinae,Chrysotoxum,1789
+1100135,Chrysotoxum fasciolatum,"(De Geer, 1773)",species,valid,,Musca fasciolatum,Syrphinae,Chrysotoxum,1773
+1100145,Chrysotoxum festivum,"(Linnaeus, 1758)",species,valid,,Musca festivum,Syrphinae,Chrysotoxum,1758
+1214893,Chrysotoxum flavipenne,"Palma, 1864",species,invalid,Chrysotoxum vernale,Chrysotoxum flavipenne,Syrphinae,Chrysotoxum,1864
+1214894,Chrysotoxum fuscum,"Giglio-Tos, 1890",species,invalid,Chrysotoxum vernale,Chrysotoxum fuscum,Syrphinae,Chrysotoxum,1890
+1269954,Chrysotoxum geographicum,"(Geoffroy, 1785)",species,invalid,Chrysotoxum festivum,Musca geographicum,Syrphinae,Chrysotoxum,1785
+1270761,Chrysotoxum graecum,"Walker, 1852",species,invalid,Chrysotoxum intermedium,Chrysotoxum graecum,Syrphinae,Chrysotoxum,1852
+1270762,Chrysotoxum gymnophthalmum,"Giglio-Tos, 1890",species,invalid,Chrysotoxum intermedium,Chrysotoxum italicum var. gymnophthalmum,Syrphinae,Chrysotoxum,1890
+1272241,Chrysotoxum holtzi,"Becker, 1913",species,invalid,Chrysotoxum parmense,Chrysotoxum holtzi,Syrphinae,Chrysotoxum,1913
+1214865,Chrysotoxum hortense,"Meigen, 1822",species,invalid,Chrysotoxum arcuatum,Chrysotoxum hortense,Syrphinae,Chrysotoxum,1822
+1272163,Chrysotoxum hyalipenne,"Giglio-Tos, 1890",species,invalid,Chrysotoxum intermedium,Chrysotoxum lessonae var. hyalipenne,Syrphinae,Chrysotoxum,1890
+1269953,Chrysotoxum imbelle,"(Harris, 1776)",species,invalid,Chrysotoxum festivum,Musca imbelle,Syrphinae,Chrysotoxum,1776
+1100147,Chrysotoxum impressum,"Becker, 1921",species,valid,,Chrysotoxum impressum,Syrphinae,Chrysotoxum,1921
+1269450,Chrysotoxum impudicum,"Loew, 1856",species,invalid,Chrysotoxum cautum,Chrysotoxum sylvarum var. impudicum,Syrphinae,Chrysotoxum,1856
+1270447,Chrysotoxum infuscatum,"Loew, 1840",species,invalid,Chrysotoxum festivum,Chrysotoxum arcuatum var. infuscatum,Syrphinae,Chrysotoxum,1840
+1239150,Chrysotoxum integre,"Williston, 1887",species,valid,,Chrysotoxum integre,Syrphinae,Chrysotoxum,1887
+1100148,Chrysotoxum intermedium,"Meigen, 1822",species,valid,,Chrysotoxum intermedium,Syrphinae,Chrysotoxum,1822
+1269437,Chrysotoxum intersectum,"(Geoffroy, 1785)",species,invalid,Chrysotoxum arcuatum,Musca intersectum,Syrphinae,Chrysotoxum,1785
+1270451,Chrysotoxum italicum,"Rondani, 1845",species,valid,,Chrysotoxum italicum,Syrphinae,Chrysotoxum,1845
+1270449,Chrysotoxum japonicum,"Matsumura, 1916",species,invalid,Chrysotoxum festivum,Chrysotoxum japonicum,Syrphinae,Chrysotoxum,1916
+1242945,Chrysotoxum kozhevnikovi,"Smirnov, 1925",species,valid,,Chrysotoxum kozhevnikovi,Syrphinae,Chrysotoxum,1925
+1243340,Chrysotoxum ladakense,"Shannon, 1926",species,valid,,Chrysotoxum ladakense,Syrphinae,Chrysotoxum,1926
+1243346,Chrysotoxum lanulosum,"Violovich, 1973",species,valid,,Chrysotoxum lanulosum,Syrphinae,Chrysotoxum,1973
+1269464,Chrysotoxum latilimbatum,"Collin, 1940",species,invalid,Chrysotoxum elegans,Chrysotoxum latilimbatum,Syrphinae,Chrysotoxum,1940
+1245156,Chrysotoxum lessonae,"Giglio-Tos, 1890",species,valid,,Chrysotoxum lessonae,Syrphinae,Chrysotoxum,1890
+1269466,Chrysotoxum lineola,"(Preyssler, 1793)",species,invalid,Chrysotoxum fasciolatum,Syrphus lineola,Syrphinae,Chrysotoxum,1793
+1214873,Chrysotoxum lubricum,"Giglio-Tos, 1890",species,invalid,Chrysotoxum cautum,Chrysotoxum lubricum,Syrphinae,Chrysotoxum,1890
+1100149,Chrysotoxum lunulatum,"Brullé, 1832",species,invalid,Chrysotoxum intermedium,Chrysotoxum lunulatum,Syrphinae,Chrysotoxum,1832
+1269469,Chrysotoxum marginatum,"Meigen, 1822",species,invalid,Chrysotoxum fasciolatum,Chrysotoxum marginatum,Syrphinae,Chrysotoxum,1822
+1248879,Chrysotoxum montanum,"Nedeljković & Vujić, 2015",species,valid,,Chrysotoxum montanum,Syrphinae,Chrysotoxum,2015
+1270450,Chrysotoxum monticola,"Schummel, 1841",species,invalid,Chrysotoxum intermedium,Chrysotoxum monticola,Syrphinae,Chrysotoxum,1841
+1214864,Chrysotoxum nigropilosum,"Giglio-Tos, 1890",species,invalid,Chrysotoxum arcuatum,Chrysotoxum hortense nigropilosum,Syrphinae,Chrysotoxum,1890
+1100150,Chrysotoxum octomaculatum,"Curtis, 1837",species,valid,,Chrysotoxum octomaculatum,Syrphinae,Chrysotoxum,1837
+1100151,Chrysotoxum parmense,"Rondani, 1845",species,valid,,Chrysotoxum parmense,Syrphinae,Chrysotoxum,1845
+1265831,Chrysotoxum pubescens,"Loew, 1864",species,valid,,Chrysotoxum pubescens,Syrphinae,Chrysotoxum,1864
+1265832,Chrysotoxum robustum,"Portschinsky, 1887",species,valid,,Chrysotoxum robustum,Syrphinae,Chrysotoxum,1887
+1269471,Chrysotoxum sachalinense,"Matsumura, 1911",species,invalid,Chrysotoxum fasciolatum,Chrysotoxum sachalinense,Syrphinae,Chrysotoxum,1911
+1214889,Chrysotoxum sackeni,"Giglio-Tos, 1890",species,invalid,Chrysotoxum octomaculatum,Chrysotoxum sackeni,Syrphinae,Chrysotoxum,1890
+1265833,Chrysotoxum sapporense,"Matsumura, 1916",species,valid,,Chrysotoxum sapporense,Syrphinae,Chrysotoxum,1916
+1269439,Chrysotoxum scoticum,"Curtis, 1837",species,invalid,Chrysotoxum arcuatum,Chrysotoxum scoticum,Syrphinae,Chrysotoxum,1837
+1270448,Chrysotoxum scutellare,"Loew, 1840",species,invalid,Chrysotoxum festivum,Chrysotoxum festivum var. scutellare,Syrphinae,Chrysotoxum,1840
+1269449,Chrysotoxum scutellatum,"Macquart, 1829",species,valid,,Chrysotoxum scutellatum,Syrphinae,Chrysotoxum,1829
+1214877,Chrysotoxum sylvarum,"Megerle & Meigen, 1822",species,invalid,Chrysotoxum cautum,Chrysotoxum sylvarum,Syrphinae,Chrysotoxum,1822
+1267255,Chrysotoxum tjanshanicum,"Peck, 1974",species,valid,,Chrysotoxum tjanshanicum,Syrphinae,Chrysotoxum,1974
+1100152,Chrysotoxum tomentosum,"Giglio-Tos, 1890",species,valid,,Chrysotoxum festivum tomentosum,Syrphinae,Chrysotoxum,1890
+1267056,Chrysotoxum triarcuatum,"Macquart, 1839",species,valid,,Chrysotoxum triarcuatum,Syrphinae,Chrysotoxum,1839
+1173771,Chrysotoxum tricinctum,"Rondani, 1845",species,invalid,Chrysotoxum bicinctum,Chrysotoxum tricinctum,Syrphinae,Chrysotoxum,1845
+1267274,Chrysotoxum ventricosum,"Loew, 1864",species,valid,,Chrysotoxum ventricosum,Syrphinae,Chrysotoxum,1864
+1100221,Chrysotoxum vernale,"Loew, 1841",species,valid,,Chrysotoxum vernale,Syrphinae,Chrysotoxum,1841
+1214895,Chrysotoxum vernaloides,"Giglio-Tos, 1890",species,invalid,Chrysotoxum vernale,Chrysotoxum fuscum vernaloides,Syrphinae,Chrysotoxum,1890
+1100222,Chrysotoxum verralli,"Collin, 1940",species,valid,,Chrysotoxum verralli,Syrphinae,Chrysotoxum,1940
+1269438,Chrysotoxum vespiforme,"(Geoffroy, 1785)",species,invalid,Chrysotoxum arcuatum,Musca vespiforme,Syrphinae,Chrysotoxum,1785
+1284302,Chrysotoxum ypsilon,"Williston, 1887",species,valid,,Chrysotoxum ypsilon,Syrphinae,Chrysotoxum,1887
+1284304,Citrogramma,"Vockeroth, 1969",genus,valid,,Citrogramma,Syrphinae,Citrogramma,1969
+1284305,Citrogramma hervebazini,,species,valid,,,Syrphinae,Citrogramma,
+1284306,Citrogramma notiale,"Vockeroth, 1969",species,valid,,Citrogramma notiale,Syrphinae,Citrogramma,1969
+1100228,Claussenia,"Vujic & Stahls, 2013",genus,valid,,Claussenia,Pipizinae,Claussenia,2013
+1100229,Claussenia hispanica,"(Strobl, 1909)",species,valid,,Pipizella hispanica,Pipizinae,Claussenia,1909
+1174778,Cnemodon,"Egger, 1866",genus,invalid,Neocnemodon,Cnemodon,Pipizinae,Neocnemodon,1866
+1242055,Conosyrphus,"Matsumura, 1918",genus,invalid,Dasysyrphus,Conosyrphus,Syrphinae,Dasysyrphus,1918
+1242057,Conosyrphus,"Frey, 1915",genus,valid,,Conosyrphus,Eristalinae,Conosyrphus,1915
+1242058,Conosyrphus tolli,,species,valid,,,Eristalinae,Conosyrphus,
+1100372,Criorhina,"Meigen, 1822",genus,valid,,Milesia (Criorhina),Eristalinae,Criorhina,1822
+1100374,Criorhina asilica,"(Fallén, 1816)",species,valid,,Syrphus asilica,Eristalinae,Criorhina,1816
+1100384,Criorhina floccosa,"(Meigen, 1822)",species,valid,,Milesia floccosa,Eristalinae,Criorhina,1822
+1100389,Criorhina pachymera,"Egger, 1859",species,valid,,Criorhina pachymera,Eristalinae,Criorhina,1859
+1100395,Criorhina ranunculi,"(Panzer, 1803)",species,valid,,Syrphus ranunculi,Eristalinae,Criorhina,1803
+1100367,Criorhinina,"Williston, 1886",subtribe,valid,,,Eristalinae,,1887
+1214856,Crysotoxum [sic],"Meigen, 1803",genus,unavailable,Chrysotoxum,Crysotoxum [sic],Syrphinae,Chrysotoxum,1851
+1100442,Dasysyrphus,"Enderlein, 1938",genus,valid,,Dasysyrphus,Syrphinae,Dasysyrphus,1938
+1242942,Dasysyrphus abayiecus,"(Violovich, 1973)",species,invalid,Dasysyrphus venustus,Syrphus abayiecus,Syrphinae,Dasysyrphus,1973
+1100443,Dasysyrphus albostriatus,"(Fallén, 1817)",species,valid,,Scaeva albostriatus,Syrphinae,Dasysyrphus,1817
+1242465,Dasysyrphus arcuatus,"(Fallén, 1817)",species,invalid,Dasysyrphus venustus,Scaeva arcuatus,Syrphinae,Dasysyrphus,1817
+1242938,Dasysyrphus atricornis,"(Szilády, 1940)",species,invalid,Dasysyrphus venustus,Syrphus venustus atricornis,Syrphinae,Dasysyrphus,1940
+1242926,Dasysyrphus berberidis,"(Loew, 1840)",species,invalid,Dasysyrphus venustus,Syrphus berberidis,Syrphinae,Dasysyrphus,1840
+1242935,Dasysyrphus bipunctatus,"(Girschner, 1884)",species,invalid,Dasysyrphus venustus,Syrphus arcuatus bipunctatus,Syrphinae,Dasysyrphus,1884
+1242464,Dasysyrphus carinthiacus,"(Latzel, 1876)",species,invalid,Dasysyrphus albostriatus,Syrphus arcuatus carinthiacus,Syrphinae,Dasysyrphus,1876
+1242915,Dasysyrphus carpathicus,"(Styš & Moucha, 1962)",species,invalid,Dasysyrphus friuliensis,Syrphus postclaviger carpathicus,Syrphinae,Dasysyrphus,1962
+1242462,Dasysyrphus confusus,"(Egger, 1860)",species,invalid,Dasysyrphus albostriatus,Syrphus confusus,Syrphinae,Dasysyrphus,1860
+1242931,Dasysyrphus cupreus,"(Am Stein, 1860)",species,invalid,Dasysyrphus venustus,Syrphus cupreus,Syrphinae,Dasysyrphus,1860
+1100447,Dasysyrphus eggeri,"(Schiner, 1860)",species,valid,,Syrphus eggeri,Syrphinae,Dasysyrphus,1860
+1100448,Dasysyrphus friuliensis,"(van der Goot, 1960)",species,valid,,Syrphus venustus friuliensis,Syrphinae,Dasysyrphus,1960
+1242912,Dasysyrphus grisescens,"(Šuster & Zilberman, 1959)",species,invalid,Dasysyrphus eggeri,Syrphus grisescens,Syrphinae,Dasysyrphus,1959
+1100450,Dasysyrphus hilaris,"(Zetterstedt, 1843)",species,valid,,Syrphus hilaris,Syrphinae,Dasysyrphus,1843
+1242920,Dasysyrphus implicatus,"(Meigen, 1822)",species,invalid,Dasysyrphus venustus,Syrphus implicatus,Syrphinae,Dasysyrphus,1822
+1100454,Dasysyrphus lenensis,"Bagachanova, 1980",species,valid,,Dasysyrphus lenensis,Syrphinae,Dasysyrphus,1980
+1287933,Dasysyrphus neovenustus,"Soszynski & Mielczarek, 2013",species,valid,,Dasysyrphus neovenustus,Syrphinae,Dasysyrphus,2013
+1242056,Dasysyrphus okunii,"(Matsumura, 1918)",species,invalid,Dasysyrphus tricinctus,Conosyrphus okunii,Syrphinae,Dasysyrphus,1918
+1100456,Dasysyrphus pauxillus,"(Williston, 1887)",species,valid,,Syrphus pauxillus,Syrphinae,Dasysyrphus,1887
+1100458,Dasysyrphus pinastri,"(De Geer, 1776)",species,valid,,Musca pinastri,Syrphinae,Dasysyrphus,1776
+1100463,Dasysyrphus postclaviger,"(Styš & Moucha, 1962)",species,valid,,Syrphus postclaviger,Syrphinae,Dasysyrphus,1962
+1242923,Dasysyrphus solitarius,"(Zetterstedt, 1838)",species,invalid,Dasysyrphus venustus,Scaeva solitarius,Syrphinae,Dasysyrphus,1838
+1100464,Dasysyrphus tricinctus,"(Fallén, 1817)",species,valid,,Scaeva tricinctus,Syrphinae,Dasysyrphus,1817
+1100449,Dasysyrphus venustus,"(Meigen, 1822)",species,valid,,Syrphus venustus,Syrphinae,Dasysyrphus,1822
+1242060,Dendrosyrphus,"Dusek & Laska, 1967",genus,invalid,Dasysyrphus,Dasysyrphus (Dendrosyrphus),Syrphinae,Dasysyrphus,1967
+1242061,Dendrosyrphus lunulatus,,species,valid,,,Syrphinae,Dendrosyrphus,
+1100889,Didea,"Macquart, 1834",genus,valid,,Didea,Syrphinae,Didea,1834
+1100891,Didea alneti,"(Fallén, 1817)",species,valid,,Scaeva alneti,Syrphinae,Didea,1817
+1100890,Didea fasciata,"Macquart, 1834",species,valid,,Didea fasciata,Syrphinae,Didea,1834
+1243160,Didea foersteri,"(Meigen, 1838)",species,invalid,Didea fasciata,Enica foersteri,Syrphinae,Didea,1838
+1100894,Didea intermedia,"Loew, 1854",species,valid,,Didea intermedia,Syrphinae,Didea,1854
+1243158,Didea japonica,"Matsumura, 1917",species,invalid,Didea alneti,Didea japonica,Syrphinae,Didea,1917
+1243156,Didea pellucidula,"(Meigen, 1822)",species,invalid,Didea alneti,Syrphus pellucidula,Syrphinae,Didea,1822
+1243159,Didea sachalinensis,"Matsumura, 1917",species,invalid,Didea alneti,Didea sachalinensis,Syrphinae,Didea,1917
+1331873,Dideopsis,"Matsumura, 1917",genus,valid,,Dideopsis,Syrphinae,Dideopsis,1917
+1331874,Dideopsis aegrota,"(Fabricius, 1805)",species,valid,,Syrphus aegrota,Syrphinae,Dideopsis,1805
+1100896,Doros,"Meigen, 1803",genus,valid,,Doros,Syrphinae,Doros,1803
+1243426,Doros bipunctatus,"Mik, 1885",species,invalid,Doros profuges,Doros conopseus [sic] bipunctatus,Syrphinae,Doros,1885
+1243421,Doros coarctatus,"(Panzer, 1797)",species,invalid,Doros profuges,Syrphus coarctatus,Syrphinae,Doros,1797
+1243423,Doros conopeus [sic],"Fabricius, 1775",species,unavailable,Doros profuges,Doros conopeus [sic],Syrphinae,Doros,1842
+1244960,Doros conopseus [sic],"(Linnaeus, 1758) non Linnaeus, 1758",species,unavailable,Doros profuges,Syrphus conopseus [sic],Syrphinae,Doros,1775
+1100901,Doros destillatorius,"Mik, 1885",species,valid,,Doros destillatorius,Syrphinae,Doros,1885
+1100903,Doros profuges,"(Harris, 1776)",species,valid,,Musca profuges,Syrphinae,Doros,1776
+1243164,Doros vespiformis,"(Matsumura, 1916)",species,invalid,Doros profuges,Bacchiopsis vespiformis,Syrphinae,Doros,1916
+1243161,Enica,"Meigen, 1838",genus,invalid,Didea,Enica,Syrphinae,Didea,1838
+1101122,Epistrophe,"Walker, 1852",genus,valid,,Epistrophe,Syrphinae,Epistrophe,1852
+1243448,Epistrophe amicorum,"(Violovich, 1979)",species,invalid,Epistrophe leiophthalma,Stackelbergina amicorum,Syrphinae,Epistrophe,1979
+1213870,Epistrophe bellardii,"(Rondani, 1857)",species,invalid,Epistrophe leiophthalma,Lasiophthicus [sic] bellardii,Syrphinae,Epistrophe,1857
+1101139,Epistrophe bifasciata,"(Fabricius, 1794)",species,invalid,Epistrophe eligans,Syrphus bifasciata,Syrphinae,Epistrophe,1794
+1101124,Epistrophe conjungens,"Walker, 1852",species,invalid,Epistrophe grossulariae,Epistrophe conjungens,Syrphinae,Epistrophe,1852
+1428545,Epistrophe cryptica,"Doczkal & Schmid, 1994",species,valid,,Epistrophe cryptica,Syrphinae,Epistrophe,1994
+1101133,Epistrophe diaphana,"(Zetterstedt, 1843)",species,valid,,Scaeva diaphana,Syrphinae,Epistrophe,1843
+1101137,Epistrophe eligans,"(Harris, 1776)",species,valid,,Musca eligans,Syrphinae,Epistrophe,1776
+1129446,Epistrophe flava,"Doczkal & Schmid, 1994",species,valid,,Epistrophe flava,Syrphinae,Epistrophe,1994
+1243527,Epistrophe formosa,"(Harris, 1780)",species,invalid,Epistrophe grossulariae,Musca formosa,Syrphinae,Epistrophe,1780
+1243520,Epistrophe fulvipes,"(Meigen, 1822)",species,invalid,Epistrophe eligans,Syrphus fulvipes,Syrphinae,Epistrophe,1822
+1243430,Epistrophe griseofasciata,,species,valid,,,Syrphinae,Epistrophe,
+1101126,Epistrophe grossulariae,"(Meigen, 1822)",species,valid,,Syrphus grossulariae,Syrphinae,Epistrophe,1822
+1243515,Epistrophe interrupta,"(Gmelin, 1790)",species,invalid,Epistrophe eligans,Musca interrupta,Syrphinae,Epistrophe,1790
+1135709,Epistrophe leiophthalma,"(Schiner & Egger, 1853)",species,valid,,Syrphus leiophthalma,Syrphinae,Epistrophe,1853
+1135721,Epistrophe melanostoma,"(Zetterstedt, 1843)",species,valid,,Scaeva melanostoma,Syrphinae,Epistrophe,1843
+1243525,Epistrophe nigra,"Šuster & Zilberman, 1959",species,invalid,Epistrophe eligans,Epistrophe eligans nigra,Syrphinae,Epistrophe,1959
+1135729,Epistrophe nitidicollis,"(Meigen, 1822)",species,valid,,Syrphus nitidicollis,Syrphinae,Epistrophe,1822
+1428547,Epistrophe ochrostoma,"(Zetterstedt, 1849)",species,valid,,Scaeva ochrostoma,Syrphinae,Epistrophe,1849
+1243522,Epistrophe trifasciata,"(Strobl, 1880)",species,invalid,Epistrophe eligans,Syrphus trifasciata,Syrphinae,Epistrophe,1880
+1135736,Epistrophella,"Dusek & Laska, 1967",genus,valid,,Epistrophella,Syrphinae,Epistrophella,1967
+1135897,Epistrophella coronata,"(Rondani, 1857)",species,valid,,Lasiopthicus coronata,Syrphinae,Epistrophella,1857
+1135895,Epistrophella euchroma,"(Kowarz, 1885)",species,valid,,Syrphus euchroma,Syrphinae,Epistrophella,1885
+1136166,Episyrphus,"Matsumura, 1917",genus,valid,,Episyrphus,Syrphinae,Episyrphus,1917
+1243598,Episyrphus alternatus,"(Schrank, 1781)",species,invalid,Episyrphus balteatus,Musca alternatus,Syrphinae,Episyrphus,1781
+1243605,Episyrphus andalusiacus,"(Strobl, 1899)",species,invalid,Episyrphus balteatus,Syrphus balteatus andalusiacus,Syrphinae,Episyrphus,1899
+1136168,Episyrphus balteatus,"(De Geer, 1776)",species,valid,,Musca balteatus,Syrphinae,Episyrphus,1776
+1243606,Episyrphus fallaciosus,"Matsumura & Adachi, 1917",species,invalid,Episyrphus balteatus,Episyrphus fallaciosus,Syrphinae,Episyrphus,1917
+1243601,Episyrphus nectareus,"(Fabricius, 1787)",species,invalid,Episyrphus balteatus,Syrphus nectareus,Syrphinae,Episyrphus,1787
+1243603,Episyrphus pleuralis,"(Thompson, 1869)",species,invalid,Episyrphus balteatus,Syrphus pleuralis,Syrphinae,Episyrphus,1869
+1243607,Episyrphus proximus,"(Santos-Abreu, 1924)",species,invalid,Episyrphus balteatus,Syrphus balteatus proximus,Syrphinae,Episyrphus,1924
+1243592,Episyrphus scitule,"(Harris, 1780)",species,invalid,Episyrphus balteatus,Musca scitule,Syrphinae,Episyrphus,1780
+1243595,Episyrphus scitulus,"(Harris, 1780)",species,invalid,Episyrphus balteatus,Musca scitulus,Syrphinae,Episyrphus,1780
+1243608,Episyrphus signatus,"(Santos-Abreu, 1924)",species,invalid,Episyrphus balteatus,Syrphus balteatus signatus,Syrphinae,Episyrphus,1924
+1526252,Episyrphus trisectus,"(Loew, 1858)",species,valid,,Syrphus trisectus,Syrphinae,Episyrphus,1858
+1136285,Eriozona,"Schiner, 1860",genus,valid,,Eriozona,Syrphinae,Eriozona,1860
+1243650,Eriozona oestriformis,"(Meigen, 1822)",species,invalid,Eriozona syrphoides,Syrphus oestriformis,Syrphinae,Eriozona,1822
+1136286,Eriozona syrphoides,"(Fallén, 1817)",species,valid,,Scaeva syrphoides,Syrphinae,Eriozona,1817
+1136288,Eristalina,"Newman, 1834",subtribe,valid,,,Eristalinae,,1834
+1095287,Eristalinae,"Newman, 1834",subfamily,valid,,Eristalites,Eristalinae,,1834
+1095288,Eristalini,"Newman, 1834",tribe,valid,,,Eristalinae,,1834
+1136289,Eristalinus,"Rondani, 1845",genus,valid,,Myathropa (Eristalinus),Eristalinae,Eristalinus,1845
+1136389,Eristalinus (Eristalinus),"Rondani, 1845",subgenus,valid,,Eristalinus (Eristalinus),Eristalinae,Eristalinus,1845
+1136294,Eristalinus (Eristalinus) aeneus,"(Scopoli, 1763)",species,valid,,Conops aeneus,Eristalinae,Eristalinus,1763
+1238985,Eristalinus (Eristalinus) auricalcicus,"Rondani, 1865",species,invalid,Eristalinus (Eristalinus) aeneus,Eristalinus (Eristalinus) auricalcica,Eristalinae,Eristalinus,1865
+1136293,Eristalinus (Eristalinus) sepulchralis,"(Linnaeus, 1758)",species,valid,,Musca sepulchralis,Eristalinae,Eristalinus,1758
+1136590,Eristalinus (Eristalodes),"Mik, 1897",subgenus,valid,,Eristalodes,Eristalinae,Eristalinus,1897
+1136594,Eristalinus (Eristalodes) taeniops,"(Wiedemann, 1818)",species,valid,,Eristalis taeniops,Eristalinae,Eristalinus,1818
+1136561,Eristalinus (Lathyrophthalmus),"Mik, 1897",subgenus,valid,,Lathyrophthalmus,Eristalinae,Eristalinus,1897
+1136295,Eristalinus (Lathyrophthalmus) megacephalus,"(Rossi, 1794)",species,valid,,Syrphus megacephalus,Eristalinae,Eristalinus,1794
+1238906,Eristalinus (Lathyrophthalmus) quinquelineatus,"(Fabricius, 1781)",species,valid,,Syrphus quinquelineatus,Eristalinae,Eristalinus,1781
+1097905,Eristalis,"Latreille, 1804",genus,valid,,Eristalis (Eristalis),Eristalinae,Eristalis,1804
+1136616,Eristalis (Eoseristalis),"Kanervo, 1938",subgenus,valid,,Eristalis (Eoseristalis),Eristalinae,Eristalis,1938
+1136625,Eristalis (Eoseristalis) alpina,"(Panzer, 1798)",species,valid,,Syrphus alpina,Eristalinae,Eristalis,1798
+1137070,Eristalis (Eoseristalis) arbustorum,"(Linnaeus, 1758)",species,valid,,Musca arbustorum,Eristalinae,Eristalis,1758
+1136621,Eristalis (Eoseristalis) cerealis,,species,valid,,,Eristalinae,Eristalis,
+1137076,Eristalis (Eoseristalis) cryptarum,"(Fabricius, 1794)",species,valid,,Syrphus cryptarum,Eristalinae,Eristalis,1794
+1137081,Eristalis (Eoseristalis) horticola,"(De Geer, 1776)",species,valid,,Musca horticola,Eristalinae,Eristalis,1776
+1166207,Eristalis (Eoseristalis) interrupta,"(Poda, 1761)",species,invalid,Eristalis (Eoseristalis) nemorum,Conops interrupta,Eristalinae,Eristalis,1761
+1137088,Eristalis (Eoseristalis) intricaria,"(Linnaeus, 1758)",species,valid,,Musca intricaria,Eristalinae,Eristalis,1758
+1137092,Eristalis (Eoseristalis) jugorum,"Egger, 1859",species,valid,,Eristalis jugorum,Eristalinae,Eristalis,1859
+1166191,Eristalis (Eoseristalis) nemorum,"(Linnaeus, 1758)",species,valid,,Musca nemorum,Eristalinae,Eristalis,1758
+1166659,Eristalis (Eoseristalis) obscura,"Loew, 1866",species,valid,,Eristalis obscura,Eristalinae,Eristalis,1866
+1166790,Eristalis (Eoseristalis) oestracea,"(Linnaeus, 1758)",species,valid,,Musca oestracea,Eristalinae,Eristalis,1758
+1238983,Eristalis (Eoseristalis) pascuorum,"Rondani, 1857",species,invalid,Eristalis (Eoseristalis) similis,Eristalis pascuorum,Eristalinae,Eristalis,1857
+1167383,Eristalis (Eoseristalis) pertinax,"(Scopoli, 1763)",species,valid,,Conops pertinax,Eristalinae,Eristalis,1763
+1167387,Eristalis (Eoseristalis) picea,"(Fallén, 1817)",species,valid,,Syrphus picea,Eristalinae,Eristalis,1817
+1167397,Eristalis (Eoseristalis) pratorum,"Meigen, 1822",species,invalid,Eristalis (Eoseristalis) similis,Eristalis pratorum,Eristalinae,Eristalis,1822
+1166764,Eristalis (Eoseristalis) pseudorupium,"Kanervo, 1938",species,invalid,Eristalis (Eoseristalis) obscura,Eristalis vitripennis pseudorupium,Eristalinae,Eristalis,1938
+1167390,Eristalis (Eoseristalis) rupium,"Fabricius, 1805",species,valid,,Eristalis rupium,Eristalinae,Eristalis,1805
+1167394,Eristalis (Eoseristalis) similis,"(Fallén, 1817)",species,valid,,Syrphus similis,Eristalinae,Eristalis,1817
+1166765,Eristalis (Eoseristalis) vitripennis,"Strobl, 1893",species,valid,,Eristalis vitripennis,Eristalinae,Eristalis,1893
+1136622,Eristalis (Eristalis),"Latreille, 1804",subgenus,valid,,Eristalis (Eristalis),Eristalinae,Eristalis,1804
+1136609,Eristalis (Eristalis) tenax,"(Linnaeus, 1758)",species,valid,,Musca tenax,Eristalinae,Eristalis,1758
+1167381,Eristalis (Eristalomya),"Rondani, 1857",subgenus,invalid,Eristalis (Eristalis),Eristalis (Eristalomya),Eristalinae,Eristalis,1857
+1580891,Eristalis geniculata,"Fabricius, 1805",species,valid,,,Eristalinae,Eristalis,1805
+1243429,Eristalosyrphus,"Matsumura, 1918",genus,invalid,Epistrophe,Eristalosyrphus,Syrphinae,Epistrophe,1918
+1167949,Eumerus,"Meigen, 1822",genus,valid,,Eumerus,Eristalinae,Eumerus,1822
+1167969,Eumerus alpinus,"Rondani, 1857",species,valid,,Eumerus alpinus,Eristalinae,Eumerus,1857
+1167972,Eumerus amoenus,"Loew, 1848",species,valid,,Eumerus amoenus,Eristalinae,Eumerus,1848
+1168874,Eumerus ancipes [sic],"Rondani, 1850",species,unavailable,Eumerus uncipes,Eumerus ancipes [sic],Eristalinae,Eumerus,1850
+1238291,Eumerus angusticornis,"Rondani, 1850",species,invalid,Eumerus basalis,Eumerus angusticornis,Eristalinae,Eumerus,1850
+1167973,Eumerus argyropus,"Loew, 1848",species,valid,,Eumerus argyropus,Eristalinae,Eumerus,1848
+1167974,Eumerus barbarus,"(Coquebert de Montbret, 1804)",species,valid,,Syrphus barbarus,Eristalinae,Eumerus,1804
+1238296,Eumerus barbiventris,"Rondani, 1850",species,invalid,Eumerus ruficornis,Eumerus barbiventris,Eristalinae,Eumerus,1850
+1167980,Eumerus basalis,"Loew, 1848",species,valid,,Eumerus basalis,Eristalinae,Eumerus,1848
+1238295,Eumerus bicolor,"Rondani, 1857",species,invalid,Eumerus ovatus,Eumerus bicolor,Eristalinae,Eumerus,1857
+1238293,Eumerus cavitibius,"Rondani, 1850",species,invalid,Eumerus emarginatus,Eumerus cavitibius,Eristalinae,Eumerus,1850
+1551038,Eumerus colladoi,Ricarte & Aguado-Aranda,species,valid,,Eumerus colladoi,Eristalinae,Eumerus,
+1168254,Eumerus consimilis,"Šimic & Vujic, 1996",species,valid,,Eumerus consimilis,Eristalinae,Eumerus,1996
+1238294,Eumerus crassitarsis,"Costa, 1884",species,invalid,Eumerus obliquus,Eumerus crassitarsis,Eristalinae,Eumerus,1884
+1238292,Eumerus elaverensis,"Séguy, 1961",species,invalid,Eumerus hungaricus,Eumerus elaverensis,Eristalinae,Eumerus,1961
+1168255,Eumerus emarginatus,"Loew, 1848",species,valid,,Eumerus emarginatus,Eristalinae,Eumerus,1848
+1168256,Eumerus etnensis,"van der Goot, 1964",species,valid,,Eumerus etnensis,Eristalinae,Eumerus,1964
+1238289,Eumerus exilipes,"Rondani, 1850",species,invalid,Eumerus argyropus,Eumerus exilipes,Eristalinae,Eumerus,1850
+1168257,Eumerus flavitarsis,"Zetterstedt, 1843",species,valid,,Eumerus flavitarsis,Eristalinae,Eumerus,1843
+1238299,Eumerus fucatus,"Rondani, 1868",species,invalid,Eumerus barbarus,Eumerus fucatus,Eristalinae,Eumerus,1868
+1168258,Eumerus funeralis,"Meigen, 1822",species,valid,,Eumerus funeralis,Eristalinae,Eumerus,1822
+1168259,Eumerus graecus,"Becker, 1921",species,valid,,Eumerus graecus,Eristalinae,Eumerus,1921
+1168260,Eumerus grandis,"Meigen, 1822",species,valid,,Eumerus grandis,Eristalinae,Eumerus,1822
+1168261,Eumerus hungaricus,"Szilády, 1940",species,valid,,Eumerus hungaricus,Eristalinae,Eumerus,1940
+1168262,Eumerus lasiops,"Rondani, 1857",species,valid,,Eumerus lasiops,Eristalinae,Eumerus,1857
+1238300,Eumerus lejops,"Rondani, 1857",species,invalid,Eumerus amoenus,Eumerus lejops,Eristalinae,Eumerus,1857
+1168263,Eumerus lunatus,"(Fabricius, 1775)",species,valid,,Syrphus lunatus,Eristalinae,Eumerus,1775
+1238297,Eumerus melanopus,"Rondani, 1857",species,invalid,Eumerus strigatus,Eumerus melanopus,Eristalinae,Eumerus,1857
+1168265,Eumerus nebrodesius,"Rondani, 1868",species,valid,,Eumerus nebrodesius,Eristalinae,Eumerus,1868
+1168293,Eumerus nudus,"Loew, 1848",species,valid,,Eumerus nudus,Eristalinae,Eumerus,1848
+1168294,Eumerus obliquus,"(Fabricius, 1805)",species,valid,,Milesia obliquus,Eristalinae,Eumerus,1805
+1168297,Eumerus olivaceus,"Loew, 1848",species,valid,,Eumerus olivaceus,Eristalinae,Eumerus,1848
+1168298,Eumerus ornatus,"Meigen, 1822",species,valid,,Eumerus ornatus,Eristalinae,Eumerus,1822
+1168299,Eumerus ovatus,"Loew, 1848",species,valid,,Eumerus ovatus,Eristalinae,Eumerus,1848
+1168300,Eumerus pulchellus,"Loew, 1848",species,valid,,Eumerus pulchellus,Eristalinae,Eumerus,1848
+1168339,Eumerus pusillus,"Loew, 1848",species,valid,,Eumerus pusillus,Eristalinae,Eumerus,1848
+1168614,Eumerus ruficornis,"Meigen, 1822",species,valid,,Eumerus ruficornis,Eristalinae,Eumerus,1822
+1168616,Eumerus sabulonus,"(Fallén, 1817)",species,valid,,Pipiza sabulonum,Eristalinae,Eumerus,1817
+1168621,Eumerus sicilianus,"van der Goot, 1964",species,valid,,Eumerus sicilianus,Eristalinae,Eumerus,1964
+1168624,Eumerus sinuatus,"Loew, 1855",species,valid,,Eumerus sinuatus,Eristalinae,Eumerus,1855
+1168626,Eumerus sogdianus,"Stackelberg, 1952",species,valid,,Eumerus sogdianus,Eristalinae,Eumerus,1952
+1168627,Eumerus strigatus,"(Fallén, 1817)",species,valid,,Pipiza strigatus,Eristalinae,Eumerus,1817
+1168840,Eumerus sulcitibius,"Rondani, 1868",species,valid,,Eumerus sulcitibius,Eristalinae,Eumerus,1868
+1168845,Eumerus tarsalis,"Loew, 1848",species,valid,,Eumerus tarsalis,Eristalinae,Eumerus,1848
+1167953,Eumerus tricolor,"(Fabricius, 1798)",species,valid,,Syrphus tricolor,Eristalinae,Eumerus,1798
+1168852,Eumerus truncatus,"Rondani, 1868",species,valid,,Eumerus truncatus,Eristalinae,Eumerus,1868
+1238290,Eumerus truquii,"Rondani, 1857",species,invalid,Eumerus barbarus,Eumerus truquii,Eristalinae,Eumerus,1857
+1238298,Eumerus tuberculatus,"Rondani, 1857",species,invalid,Eumerus funeralis,Eumerus tuberculatus,Eristalinae,Eumerus,1857
+1168868,Eumerus uncipes,"Rondani, 1850",species,valid,,Eumerus uncipes,Eristalinae,Eumerus,1850
+1168877,Eumerus vandenberghei,"Doczkal, 1996",species,valid,,Eumerus vandenberghei,Eristalinae,Eumerus,1996
+1168996,Eupeodes,"Osten-Sacken, 1877",genus,valid,,Eupeodes,Syrphinae,Eupeodes,1877
+1245491,Eupeodes (Eupeodes),"Osten-Sacken, 1877",subgenus,valid,,Eupeodes,Syrphinae,Eupeodes,1877
+1168999,Eupeodes (Eupeodes) volucris,"Osten-Sacken, 1877",species,valid,,Eupeodes (Eupeodes) volucris,Syrphinae,Eupeodes,1877
+1245490,Eupeodes (Macrosysrphus),"Matsumura & Adachi, 1917",subgenus,valid,,Syrphus (Macrosysrphus),Syrphinae,Eupeodes,1917
+1245492,Eupeodes (Macrosysrphus) okinawae,,species,valid,,,Syrphinae,Eupeodes,
+1246524,Eupeodes abbreviatus,"(Zetterstedt, 1849)",species,invalid,Eupeodes latifasciatus,Scaeva abbreviatus,Syrphinae,Eupeodes,1849
+1246860,Eupeodes abbreviatus,"(Kanervo, 1934)",species,invalid,Eupeodes nitens,Syrphus nitens var. abbreviatus,Syrphinae,Eupeodes,1934
+1213929,Eupeodes affinis,"(Palma, 1864)",species,invalid,Eupeodes latifasciatus,Syrphus affinis,Syrphinae,Eupeodes,1864
+1213930,Eupeodes affinis,"(Loew, 1840)",species,invalid,Eupeodes latifasciatus,Syrphus affinis,Syrphinae,Eupeodes,1840
+1245520,Eupeodes algirus,"(Macquart, 1849)",species,invalid,Eupeodes corollae,Syrphus algirus,Syrphinae,Eupeodes,1849
+1246726,Eupeodes altaicus,"(Violovich, 1975)",species,invalid,Eupeodes lundbecki,Scaeva altaicus,Syrphinae,Eupeodes,1975
+1169080,Eupeodes americanus,"(Wiedemann, 1830)",species,valid,,Syrphus americanus,Syrphinae,Eupeodes,1830
+1246834,Eupeodes azureus,"(Szilády, 1940)",species,invalid,Eupeodes luniger,Syrphus luniger var. azureus,Syrphinae,Eupeodes,1940
+1245523,Eupeodes berber,"(Bigot, 1884)",species,invalid,Eupeodes corollae,Syrphus berber,Syrphinae,Eupeodes,1884
+1533411,Eupeodes biciki,"Nielsen, 2003",species,valid,,Eupeodes biciki,Syrphinae,Eupeodes,2003
+1246838,Eupeodes bisinuatus,"(Palma, 1864)",species,invalid,Eupeodes nitens,Syrphus bisinuatus,Syrphinae,Eupeodes,1864
+1246518,Eupeodes braueri,"(Egger, 1859)",species,invalid,Eupeodes flaviceps,Syrphus braueri,Syrphinae,Eupeodes,1859
+1169073,Eupeodes bucculatus,"(Rondani, 1857)",species,valid,,Syrphus bucculatus,Syrphinae,Eupeodes,1857
+1169066,Eupeodes corollae,"(Fabricius, 1794)",species,valid,,Syrphus corollae,Syrphinae,Eupeodes,1794
+1245509,Eupeodes crenatus,"(Macquart, 1829)",species,invalid,Eupeodes corollae,Syrphus crenatus,Syrphinae,Eupeodes,1829
+1538990,Eupeodes curtus,"(Hine, 1922)",species,valid,,Syrphus curtus,Syrphinae,Eupeodes,1922
+1245518,Eupeodes disjunctus,"(Macquart, 1842)",species,invalid,Eupeodes corollae,Syrphus disjunctus,Syrphinae,Eupeodes,1842
+1246871,Eupeodes errans,"(Kanervo, 1934)",species,invalid,Eupeodes nitens,Syrphus nitens var. errans,Syrphinae,Eupeodes,1934
+1169070,Eupeodes flaviceps,"(Rondani, 1857)",species,valid,,Syrphus flaviceps,Syrphinae,Eupeodes,1857
+1245511,Eupeodes flaviventris,"(Macquart, 1829)",species,invalid,Eupeodes corollae,Syrphus flaviventris,Syrphinae,Eupeodes,1829
+1246858,Eupeodes frequens,"(Matsumura & Adachi, 1917)",species,invalid,Eupeodes nitens,Metasyrphus frequens,Syrphinae,Eupeodes,1917
+1245514,Eupeodes fulvifrons,"(Macquart, 1829)",species,invalid,Eupeodes corollae,Syrphus fulvifrons,Syrphinae,Eupeodes,1829
+1533420,Eupeodes goeldlini,"Mazanek, Laska & Bičík, 1999",species,valid,,Eupeodes goeldlini,Syrphinae,Eupeodes,1999
+1246893,Eupeodes interrumpens,"(Walker, 1871)",species,invalid,Eupeodes nuba,Syrphus interrumpens,Syrphinae,Eupeodes,1871
+1245506,Eupeodes lacerus,"(Meigen, 1822)",species,invalid,Eupeodes corollae,Syrphus lacerus,Syrphinae,Eupeodes,1822
+1222287,Eupeodes lapponicus,,species,valid,,,Syrphinae,Eupeodes,
+1169075,Eupeodes latifasciatus,"(Macquart, 1829)",species,valid,,Syrphus latifasciatus,Syrphinae,Eupeodes,1829
+1246724,Eupeodes latilunulatus,"(Collin, 1931)",species,invalid,Eupeodes bucculatus,Syrphus latilunulatus,Syrphinae,Eupeodes,1931
+1543574,Eupeodes latimacula,"(Peck, 1969)",species,valid,,Syrphus latimacula,Syrphinae,Eupeodes,1969
+1169077,Eupeodes lucasi,"(Marcos & Laska, 1983)",species,valid,,Metasyrphus lucasi,Syrphinae,Eupeodes,1983
+1169078,Eupeodes lundbecki,"(Soot-Ryen, 1946)",species,valid,,Syrphus lundbecki,Syrphinae,Eupeodes,1946
+1169083,Eupeodes luniger,"(Meigen, 1822)",species,valid,,Syrphus luniger,Syrphinae,Eupeodes,1822
+1246730,Eupeodes maricolor,"(Enderlein, 1938)",species,invalid,Eupeodes luniger,Syrphus luniger var. maricolor,Syrphinae,Eupeodes,1938
+1169085,Eupeodes nielseni,"(Dusek & Laska, 1976)",species,valid,,Metasyrphus nielseni,Syrphinae,Eupeodes,1976
+1246728,Eupeodes nigrifemoratus,"(Macquart, 1829)",species,invalid,Eupeodes luniger,Syrphus nigrifemoratus,Syrphinae,Eupeodes,1829
+1169086,Eupeodes nitens,"(Zetterstedt, 1843)",species,valid,,Scaeva nitens,Syrphinae,Eupeodes,1843
+1247448,Eupeodes novigradensis,"(Coe, 1960)",species,invalid,Eupeodes nuba,Syrphus novigradensis,Syrphinae,Eupeodes,1960
+1169089,Eupeodes nuba,"(Wiedemann, 1830)",species,valid,,Syrphus nuba,Syrphinae,Eupeodes,1830
+1245503,Eupeodes olitorius,"(Fallén, 1817)",species,invalid,Eupeodes corollae,Scaeva olitorius,Syrphinae,Eupeodes,1817
+1246514,Eupeodes pallidus,"(Bigot, 1888)",species,invalid,Eupeodes corollae,Syrphus corollae var. pallidus,Syrphinae,Eupeodes,1888
+1245501,Eupeodes pyrorum,"(Schrank, 1803)",species,invalid,Eupeodes corollae,Musca pyrorum,Syrphinae,Eupeodes,1803
+1247446,Eupeodes rufinasutus,"(Bigot, 1884)",species,invalid,Eupeodes nuba,Syrphus rufinasutus,Syrphinae,Eupeodes,1884
+1246527,Eupeodes submaculatus,"(Frey, 1918)",species,invalid,Eupeodes latifasciatus,Syrphus latifasciatus var. submaculatus,Syrphinae,Eupeodes,1918
+1245516,Eupeodes terminalis,"(Wiedemann, 1830)",species,invalid,Eupeodes corollae,Syrphus terminalis,Syrphinae,Eupeodes,1830
+1169090,Eupeodes tirolensis,"(Dusek & Laska, 1973)",species,valid,,Metasyrphus tirolensis,Syrphinae,Eupeodes,1973
+1246836,Eupeodes transcendens,"(Szilády, 1940)",species,invalid,Eupeodes luniger,Syrphus luniger var. transcendens,Syrphinae,Eupeodes,1940
+1169091,Eupeodes vandergooti,"(Dusek & Laska, 1973)",species,valid,,Metasyrphus vandergooti,Syrphinae,Eupeodes,1973
+1550769,Eupeodes volucris,Osten Sacken,species,valid,,,Syrphinae,Eupeodes,
+1169403,Eurimyia,"Bigot, 1883",genus,valid,,Eurimyia,Eristalinae,Eurimyia,1883
+1169471,Eurimyia lineata,"(Fabricius, 1787)",species,valid,,Rhingia lineata,Eristalinae,Eurimyia,1787
+1169404,Eurimyia rhingioidis,"Bigot, 1883",species,invalid,Eurimyia lineata,Eurimyia rhingioidis,Eristalinae,Eurimyia,1883
+1245075,Eusyrphus,"Matsumura & Adachi, 1917",genus,invalid,Melangyna,Eusyrphus,Syrphinae,Melangyna,1917
+1169522,Fagisyrphus,"Dusek & Laska, 1967",genus,valid,,Fagisyrphus,Syrphinae,Fagisyrphus,1967
+1169524,Fagisyrphus cinctus,"(Fallén, 1817)",species,valid,,Scaeva cinctus,Syrphinae,Fagisyrphus,1817
+1245330,Fagisyrphus placidus,"(Meigen, 1822)",species,invalid,Fagisyrphus cinctus,Syrphus placida,Syrphinae,Fagisyrphus,1822
+1169576,Ferdinandea,"Rondani, 1844",genus,valid,,Ferdinandea,Eristalinae,Ferdinandea,1844
+1169578,Ferdinandea aurea,"Rondani, 1844",species,valid,,Ferdinandea aurea,Eristalinae,Ferdinandea,1844
+1169577,Ferdinandea cuprea,"(Scopoli, 1763)",species,valid,,Conops cuprea,Eristalinae,Ferdinandea,1763
+1169657,Ferdinandea fumipennis,"Kassebeer, 1999",species,valid,,Ferdinandea fumipennis,Eristalinae,Ferdinandea,1999
+1169661,Ferdinandea ruficornis,"(Fabricius, 1775)",species,valid,,Syrphus ruficornis,Eristalinae,Ferdinandea,1775
+1169898,Hammerschmidtia,"Schummel, 1834",genus,valid,,Hammerschmidtia,Eristalinae,Hammerschmidtia,1834
+1169900,Hammerschmidtia ferruginea,"(Fallén, 1817)",species,valid,,Rhingia ferruginea,Eristalinae,Hammerschmidtia,1817
+1169899,Hammerschmidtia vittata,"Schummel, 1834",species,invalid,Hammerschmidtia ferruginea,Hammerschmidtia vittata,Eristalinae,Hammerschmidtia,1834
+1095289,Helophilina,"Newman, 1835",subtribe,valid,,Helophilites,Eristalinae,,1835
+1095340,Helophilus,"Meigen, 1822",genus,valid,,Helophilus,Eristalinae,Helophilus,1822
+1169971,Helophilus hybridus,"Loew, 1846",species,valid,,Helophilus hybridus,Eristalinae,Helophilus,1846
+1242008,Helophilus parallelus,"(Harris, 1776)",species,invalid,Helophilus trivittatus,Musca parallelus,Eristalinae,Helophilus,1776
+1095342,Helophilus pendulus,"(Linnaeus, 1758)",species,valid,,Musca pendulus,Eristalinae,Helophilus,1758
+1169969,Helophilus praecox,"(Rossi, 1790)",species,invalid,Helophilus pendulus,Syrphus praecox,Eristalinae,Helophilus,1790
+1169974,Helophilus solitarius,"Rondani, 1857",species,valid,,Helophilus solitarius,Eristalinae,Helophilus,1857
+1169972,Helophilus trivittatus,"(Fabricius, 1805)",species,valid,,Eristalis trivittatus,Eristalinae,Helophilus,1805
+1169975,Heringia,"Rondani, 1856",genus,valid,,Heringia,Pipizinae,Heringia,1856
+1428567,Heringia atra,"(Loew, 1840)",species,invalid,Heringia heringi,Pipiza atra,Pipizinae,Heringia,1840
+1428571,Heringia dubia,"(Lundbeck, 1916)",species,invalid,Heringia heringi,Penium dubium,Pipizinae,Heringia,1916
+1428569,Heringia geniculata,"(Zetterstedt, 1843)",species,invalid,Heringia heringi,Pipiza geniculata,Pipizinae,Heringia,1843
+1169976,Heringia heringi,"(Zetterstedt, 1843)",species,valid,,Pipiza heringi,Pipizinae,Heringia,1843
+1428570,Heringia leucogona,"(Zetterstedt, 1849)",species,invalid,Heringia heringi,Pipiza leucogona,Pipizinae,Heringia,1849
+1428573,Heringia pallipes,"(Andréu, 1926)",species,invalid,Heringia heringi,Pipizella pallipes,Pipizinae,Heringia,1926
+1220911,Heringia sculpeonata,"Rondani, 1865",species,invalid,Trichopsomyia flavitarsis,Heringia sculpeonata,Pipizinae,Trichopsomyia,1865
+1169980,Heringia zetterstedti,"Rondani, 1856",species,invalid,Heringia heringi,Heringia zetterstedti,Pipizinae,Heringia,1856
+1278057,Hiratana,"Matsumura, 1919",genus,invalid,Xanthandrus,Hiratana,Syrphinae,Xanthandrus,1919
+1170025,Ischiodon,"Sack, 1913",genus,valid,,Ischiodon,Syrphinae,Ischiodon,1913
+1170027,Ischiodon aegyptius,"(Wiedemann, 1830)",species,valid,,Syrphus aegyptius,Syrphinae,Ischiodon,1830
+1243666,Ischiodon annulipes,"(Macquart, 1842)",species,invalid,Ischiodon aegyptius,Sphaerophoria annulipes,Syrphinae,Ischiodon,1842
+1243685,Ischiodon brachypterus,"(Thompson, 1869)",species,invalid,Ischiodon aegyptius,Syrphus brachypterus,Syrphinae,Ischiodon,1869
+1243673,Ischiodon felix,"(Walker, 1852)",species,invalid,Ischiodon aegyptius,Syrphus felix,Syrphinae,Ischiodon,1852
+1550768,Ischiodon scutellaris,"(Fabricius, 1805)",species,valid,,Scaeva scutellaris,Syrphinae,Ischiodon,1805
+1170026,Ischiodon trochanterica,"Sack, 1913",species,invalid,Ischiodon scutellaris,Ischiodon trochanterica,Syrphinae,Ischiodon,1913
+1170033,Ischyroptera,"Pokorny, 1887",genus,valid,,Ischyroptera,Eristalinae,Ischyroptera,1887
+1170038,Ischyroptera bipilosa,"Pokorny, 1887",species,valid,,Ischyroptera bipilosa,Eristalinae,Ischyroptera,1887
+1243427,Lagenosyrphus,"Mik, 1897",genus,invalid,Epistrophe,Lagenosyrphus,Syrphinae,Epistrophe,1897
+1172905,Lampetia,"Meigen, 1800",genus,invalid,Merodon,Lampetia,Eristalinae,Merodon,1800
+1171715,Lapposyrphus,"Dusek & Laska, 1967",genus,valid,,Metasyrphus (Lapposyrphus),Syrphinae,Lapposyrphus,1967
+1171717,Lapposyrphus lapponicus,"(Zetterstedt, 1838)",species,valid,,Scaeva lapponicus,Syrphinae,Lapposyrphus,1838
+1245495,Lapposyrphus sibiricus,"(Kanervo, 1938)",species,invalid,Lapposyrphus lapponicus,Syrphus lapponicus var. sibiricus,Syrphinae,Lapposyrphus,1938
+1188932,Lasiophthicus [sic],"Rondani, 1845",genus,unavailable,Scaeva,Lasiophthicus [sic],Syrphinae,Scaeva,1845
+1214259,Lasiophticus [sic],"Rondani, 1845",genus,unavailable,Scaeva,Lasiophticus [sic],Syrphinae,Scaeva,1846
+1135898,Lasiopthicus,"Rondani, 1845",genus,invalid,Scaeva,Lasiopthicus,Syrphinae,Scaeva,1845
+1238902,Lathryrophthalmus,"Mik, 1897",genus,invalid,Eristalinus (Eristalinus),Lathryrophthalmus,Eristalinae,Eristalinus,1897
+1171960,Leiota [sic],"Rondani, 1857",genus,unavailable,Lejota,,Eristalinae,Lejota,1882
+1171939,Lejogaster,"Rondani, 1857",genus,valid,,Lejogaster,Eristalinae,Lejogaster,1857
+1171950,Lejogaster amethystina,"(Macquart, 1834)",species,invalid,Lejogaster tarsata,Chrysogaster amethystina,Eristalinae,Lejogaster,1834
+1171941,Lejogaster metallina,"(Fabricius, 1781)",species,valid,,Syrphus metallina,Eristalinae,Lejogaster,1781
+1236291,Lejogaster splendida,"(Meigen, 1822)",species,invalid,Lejogaster tarsata,Chrysogaster splendida,Eristalinae,Lejogaster,1822
+1171946,Lejogaster tarsata,"(Meigen, 1822)",species,valid,,Chrysogaster tarsata,Eristalinae,Lejogaster,1822
+1171952,Lejops,"Rondani, 1857",genus,valid,,Lejops,Eristalinae,Lejops,1857
+1171953,Lejops vittatus,"(Meigen, 1822)",species,valid,,Mallota vittatus,Eristalinae,Lejops,1822
+1171958,Lejota,"Rondani, 1857",genus,valid,,Lejota,Eristalinae,Lejota,1857
+1171959,Lejota ruficornis,"(Zetterstedt, 1843)",species,valid,,Psilota ruficornis,Eristalinae,Lejota,1843
+1135717,Leucozona,"Schiner, 1860",genus,valid,,Leucozona,Syrphinae,Leucozona,1860
+1172111,Leucozona (Ischyrosyrphus),"Bigot, 1882",subgenus,valid,,Ischyrosyrphus,Syrphinae,Leucozona,1882
+1172115,Leucozona (Ischyrosyrphus) glaucia,"(Linnaeus, 1758)",species,valid,,Musca glaucia,Syrphinae,Leucozona,1758
+1172126,Leucozona (Ischyrosyrphus) laternaria,"(Müller, 1776)",species,valid,,Musca laternaria,Syrphinae,Leucozona,1776
+1244192,Leucozona (Ischyrosyrphus) leucozona,"(Germar, 1828)",species,invalid,Leucozona (Ischyrosyrphus) glaucia,Syrphus leucozonus,Syrphinae,Leucozona,1828
+1243688,Leucozona (Ischyrosyrphus) miyakei,"(Matsumura, 1911)",species,invalid,Leucozona (Ischyrosyrphus) glaucia,Chamaesyrphus miyakei,Syrphinae,Leucozona,1911
+1244660,Leucozona (Ischyrosyrphus) mutata,"(Zetterstedt, 1849)",species,invalid,Leucozona (Ischyrosyrphus) laternaria,Scaeva mutatus,Syrphinae,Leucozona,1849
+1243689,Leucozona (Ischyrosyrphus) nobilis,"(Meigen, 1822)",species,invalid,Leucozona (Ischyrosyrphus) glaucia,Syrphus nobilis,Syrphinae,Leucozona,1822
+1244663,Leucozona (Ischyrosyrphus) sachalinensis,"(Matsumura, 1918)",species,invalid,Leucozona (Ischyrosyrphus) laternaria,Karasyrphus sachalinensis,Syrphinae,Leucozona,1918
+1172112,Leucozona (Ischyrosyrphus) sivae,,species,valid,,,Syrphinae,Leucozona,
+1244348,Leucozona (Ischyrosyrphus) strandi,"(Duda, 1940)",species,invalid,Leucozona (Ischyrosyrphus) glaucia,Ischyrosyrphus strandi,Syrphinae,Leucozona,1940
+1244350,Leucozona (Ischyrosyrphus) vernalis,"(Šuster, 1959)",species,invalid,Leucozona (Ischyrosyrphus) glaucia,Ischyrosyrphus vernalis,Syrphinae,Leucozona,1959
+1243687,Leucozona (Karasyrphus),"Matsumura, 1918",subgenus,invalid,Leucozona (Ischyrosyrphus),Karasyrphus,Syrphinae,Leucozona,1918
+1172114,Leucozona (Leucozona),"Schiner, 1860",subgenus,valid,,Leucozona,Syrphinae,Leucozona,1860
+1244671,Leucozona (Leucozona) asiliformis,"(Fabricius, 1781)",species,invalid,Leucozona (Leucozona) lucorum,Syrphus asiliformis,Syrphinae,Leucozona,1781
+1244678,Leucozona (Leucozona) differens,"Frey, 1946",species,invalid,Leucozona (Leucozona) lucorum,Leucozona lucorum differens,Syrphinae,Leucozona,1946
+1584920,Leucozona (Leucozona) inopinata,"Doczkal, 2000",species,valid,,Leucozona (Leucozona) inopinata,Syrphinae,Leucozona,2000
+1172086,Leucozona (Leucozona) lucorum,"(Linnaeus, 1758)",species,valid,,Musca lucorum,Syrphinae,Leucozona,1758
+1244676,Leucozona (Leucozona) nigripila,"Mik, 1888",species,invalid,Leucozona (Leucozona) lucorum,Leucozona lucorum nigripila,Syrphinae,Leucozona,1888
+1244668,Leucozona (Leucozona) pellucens,"(Harris, 1780)",species,invalid,Leucozona (Leucozona) lucorum,Musca pellucens,Syrphinae,Leucozona,1780
+1244665,Leucozona (Leucozona) praecincta,"(Scopoli, 1763)",species,invalid,Leucozona (Leucozona) lucorum,Conops praecincta,Syrphinae,Leucozona,1763
+1171942,Liogaster [sic],"Rondani, 1857",genus,unavailable,Lejogaster,Liogaster [sic],Eristalinae,Lejogaster,1882
+1171956,Liops [sic],"Rondani, 1857",genus,unavailable,Lejops,Liops [sic],Eristalinae,Lejops,1882
+1171954,Mallota,"Meigen, 1822",genus,valid,,Mallota,Eristalinae,Mallota,1822
+1172131,Mallota cimbiciformis,"(Fallén, 1817)",species,valid,,Syrphus cimbiciformis,Eristalinae,Mallota,1817
+1172139,Mallota cymbiciformis [sic],"(Fallén, 1817)",species,unavailable,Mallota cimbiciformis,Zetterstedtia cymbiciformis [sic],Eristalinae,Mallota,1845
+1172151,Mallota fuciformis,"(Fabricius, 1794)",species,valid,,Syrphus fuciformis,Eristalinae,Mallota,1794
+1172158,Matsumyia,"Shiraki, 1949",genus,valid,,Matsumyia,Eristalinae,Matsumyia,1949
+1172160,Matsumyia berberina,"(Fabricius, 1805)",species,valid,,Eristalis berberina,Eristalinae,Matsumyia,1805
+1172159,Matsumyia jesoensis,,species,valid,,,Eristalinae,Matsumyia,
+1238479,Matsumyia oxyacanthae,"(Meigen, 1822)",species,invalid,Matsumyia berberina,Milesia oxyacanthae,Eristalinae,Matsumyia,1822
+1172237,Megasyrphus,"Dusek & Laska, 1967",genus,valid,,Megasyrphus,Syrphinae,Megasyrphus,1967
+1172238,Megasyrphus annulipes,"(Zetterstedt, 1838)",species,invalid,Megasyrphus erraticus,Scaeva annulipes,Syrphinae,Megasyrphus,1838
+1172239,Megasyrphus erraticus,"(Linnaeus, 1758)",species,valid,,Musca erraticus,Syrphinae,Megasyrphus,1758
+1245071,Megasyrphus fulvipes,"(Bigot, 1884)",species,invalid,Megasyrphus erraticus,Didea fulvipes,Syrphinae,Megasyrphus,1884
+1169525,Melangyna,"Verrall, 1901",genus,valid,,Melangyna,Syrphinae,Melangyna,1901
+1245328,Melangyna amoena,"(Loew, 1840)",species,invalid,Melangyna umbellatarum,Syrphus amoena,Syrphinae,Melangyna,1840
+1172246,Melangyna arctica,"(Zetterstedt, 1838)",species,valid,,Scaeva arctica,Syrphinae,Melangyna,1838
+1245080,Melangyna atrogena,"(Kanervo, 1934)",species,valid,,Syrphus arcticus atrogena,Syrphinae,Melangyna,1934
+1172250,Melangyna barbifrons,"(Fallén, 1817)",species,valid,,Scaeva barbifrons,Syrphinae,Melangyna,1817
+1245076,Melangyna cingulata,"(Matsumura & Adachi, 1917)",species,invalid,Melangyna compositarum,Eusyrphus cingulatus,Syrphinae,Melangyna,1917
+1172253,Melangyna compositarum,"(Verrall, 1873)",species,valid,,Syrphus compositarum,Syrphinae,Melangyna,1873
+1172259,Melangyna ericarum,"(Collin, 1946)",species,valid,,Syrphus ericarum,Syrphinae,Melangyna,1946
+1172261,Melangyna lasiophthalma,"(Zetterstedt, 1843)",species,valid,,Scaeva lasiophthalma,Syrphinae,Melangyna,1843
+1245090,Melangyna latifrons,"(Schummel, 1837)",species,invalid,Melangyna barbifrons,Syrphus latifrons,Syrphinae,Melangyna,1837
+1172265,Melangyna lucifera,"Nielsen, 1980",species,valid,,Melangyna lucifera,Syrphinae,Melangyna,1980
+1245326,Melangyna maricolor,"Enderlein, 1938",species,invalid,Melangyna quadrimaculata,Melangyna quadrimaculata var. maricolor,Syrphinae,Melangyna,1938
+1245082,Melangyna melanata,"(Kanervo, 1934)",species,invalid,Melangyna arctica,Syrphus arcticus melanata,Syrphinae,Melangyna,1934
+1245078,Melangyna motodomariensis,"(Matsumura & Adachi, 1917)",species,invalid,Melangyna barbifrons,Stenosyrphus motodomariensis,Syrphinae,Melangyna,1917
+1245084,Melangyna nasuta,"(Kanervo, 1934)",species,invalid,Melangyna arctica,Syrphus arcticus nasuta,Syrphinae,Melangyna,1934
+1245086,Melangyna nigrofaciata,"(Kanervo, 1934)",species,invalid,Melangyna arctica,Syrphus arcticus nigrofaciata,Syrphinae,Melangyna,1934
+1245102,Melangyna nikkoensis,"(Matsumura, 1918)",species,invalid,Melangyna lasiophthalma,Stenosyrphus nikkoensis,Syrphinae,Melangyna,1918
+1245091,Melangyna nitidula,"(Zetterstedt, 1838)",species,invalid,Melangyna barbifrons,Scaeva nitidula,Syrphinae,Melangyna,1838
+1245088,Melangyna pseudomaculata,"(Kanervo, 1934)",species,valid,,Syrphus arcticus pseudomaculata,Syrphinae,Melangyna,1934
+1172245,Melangyna quadrimaculata,"(Verrall, 1873)",species,valid,,Melanostoma quadrimaculata,Syrphinae,Melangyna,1873
+1245100,Melangyna saghalinensis,"(Matsumura & Adachi, 1917)",species,invalid,Melangyna lasiophthalma,Stenosyrphus lasiophthalmus var. saghalinensis,Syrphinae,Melangyna,1917
+1245098,Melangyna sexguttata,"(Meigen, 1835)",species,invalid,Melangyna lasiophthalma,Syrphus sexguttata,Syrphinae,Melangyna,1835
+1172281,Melangyna umbellatarum,"(Fabricius, 1794)",species,valid,,Syrphus umbellatarum,Syrphinae,Melangyna,1794
+1245096,Melangyna yezoensis,"(Matsumura, 1918)",species,invalid,Melangyna compositarum,Stenosyrphus yezoensis,Syrphinae,Melangyna,1918
+1172383,Melanogaster,"Rondani, 1857",genus,valid,,Melanogaster,Eristalinae,Melanogaster,1857
+1172385,Melanogaster aerosa,"(Loew, 1843)",species,valid,,Chrysogaster aerosa,Eristalinae,Melanogaster,1843
+1172415,Melanogaster hirtella,"(Loew, 1843)",species,valid,,Chrysogaster hirtella,Eristalinae,Melanogaster,1843
+1172384,Melanogaster nubilis,"Rondani, 1857",species,invalid,Melanogaster nuda,,Eristalinae,Melanogaster,1857
+1172417,Melanogaster nuda,"(Macquart, 1829)",species,valid,,Chrysogaster nuda,Eristalinae,Melanogaster,1829
+1172277,Melanostoma,"Schiner, 1860",genus,valid,,Melanostoma,Syrphinae,Melanostoma,1860
+1277778,Melanostoma angustatoides,"Kanervo, 1934",species,invalid,Melanostoma mellinum,Melanostoma mellinum var. angustatoides,Syrphinae,Melanostoma,1934
+1172480,Melanostoma certum,"Haarto & Stahls, 2014",species,valid,,Melanostoma certum,Syrphinae,Melanostoma,2014
+1277784,Melanostoma clausseni,"Barkalov, 2009",species,valid,,Melanostoma clausseni,Syrphinae,Melanostoma,2009
+1277771,Melanostoma concolor,"(Walker, 1851)",species,invalid,Melanostoma mellinum,Syrphus concolor,Syrphinae,Melanostoma,1851
+1277781,Melanostoma deficiens,"Szilády, 1940",species,invalid,Melanostoma mellinum,Melanostoma deficiens,Syrphinae,Melanostoma,1940
+1277782,Melanostoma dilatatum,"Szilády, 1940",species,invalid,Melanostoma mellinum,Melanostoma dilatatum,Syrphinae,Melanostoma,1940
+1172533,Melanostoma dubium,"(Zetterstedt, 1838)",species,invalid,Melanostoma mellinum,Scaeva dubium,Syrphinae,Melanostoma,1838
+1172926,Melanostoma dubium,"(Zetterstedt, 1838) non Zetterstedt, 1838",species,unavailable,Melanostoma certum,Scaeva dubium,Syrphinae,Melanostoma,1838
+1277760,Melanostoma facultas,"(Harris, 1780)",species,invalid,Melanostoma mellinum,Musca facultas,Syrphinae,Melanostoma,1780
+1277758,Melanostoma flavitibia,"(Enderlein, 1938)",species,invalid,Melanostoma certum,Pachysphyria dubia var. flavitibia,Syrphinae,Melanostoma,1938
+1277215,Melanostoma freyi,"(Hellén, 1949)",species,invalid,Melanostoma certum,Cheilosia (Anocheila) freyi,Syrphinae,Melanostoma,1949
+1277789,Melanostoma gracile,"(Meigen, 1822)",species,invalid,Melanostoma scalare,Syrphus gracile,Syrphinae,Melanostoma,1822
+1277773,Melanostoma inornatum,"Matsumura, 1919",species,invalid,Melanostoma mellinum,Melanostoma inornatum,Syrphinae,Melanostoma,1919
+1277774,Melanostoma interruptum,"Matsumura, 1919",species,invalid,Melanostoma mellinum,Melanostoma interruptum,Syrphinae,Melanostoma,1919
+1277769,Melanostoma laevigatum,"(Meigen, 1838)",species,invalid,Melanostoma mellinum,Syrphus laevigatum,Syrphinae,Melanostoma,1838
+1277792,Melanostoma maculosum,"(Meigen, 1822)",species,invalid,Melanostoma scalare,Syrphus maculosum,Syrphinae,Melanostoma,1822
+1277779,Melanostoma melanatum,"Kanervo, 1934",species,invalid,Melanostoma mellinum,Melanostoma mellinum var. melanatum,Syrphinae,Melanostoma,1934
+1277765,Melanostoma melitturgum,"(Meigen, 1822)",species,invalid,Melanostoma mellinum,Syrphus melitturgum,Syrphinae,Melanostoma,1822
+1172535,Melanostoma mellarium,"(Meigen, 1822)",species,valid,,Syrphus mellarium,Syrphinae,Melanostoma,1822
+1172476,Melanostoma mellinum,"(Linnaeus, 1758)",species,valid,,Musca mellinum,Syrphinae,Melanostoma,1758
+1277767,Melanostoma minutum,"(Macquart, 1829)",species,invalid,Melanostoma mellinum,Syrphus minutum,Syrphinae,Melanostoma,1829
+1277772,Melanostoma nigricorne,"Strobl, 1893",species,invalid,Melanostoma mellinum,Melanostoma mellinum var. nigricorne,Syrphinae,Melanostoma,1893
+1277780,Melanostoma obscuripes,"Kanervo, 1934",species,invalid,Melanostoma mellinum,Melanostoma mellinum var. obscuripes,Syrphinae,Melanostoma,1934
+1277775,Melanostoma ochiaianum,"Matsumura, 1919",species,invalid,Melanostoma mellinum,Melanostoma ochiaianum,Syrphinae,Melanostoma,1919
+1277776,Melanostoma ogasawarae,"Matsumura, 1919",species,invalid,Melanostoma mellinum,Melanostoma ogasawarae,Syrphinae,Melanostoma,1919
+1277777,Melanostoma sachalinense,"Matsumura, 1919",species,invalid,Melanostoma mellinum,Melanostoma sachalinense,Syrphinae,Melanostoma,1919
+1172538,Melanostoma scalare,"(Fabricius, 1794)",species,valid,,Syrphus scalare,Syrphinae,Melanostoma,1794
+1277759,Melanostoma sexpunctatum,"(Enderlein, 1938)",species,invalid,Melanostoma certum,Pachysphyria dubia var. sexpunctatum,Syrphinae,Melanostoma,1938
+1277783,Melanostoma tschernovi,"Barkalov, 2009",species,invalid,Melanostoma mellinum,Melanostoma tschernovi,Syrphinae,Melanostoma,2009
+1220849,Melanostoma unicolor,"(Macquart, 1829)",species,invalid,Melanostoma mellinum,Syrphus unicolor,Syrphinae,Melanostoma,1829
+1172634,Meligramma,"Frey, 1946",genus,valid,,Epistrophe (Meligramma),Syrphinae,Meligramma,1946
+1172639,Meligramma cingulatum,"(Egger, 1860)",species,valid,,Melanostoma cingulatum,Syrphinae,Meligramma,1860
+1245331,Meligramma flavifrons,"(Verrall, 1873)",species,invalid,Meligramma guttatum,Syrphus flavifrons,Syrphinae,Meligramma,1873
+1172637,Meligramma guttatum,"(Fallén, 1817)",species,valid,,Scaeva guttatum,Syrphinae,Meligramma,1817
+1245335,Meligramma sajanicum,"(Violovich, 1975)",species,invalid,Meligramma guttatum,Melangyna sajanica,Syrphinae,Meligramma,1975
+1245333,Meligramma savtshenkoi,"(Violovich, 1965)",species,invalid,Meligramma guttatum,Syrphus savtshenkoi,Syrphinae,Meligramma,1965
+1172700,Meligramma triangulifera,"(Zetterstedt, 1843)",species,valid,,Scaeva triangulifera,Syrphinae,Meligramma,1843
+1172748,Meliscaeva,"Frey, 1946",genus,valid,,Epistrophe (Meliscaeva),Syrphinae,Meliscaeva,1946
+1172751,Meliscaeva auricollis,"(Meigen, 1822)",species,valid,,Syrphus auricollis,Syrphinae,Meliscaeva,1822
+1172750,Meliscaeva cinctella,"(Zetterstedt, 1843)",species,valid,,Scaeva cinctella,Syrphinae,Meliscaeva,1843
+1245348,Meliscaeva cinctipes,"(Zetterstedt, 1859)",species,invalid,Meliscaeva auricollis,Scaeva cinctipes,Syrphinae,Meliscaeva,1859
+1245337,Meliscaeva decora,"(Meigen, 1822)",species,invalid,Meliscaeva auricollis,Syrphus decora,Syrphinae,Meliscaeva,1822
+1245365,Meliscaeva discolor,"(Santos-Abreu, 1924)",species,invalid,Meliscaeva auricollis,Syrphus discolor,Syrphinae,Meliscaeva,1924
+1172758,Meliscaeva fusca,"(Palma, 1864)",species,invalid,Meliscaeva auricollis,Syrphus fusca,Syrphinae,Meliscaeva,1864
+1245366,Meliscaeva intermedia,"(Santos-Abreu, 1924)",species,invalid,Meliscaeva auricollis,Syrphus intermedia,Syrphinae,Meliscaeva,1924
+1245339,Meliscaeva iris,"(Meigen, 1822)",species,invalid,Meliscaeva auricollis,Syrphus iris,Syrphinae,Meliscaeva,1822
+1245343,Meliscaeva macilenta,"(Meigen, 1838)",species,invalid,Meliscaeva auricollis,Syrphus macilenta,Syrphinae,Meliscaeva,1838
+1245345,Meliscaeva maculicornis,"(Zetterstedt, 1843)",species,invalid,Meliscaeva auricollis,Scaeva maculicornis,Syrphinae,Meliscaeva,1843
+1245341,Meliscaeva modesta,"(Meigen, 1822)",species,invalid,Meliscaeva auricollis,Syrphus modesta,Syrphinae,Meliscaeva,1822
+1172755,Meliscaeva nigritibius,"(Rondani, 1857)",species,invalid,Meliscaeva auricollis,Syrphus nigritibius,Syrphinae,Meliscaeva,1857
+1245367,Meliscaeva thoracica,"(Santos-Abreu, 1924)",species,invalid,Meliscaeva auricollis,Syrphus thoracicus,Syrphinae,Meliscaeva,1924
+1249593,Melithreptus,"Loew, 1840",genus,invalid,Sphaerophoria,Melithreptus,Syrphinae,Sphaerophoria,1840
+1167948,Merodon,"Meigen, 1803",genus,valid,,Merodon,Eristalinae,Merodon,1803
+1172906,Merodon aberrans,"Egger, 1860",species,valid,,Merodon aberrans,Eristalinae,Merodon,1860
+1172909,Merodon abruzzensis,"(van der Goot, 1969)",species,valid,,Lampetia abruzzensis,Eristalinae,Merodon,1969
+1172973,Merodon aeneus,"Meigen, 1822",species,invalid,Merodon aureus,Merodon aeneus,Eristalinae,Merodon,1822
+1172911,Merodon aerarius,"Rondani, 1857",species,invalid,Merodon aureus,Merodon aerarius,Eristalinae,Merodon,1857
+1172913,Merodon albifrons,"Meigen, 1822",species,valid,,Merodon albifrons,Eristalinae,Merodon,1822
+1173536,Merodon alexeji,"Paramonov, 1925",species,invalid,Merodon serrulatus,Merodon alexeji,Eristalinae,Merodon,1925
+1172965,Merodon analis,"Meigen, 1822",species,valid,,Merodon analis,Eristalinae,Merodon,1822
+1172968,Merodon armipes,"Rondani, 1843",species,valid,,Merodon armipes,Eristalinae,Merodon,1843
+1172969,Merodon atratus,"(Oldenberg, 1919)",species,valid,,Lampetia cinerea var. atratus,Eristalinae,Merodon,1919
+1172912,Merodon aureus,"Fabricius, 1805",species,valid,,Merodon aureus,Eristalinae,Merodon,1805
+1172974,Merodon aurifer,"Loew, 1862",species,valid,,Merodon aurifer,Eristalinae,Merodon,1862
+1172977,Merodon avidus,"(Rossi, 1790)",species,valid,,Syrphus avidus,Eristalinae,Merodon,1790
+1173070,Merodon bulborum,"Rondani, 1845",species,invalid,Merodon equestris,Merodon bulborum,Eristalinae,Merodon,1845
+1173016,Merodon canipilus,"Rondani, 1865",species,invalid,Merodon clavipes,Merodon canipilus,Eristalinae,Merodon,1865
+1172971,Merodon cinereus,"(Fabricius, 1794)",species,valid,,Syrphus cinereus,Eristalinae,Merodon,1794
+1172904,Merodon clavipes,"(Fabricius, 1781)",species,valid,,Syrphus clavipes,Eristalinae,Merodon,1781
+1173017,Merodon clunipes,"Sack, 1913",species,valid,,Merodon clunipes,Eristalinae,Merodon,1913
+1172966,Merodon constans,"(Rossi, 1794)",species,valid,,Syrphus constans,Eristalinae,Merodon,1794
+1173541,Merodon crymensis,"Paramonov, 1925",species,invalid,Merodon trebevicensis,Merodon crymensis,Eristalinae,Merodon,1925
+1172976,Merodon distinctus,"Palma, 1864",species,invalid,Merodon aurifer,Merodon distinctus,Eristalinae,Merodon,1864
+1173062,Merodon eques,"(Fabricius, 1805)",species,valid,,Milesia eques,Eristalinae,Merodon,1805
+1173064,Merodon equestris,"(Fabricius, 1794)",species,valid,,Syrphus equestris,Eristalinae,Merodon,1794
+1173077,Merodon femoratus,"Sack, 1913",species,valid,,Merodon femoratus,Eristalinae,Merodon,1913
+1173066,Merodon flavicans,"(Fabricius, 1794)",species,invalid,Merodon equestris,Syrphus flavicans,Eristalinae,Merodon,1794
+1173078,Merodon flavus,"Sack, 1913",species,valid,,Merodon flavus,Eristalinae,Merodon,1913
+1173079,Merodon funestus,"(Fabricius, 1794)",species,valid,,Syrphus funestus,Eristalinae,Merodon,1794
+1173082,Merodon geniculatus,"Strobl, 1909",species,valid,,Merodon geniculatus,Eristalinae,Merodon,1909
+1173086,Merodon graecus,"Loew, 1862",species,invalid,Merodon graecus,Merodon graecus,Eristalinae,Merodon,1862
+1173087,Merodon graecus,"Walker, 1852",species,invalid,Merodon avidus,Merodon graecus,Eristalinae,Merodon,1852
+1173009,Merodon gravipes,"(Rossi, 1790)",species,invalid,Merodon clavipes,Syrphus gravipes,Eristalinae,Merodon,1790
+1173096,Merodon italicus,"Rondani, 1845",species,invalid,Merodon natans,Merodon italicus,Eristalinae,Merodon,1845
+1173085,Merodon loewi,"van der Goot, 1964",species,valid,,Merodon loewi,Eristalinae,Merodon,1964
+1173095,Merodon longicornis,"Sack, 1913",species,valid,,Merodon longicornis,Eristalinae,Merodon,1913
+1173432,Merodon mariae,"Hurkmans, 1993",species,invalid,Merodon rubidiventris,Merodon mariae,Eristalinae,Merodon,1993
+1173102,Merodon melancholicus,"(Fabricius, 1794)",species,invalid,Merodon natans,Syrphus melancholicus,Eristalinae,Merodon,1794
+1173098,Merodon minutus,"Strobl, 1893",species,valid,,Merodon minutus,Eristalinae,Merodon,1893
+1173099,Merodon moenium,"Wiedemann, 1822",species,valid,,Merodon moenium,Eristalinae,Merodon,1822
+1173020,Merodon montanus,"Rondani, 1857",species,invalid,Merodon constans,Merodon montanus,Eristalinae,Merodon,1857
+1173434,Merodon mucronatus,"Rondani, 1857",species,invalid,Merodon ruficornis,Merodon mucronatus,Eristalinae,Merodon,1857
+1173071,Merodon narcissi,"(Fabricius, 1805)",species,invalid,Merodon equestris,Eristalis narcissi,Eristalinae,Merodon,1805
+1173097,Merodon natans,"(Fabricius, 1794)",species,valid,,Syrphus natans,Eristalinae,Merodon,1794
+1173105,Merodon nigritarsis,"Rondani, 1845",species,valid,,Merodon nigritarsis,Eristalinae,Merodon,1845
+1173076,Merodon nigrithorax,"Bezzi, 1900",species,invalid,Merodon equestris,Merodon equestris var. nigrithorax,Eristalinae,Merodon,1900
+1173107,Merodon nitens,"Hurkmans & Vujic, 2020",species,valid,,Merodon nitens,Eristalinae,Merodon,2020
+1172907,Merodon obscuripennis,"Palma, 1864",species,invalid,Merodon aberrans,Merodon obscuripennis,Eristalinae,Merodon,1864
+1173108,Merodon obscuritarsis,"Strobl, 1909",species,valid,,Merodon spinipes var. obscuritarsis,Eristalinae,Merodon,1909
+1173111,Merodon planiceps,"Loew, 1862",species,valid,,Merodon planiceps,Eristalinae,Merodon,1862
+1173112,Merodon pruni,"(Rossi, 1790)",species,valid,,Syrphus pruni,Eristalinae,Merodon,1790
+1173006,Merodon pudicus,"Rondani, 1857",species,invalid,Merodon cinereus,Merodon pudicus,Eristalinae,Merodon,1857
+1173430,Merodon rubidiventris,"Costa, 1884",species,valid,,Merodon rubidiventris,Eristalinae,Merodon,1884
+1173433,Merodon ruficornis,"Meigen, 1822",species,valid,,Merodon ruficornis,Eristalinae,Merodon,1822
+1172979,Merodon rufitibius,"Rondani, 1845",species,invalid,Merodon avidus,Merodon rufitibius,Eristalinae,Merodon,1845
+1173435,Merodon rufus,"Meigen, 1838",species,valid,,Merodon rufus,Eristalinae,Merodon,1838
+1173014,Merodon senilis,"Meigen, 1822",species,invalid,Merodon clavipes,Merodon senilis,Eristalinae,Merodon,1822
+1173535,Merodon serrulatus,"Wiedemann, 1822",species,valid,,Merodon serrulatus,Eristalinae,Merodon,1822
+1173114,Merodon sicanus,"Rondani, 1845",species,invalid,Merodon pruni,Merodon sicanus,Eristalinae,Merodon,1845
+1172975,Merodon spinipes,"(Fabricius, 1794)",species,valid,,Syrphus spinipes,Eristalinae,Merodon,1794
+1173537,Merodon splendens,"Hurkmans, 1993",species,valid,,Merodon splendens,Eristalinae,Merodon,1993
+1173007,Merodon subfasciatus,"Rondani, 1845",species,invalid,Merodon cinereus,Merodon subfasciatus,Eristalinae,Merodon,1845
+1173436,Merodon submetallicus,"Rondani, 1857",species,invalid,Merodon rufus,Merodon submetallicus,Eristalinae,Merodon,1857
+1173538,Merodon toscanus,"Hurkmans, 1993",species,valid,,Merodon toscanus,Eristalinae,Merodon,1993
+1173539,Merodon trebevicensis,"Strobl, 1900",species,valid,,Merodon mucronatus var. trebevicensis,Eristalinae,Merodon,1900
+1173721,Merodon triangulum,"Vujic, Radenkovic S & Hurkmans, 2020",species,valid,,Merodon triangulum,Eristalinae,Merodon,2020
+1173726,Merodon trochantericus,"Costa, 1884",species,valid,,,Eristalinae,Merodon,1884
+1173074,Merodon tuberculatus,"Rondani, 1845",species,invalid,Merodon equestris,Merodon tuberculatus,Eristalinae,Merodon,1845
+1173727,Merodon unicolor,"Strobl, 1909",species,invalid,Merodon aureus,Merodon aeneus var. unicolor,Eristalinae,Merodon,1909
+1172914,Merodon varius,"Rondani, 1845",species,invalid,Merodon albifrons,Merodon varius,Eristalinae,Merodon,1845
+1173731,Merodon velox,"Loew, 1869",species,valid,,Merodon velox,Eristalinae,Merodon,1869
+1167939,Merodontini,"Edwards, 1915",tribe,valid,,,Eristalinae,,1915
+1173759,Mesembrius,"Rondani, 1857",genus,valid,,Mesembrius,Eristalinae,Mesembrius,1857
+1173760,Mesembrius peregrinus,"(Loew, 1846)",species,valid,,Helophilus peregrinus,Eristalinae,Mesembrius,1846
+1177518,Mesosyrphus,"Matsumura, 1917",genus,invalid,Melangyna,Mesosyrphus,Syrphinae,Melangyna,1917
+1177519,Mesosyrphus constrictus,,species,valid,,,Syrphinae,Mesosyrphus,
+1169067,Metasyrphus,"Matsumura & Adachi, 1917",genus,invalid,Eupeodes,Metasyrphus,Syrphinae,Eupeodes,1917
+1173764,Microdon,"Meigen, 1803",genus,valid,,Microdon,Microdontinae,Microdon,1803
+1173766,Microdon analis,"(Macquart, 1842)",species,valid,,Aphritis analis,Microdontinae,Microdon,1842
+1173818,Microdon apiarius,"(Fabricius, 1781)",species,invalid,Microdon mutabilis,Syrphus apiarius,Microdontinae,Microdon,1781
+1173768,Microdon auropubescens,,species,valid,,,Microdontinae,Microdon,
+1173824,Microdon brevicornis,"Egger, 1862",species,invalid,Microdon brevicornis,Microdon brevicornis,Microdontinae,Microdon,1862
+1173825,Microdon brevicornis,"Loew, 1858",species,valid,,,Microdontinae,Microdon,1858
+1173811,Microdon devius,"(Linnaeus, 1761)",species,valid,,Musca devius,Microdontinae,Microdon,1761
+1173823,Microdon eggeri,"Mik, 1897",species,invalid,Microdon analis,Microdon eggeri,Microdontinae,Microdon,1897
+1173822,Microdon miki,"Doczkal & Schmid, 1999",species,valid,,Microdon miki,Microdontinae,Microdon,1999
+1173765,Microdon mutabilis,"(Linnaeus, 1758)",species,valid,,Musca mutabilis,Microdontinae,Microdon,1758
+1173826,Microdon myrmicae,"Schonrogge, Barr, Wardlaw, Napper, Gardner, Breen, Elmes & Thomas, 2002",species,valid,,Microdon myrmicae,Microdontinae,Microdon,2002
+1173763,Microdontinae,"Rondani, 1845",subfamily,valid,,,Microdontinae,,1845
+1096015,Milesia,"Latreille, 1804",genus,valid,,Milesia,Eristalinae,Milesia,1804
+1173981,Milesia crabroniformis,"(Fabricius, 1775)",species,valid,,Syrphus crabroniformis,Eristalinae,Milesia,1775
+1173990,Milesia fulminans,"(Fabricius, 1805)",species,invalid,Milesia semiluctifera,Eristalis fulminans,Eristalinae,Milesia,1805
+1173984,Milesia gigas,"(Rossi, 1790)",species,invalid,Milesia crabroniformis,Syrphus gigas,Eristalinae,Milesia,1790
+1173986,Milesia semiluctifera,"(Villers, 1789)",species,valid,,Musca semiluctifera,Eristalinae,Milesia,1789
+1173988,Milesia splendida,"(Rossi, 1790)",species,invalid,Milesia semiluctifera,Syrphus splendida,Eristalinae,Milesia,1790
+1100373,Milesiina,"Rondani, 1845",subtribe,valid,,,Eristalinae,,1845
+1095375,Milesiini,"Rondani, 1844",tribe,valid,,Milesiellae,Eristalinae,,1845
+1100123,Mulio,"Fabricius, 1798",genus,invalid,Chrysotoxum,Mulio,Syrphinae,Chrysotoxum,1798
+1136290,Myathropa,"Rondani, 1845",genus,valid,,Myathropa,Eristalinae,Myathropa,1845
+1173993,Myathropa florea,"(Linnaeus, 1758)",species,valid,,Musca florea,Eristalinae,Myathropa,1758
+1174193,Myiolepta [sic],"Newman, 1838",genus,unavailable,Myolepta,,Eristalinae,Myolepta,1841
+1172083,Myolepta,"Newman, 1838",genus,valid,,Myolepta,Eristalinae,Myolepta,1838
+1174182,Myolepta dubia,"(Fabricius, 1805)",species,valid,,Thereva dubia,Eristalinae,Myolepta,1805
+1174176,Myolepta luteola,"(Gmelin, 1790)",species,invalid,Myolepta dubia,Musca luteola,Eristalinae,Myolepta,1790
+1174190,Myolepta nigritarsis,"Coe, 1957",species,valid,,Myolepta nigritarsis,Eristalinae,Myolepta,1957
+1174192,Myolepta obscura,"Becher, 1882",species,valid,,Myiolepta [sic] obscura,Eristalinae,Myolepta,1882
+1174195,Myolepta potens,"(Harris, 1780)",species,valid,,Musca potens,Eristalinae,Myolepta,1780
+1174188,Myolepta vara,"(Panzer, 1797)",species,valid,,Syrphus vara,Eristalinae,Myolepta,1797
+1174415,Neoascia,"Williston, 1887",genus,valid,,Neoascia (Neoascia),Eristalinae,Neoascia,1887
+1174432,Neoascia (Neoascia),"Williston, 1887",subgenus,valid,,Neoascia (Neoascia),Eristalinae,Neoascia,1887
+1174439,Neoascia (Neoascia) annexa,"(Müller, 1776)",species,valid,,Musca annexa,Eristalinae,Neoascia,1776
+1174446,Neoascia (Neoascia) floralis,"(Meigen, 1822)",species,invalid,Neoascia (Neoascia) podagrica,Ascia floralis,Eristalinae,Neoascia,1822
+1174420,Neoascia (Neoascia) podagrica,"(Fabricius, 1775)",species,valid,,Syrphus podagrica,Eristalinae,Neoascia,1775
+1174679,Neoascia (Neoascia) tenur,"(Harris, 1780)",species,valid,,Musca tenur,Eristalinae,Neoascia,1780
+1174433,Neoascia (Neoasciella),"Stackelberg, 1965",subgenus,valid,,Neoascia (Neoasciella),Eristalinae,Neoascia,1965
+1174658,Neoascia (Neoasciella) dispar,"(Meigen, 1822)",species,invalid,Neoascia (Neoasciella) meticulosa,Ascia dispar,Eristalinae,Neoascia,1822
+1174437,Neoascia (Neoasciella) interrupta,"(Meigen, 1822)",species,valid,,Ascia interrupta,Eristalinae,Neoascia,1822
+1174450,Neoascia (Neoasciella) meticulosa,"(Scopoli, 1763)",species,valid,,Musca meticulosa,Eristalinae,Neoascia,1763
+1174448,Neoascia (Neoasciella) obliqua,"Coe, 1940",species,valid,,Neoascia obliqua,Eristalinae,Neoascia,1940
+1174774,Neocnemodon,"Goffe, 1944",genus,valid,,Neocnemodon,Pipizinae,Neocnemodon,1944
+1433579,Neocnemodon acuminata,"(Loew, 1840)",species,invalid,Neocnemodon vitripennis,Pipiza acuminatus,Pipizinae,Neocnemodon,1840
+1174892,Neocnemodon aphidiphagus,"(Costa, 1853)",species,invalid,Neocnemodon vitripennis,Pipiza aphidiphagus,Pipizinae,Neocnemodon,1853
+1174781,Neocnemodon brevidens,"(Egger, 1866)",species,valid,,Cnemodon brevidens,Pipizinae,Neocnemodon,1866
+1433580,Neocnemodon dreyfusiae,"(Delucchi & Pschorn-Walcher, 1955)",species,invalid,Neocnemodon vitripennis,Cnemodon dreyfusiae,Pipizinae,Neocnemodon,1955
+1174783,Neocnemodon fulvimanus,"(Zetterstedt, 1843)",species,valid,,Pipiza fulvimanus,Pipizinae,Neocnemodon,1843
+1174880,Neocnemodon larusi,"(Vujic, 1999)",species,valid,,Heringia (Neocnemodon) larusi,Pipizinae,Neocnemodon,1999
+1174779,Neocnemodon latitarsis,"(Egger, 1866)",species,valid,,Cnemodon latitarsis,Pipizinae,Neocnemodon,1866
+1433560,Neocnemodon micans,"(van Doesburg, 1949)",species,invalid,Neocnemodon brevidens,Cnemodon micans,Pipizinae,Neocnemodon,1949
+1174883,Neocnemodon pubescens,"(Delucchi & Pschorn-Walcher, 1955)",species,valid,,Cnemodon pubescens,Pipizinae,Neocnemodon,1955
+1174886,Neocnemodon vitripennis,"(Meigen, 1822)",species,valid,,Pipiza vitripennis,Pipizinae,Neocnemodon,1822
+1523064,Nephomyia,"Matsumura, 1916",genus,invalid,Cheilosia,Nephomyia,Eristalinae,Cheilosia,1916
+1523065,Nephomyia bombiformis,,species,valid,,,Eristalinae,Nephomyia,
+1249594,Nesosyrphus,"Frey, 1945",genus,invalid,Sphaerophoria,Sphaerophoria (Nesosyrphus),Syrphinae,Sphaerophoria,1945
+1249595,Nesosyrphus nigra,,species,valid,,,Syrphinae,Nesosyrphus,
+1214688,Olbiosyrphus,"Mik, 1897",genus,invalid,Xanthogramma,Olbiosyrphus,Syrphinae,Xanthogramma,1897
+1174916,Orthoneura [sic],"Macquart, 1829",genus,unavailable,Orthonevra,Orthoneura [sic],Eristalinae,Orthonevra,1843
+1174914,Orthonevra,"Macquart, 1829",genus,valid,,Orthonevra,Eristalinae,Orthonevra,1829
+1174931,Orthonevra brevicornis,"(Loew, 1843)",species,valid,,Chrysogaster brevicornis,Eristalinae,Orthonevra,1843
+1174915,Orthonevra elegans,"(Meigen, 1822)",species,valid,,Chrysogaster elegans,Eristalinae,Orthonevra,1822
+1174937,Orthonevra frontalis,"(Loew, 1843)",species,valid,,Chrysogaster frontalis,Eristalinae,Orthonevra,1843
+1174945,Orthonevra geniculata,"(Meigen, 1830)",species,valid,,Chrysogaster geniculata,Eristalinae,Orthonevra,1830
+1174967,Orthonevra nigricollis,"(Meigen, 1822)",species,invalid,Orthonevra nobilis,Chrysogaster nigricollis,Eristalinae,Orthonevra,1822
+1174949,Orthonevra nobilis,"(Fallén, 1817)",species,valid,,Eristalis nobilis,Eristalinae,Orthonevra,1817
+1174960,Orthonevra plumbago,"(Loew, 1840)",species,valid,,Chrysogaster plumbago,Eristalinae,Orthonevra,1840
+1174964,Orthonevra tristis,"(Loew, 1871)",species,valid,,Chrysogaster tristis,Eristalinae,Orthonevra,1871
+1174942,Orthonevra venusta,"(Rondani, 1856)",species,invalid,Orthonevra frontalis,Campeneura venusta,Eristalinae,Orthonevra,1856
+1277757,Pachysphyria,"Enderlein, 1938",genus,invalid,Platycheirus,Pachysphyria,Syrphinae,Platycheirus,1938
+1174983,Palumbia,"Rondani, 1865",genus,valid,,Palumbia,Eristalinae,Palumbia,1865
+1174998,Palumbia bellieri,"(Bigot, 1861)",species,valid,,Sphixea bellieri,Eristalinae,Palumbia,1861
+1174985,Palumbia sicula,"Rondani, 1865",species,invalid,Palumbia bellieri,Palumbia sicula,Eristalinae,Palumbia,1865
+1175218,Paragini,"Glumac, 1961",tribe,valid,,,Syrphinae,,1961
+1175219,Paragus,"Latreille, 1804",genus,valid,,Paragus (Paragus),Syrphinae,Paragus,1804
+1175224,Paragus (Pandasyophthalmus),"Stuckenberg, 1954",subgenus,valid,,Paragus (Pandasyophthalmus),Syrphinae,Paragus,1954
+1305257,Paragus (Pandasyophthalmus) aeneus,"Meigen, 1822",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus aeneus,Syrphinae,Paragus,1822
+1305262,Paragus (Pandasyophthalmus) analis,"(Macquart, 1839)",species,invalid,Paragus (Pandasyophthalmus) tibialis,Ascia analis,Syrphinae,Paragus,1839
+1175954,Paragus (Pandasyophthalmus) ascoensis,"Goeldlin de Tiefenau & Lucas, 1981",species,valid,,Paragus (Pandasyophthalmus) ascoensis,Syrphinae,Paragus,1981
+1176997,Paragus (Pandasyophthalmus) coadunatus,"Rondani, 1847",species,invalid,Paragus (Pandasyophthalmus) haemorrhous,Paragus coadunatus,Syrphinae,Paragus,1847
+1176999,Paragus (Pandasyophthalmus) coadunatus,,species,valid,,,Syrphinae,Paragus,
+1177463,Paragus (Pandasyophthalmus) coadunatus,"Goeldlin de Tiefenau, 1976 non Rondani, 1847",species,unavailable,Paragus (Pandasyophthalmus) mundus,Paragus (Pandasyophthalmus) coadunatus,Syrphinae,Paragus,1976
+1176203,Paragus (Pandasyophthalmus) constrictus,"Šimic, 1986",species,valid,,Paragus (Pandasyophthalmus) constrictus,Syrphinae,Paragus,1986
+1305255,Paragus (Pandasyophthalmus) coreanus,"Shiraki, 1930",species,invalid,Paragus (Pandasyophthalmus) haemorrhous,Paragus coreanus,Syrphinae,Paragus,1930
+1305267,Paragus (Pandasyophthalmus) dispar,"Schummel, 1843",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus dispar,Syrphinae,Paragus,1843
+1305258,Paragus (Pandasyophthalmus) femoratus,"Meigen, 1822",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus femoratus,Syrphinae,Paragus,1822
+1176931,Paragus (Pandasyophthalmus) haemorrhous,"Meigen, 1822",species,valid,,Paragus haemorrhous,Syrphinae,Paragus,1822
+1175225,Paragus (Pandasyophthalmus) longiventris,,species,valid,,,Syrphinae,Paragus,
+1305294,Paragus (Pandasyophthalmus) meridionalis,"Becker, 1921",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus tibialis var. meridionalis,Syrphinae,Paragus,1921
+1305295,Paragus (Pandasyophthalmus) mongolicus,"Kanervo, 1938",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus tibialis var. mongolicus,Syrphinae,Paragus,1938
+1176993,Paragus (Pandasyophthalmus) mundus,"Wollaston, 1858",species,valid,,Paragus mundus,Syrphinae,Paragus,1858
+1305264,Paragus (Pandasyophthalmus) nigritus,"Gimmerthal, 1842",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus nigritus,Syrphinae,Paragus,1842
+1305278,Paragus (Pandasyophthalmus) numida,"Macquart, 1847",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus numida,Syrphinae,Paragus,1847
+1305259,Paragus (Pandasyophthalmus) obscurus,"Meigen, 1822",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus obscurus,Syrphinae,Paragus,1822
+1305285,Paragus (Pandasyophthalmus) ogasawarae,"Matsumura, 1916",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus ogasawarae,Syrphinae,Paragus,1916
+1305254,Paragus (Pandasyophthalmus) pallipes,"Matsumura, 1916",species,invalid,Paragus (Pandasyophthalmus) haemorrhous,Paragus pallipes,Syrphinae,Paragus,1916
+1305250,Paragus (Pandasyophthalmus) sigillatus,"Curtis, 1836",species,invalid,Paragus (Pandasyophthalmus) haemorrhous,Paragus sigillatus,Syrphinae,Paragus,1836
+1305287,Paragus (Pandasyophthalmus) tamagawanus,"Matsumura & Adachi, 1916",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus tamagawanus,Syrphinae,Paragus,1916
+1176998,Paragus (Pandasyophthalmus) tibialis,"(Fallén, 1817)",species,valid,,Pipiza tibialis,Syrphinae,Paragus,1817
+1305253,Paragus (Pandasyophthalmus) trianguliferus,"Zetterstedt, 1838",species,invalid,Paragus (Pandasyophthalmus) haemorrhous,Paragus trianguliferus,Syrphinae,Paragus,1838
+1305284,Paragus (Pandasyophthalmus) varipes,"(Bigot, 1880)",species,invalid,Paragus (Pandasyophthalmus) tibialis,Orthonevra varipes,Syrphinae,Paragus,1880
+1305261,Paragus (Pandasyophthalmus) zonatus,"Meigen, 1822",species,invalid,Paragus (Pandasyophthalmus) tibialis,Paragus zonatus,Syrphinae,Paragus,1822
+1175221,Paragus (Paragus),"Latreille, 1804",subgenus,valid,,Paragus (Paragus),Syrphinae,Paragus,1804
+1175226,Paragus (Paragus) absidatus,"Goeldlin de Tiefenau, 1971",species,valid,,Paragus (Paragus) absidatus,Syrphinae,Paragus,1971
+1220898,Paragus (Paragus) aegyptius,"Macquart, 1850",species,invalid,Paragus (Paragus) compeditus,Paragus (Paragus) aegyptius,Syrphinae,Paragus,1850
+1175671,Paragus (Paragus) albifrons,"(Fallén, 1817)",species,valid,,Pipiza albifrons,Syrphinae,Paragus,1817
+1428557,Paragus (Paragus) albifrons,"Wiedemann, 1822",species,invalid,Paragus (Paragus) quadrifasciatus,Paragus albifrons,Syrphinae,Paragus,1822
+1428564,Paragus (Paragus) algirus,"Macquart, 1846",species,invalid,Paragus (Paragus) strigatus,Paragus algirus,Syrphinae,Paragus,1846
+1176058,Paragus (Paragus) antoinettae,"Goeldlin de Tiefenau & Lucas, 1981",species,invalid,Paragus (Paragus) bradescui,Paragus (Paragus) antoinettae,Syrphinae,Paragus,1981
+1331866,Paragus (Paragus) arcuatus,"Meigen, 1822",species,invalid,Paragus (Paragus) bicolor,Paragus arcuatus,Syrphinae,Paragus,1822
+1175220,Paragus (Paragus) bicolor,"(Fabricius, 1794)",species,valid,,Syrphus bicolor,Syrphinae,Paragus,1794
+1428558,Paragus (Paragus) bifasciatus,"Macquart, 1834",species,invalid,Paragus (Paragus) quadrifasciatus,Paragus bifasciatus,Syrphinae,Paragus,1834
+1428563,Paragus (Paragus) bimaculatus,"Wiedemann, 1824",species,invalid,Paragus (Paragus) strigatus,Paragus bimaculatus,Syrphinae,Paragus,1824
+1175961,Paragus (Paragus) bradescui,"Stănescu, 1981",species,valid,,Paragus (Paragus) bradescui,Syrphinae,Paragus,1981
+1176067,Paragus (Paragus) cinctus,"Schiner & Egger, 1853",species,valid,,Paragus (Paragus) cinctus,Syrphinae,Paragus,1853
+1176072,Paragus (Paragus) compeditus,"Wiedemann, 1830",species,valid,,Paragus (Paragus) compeditus,Syrphinae,Paragus,1830
+1177040,Paragus (Paragus) concinnus,"(Wiedemann, 1822)",species,invalid,Paragus (Paragus) quadrifasciatus,Syrphus concinnus,Syrphinae,Paragus,1822
+1176069,Paragus (Paragus) ebracatus,"Rondani, 1857",species,invalid,Paragus (Paragus) cinctus,Paragus (Paragus) ebracatus,Syrphinae,Paragus,1857
+1176071,Paragus (Paragus) excalceatus,"Rondani, 1868",species,invalid,Paragus (Paragus) cinctus,Paragus (Paragus) excalceatus,Syrphinae,Paragus,1868
+1176212,Paragus (Paragus) finitimus,"Goeldlin de Tiefenau, 1971",species,valid,,Paragus (Paragus) finitimus,Syrphinae,Paragus,1971
+1176986,Paragus (Paragus) gorgus,"Vujic & Radenkovic S, 1999",species,invalid,Paragus (Paragus) majoranae,Paragus (Paragus) gorgus,Syrphinae,Paragus,1999
+1175964,Paragus (Paragus) hermonensis,"Kaplan, 1981",species,valid,,Paragus (Paragus) hermonensis,Syrphinae,Paragus,1981
+1176934,Paragus (Paragus) hyalopteri,"Marcos & Rojo, 1994",species,valid,,Paragus (Paragus) hyalopteri,Syrphinae,Paragus,1994
+1176070,Paragus (Paragus) intermedius,"Palma, 1864",species,invalid,Paragus (Paragus) cinctus,Paragus (Paragus) intermedius,Syrphinae,Paragus,1864
+1331864,Paragus (Paragus) lacerus,"Loew, 1840",species,invalid,Paragus (Paragus) albifrons,Paragus (Paragus) lacerus,Syrphinae,Paragus,1840
+1175952,Paragus (Paragus) lavendulae,"Rondani, 1865",species,invalid,Paragus (Paragus) albifrons,Paragus (Paragus) lavendulae,Syrphinae,Paragus,1865
+1331883,Paragus (Paragus) luteus,"Brunetti, 1907",species,invalid,Paragus (Paragus) compeditus,Paragus luteus,Syrphinae,Paragus,1907
+1331865,Paragus (Paragus) macularis,"Szilády, 1940",species,invalid,Paragus (Paragus) albifrons,Paragus albifrons var. macularis,Syrphinae,Paragus,1940
+1176937,Paragus (Paragus) majoranae,"Rondani, 1857",species,valid,,Paragus (Paragus) majoranae,Syrphinae,Paragus,1857
+1331882,Paragus (Paragus) nitidissimus,"Costa, 1878",species,invalid,Paragus (Paragus) compeditus,Paragus nitidissimus,Syrphinae,Paragus,1878
+1177000,Paragus (Paragus) oltenicus,"Stănescu, 1977",species,valid,,Paragus (Paragus) oltenicus,Syrphinae,Paragus,1977
+1177033,Paragus (Paragus) pecchiolii,"Rondani, 1857",species,valid,,Paragus pecchiolii,Syrphinae,Paragus,1857
+1331889,Paragus (Paragus) productus,"Schiner, 1862",species,invalid,Paragus (Paragus) punctulatus,Paragus productus,Syrphinae,Paragus,1862
+1428559,Paragus (Paragus) pulcherrimus,"Strobl, 1893",species,invalid,Paragus (Paragus) quadrifasciatus,Paragus pulcherrimus,Syrphinae,Paragus,1893
+1177036,Paragus (Paragus) punctulatus,"Zetterstedt, 1838",species,valid,,Paragus punctulatus,Syrphinae,Paragus,1838
+1177038,Paragus (Paragus) quadrifasciatus,"Meigen, 1822",species,valid,,Paragus quadrifasciatus,Syrphinae,Paragus,1822
+1331869,Paragus (Paragus) ruficauda,"Zetterstedt, 1843",species,invalid,Paragus (Paragus) bicolor,Paragus ruficauda,Syrphinae,Paragus,1843
+1331881,Paragus (Paragus) rufipes,"Szilády, 1940",species,invalid,Paragus (Paragus) cinctus,Paragus cinctus var. rufipes,Syrphinae,Paragus,1940
+1331890,Paragus (Paragus) sanktmaurisii,"Becker, 1921",species,invalid,Paragus (Paragus) punctulatus,Paragus tibialis var. sanktmaurisii,Syrphinae,Paragus,1921
+1177042,Paragus (Paragus) sexarcuatus,"Bigot, 1862",species,valid,,Paragus sexarcuatus,Syrphinae,Paragus,1862
+1177253,Paragus (Paragus) sexmaculatus,"Bezzi, 1895",species,invalid,Paragus (Paragus) strigatus,Paragus bicolor sexmaculatus,Syrphinae,Paragus,1895
+1177044,Paragus (Paragus) strigatus,"Meigen, 1822",species,valid,,Paragus strigatus,Syrphinae,Paragus,1822
+1177259,Paragus (Paragus) tacchetii,"Rondani, 1865",species,invalid,Paragus (Paragus) bicolor,Paragus tacchetii,Syrphinae,Paragus,1865
+1331868,Paragus (Paragus) taeniatus,"Meigen, 1822",species,invalid,Paragus (Paragus) bicolor,Paragus taeniatus,Syrphinae,Paragus,1822
+1177035,Paragus (Paragus) tarsatus,"Rondani, 1857",species,invalid,Paragus (Paragus) pecchiolii,Paragus tarsatus,Syrphinae,Paragus,1857
+1177255,Paragus (Paragus) testaceus,"Meigen, 1822",species,invalid,Paragus (Paragus) bicolor,Paragus testaceus,Syrphinae,Paragus,1822
+1428561,Paragus (Paragus) variofasciatus,"Becker, 1907",species,invalid,Paragus (Paragus) quadrifasciatus,Paragus variofasciatus,Syrphinae,Paragus,1907
+1222308,Paragus absidiatus,"Goeldlin de Tiefenau, 1971",species,valid,,Paragus absidiatus,Syrphinae,Paragus,1971
+1331867,Paragus ater,"Meigen, 1822",species,invalid,Paragus (Paragus) bicolor,Paragus ater,Syrphinae,Paragus,1822
+1428562,Paragus nohirae,"Matsumura, 1916",species,invalid,Paragus (Paragus) quadrifasciatus,Paragus nohirae,Syrphinae,Paragus,1916
+1668290,Paragus testaceus,Fabricius,species,valid,,,Syrphinae,Paragus,
+1540179,Paragus tibilias,Fallén,species,valid,,,Syrphinae,Paragus,
+1177515,Parasyrphus,"Matsumura, 1917",genus,valid,,Syrphus (Parasyrphus),Syrphinae,Parasyrphus,1917
+1177517,Parasyrphus aeneostoma,"Matsumura, 1917",species,valid,,,Syrphinae,Parasyrphus,1917
+1177520,Parasyrphus annulatus,"(Zetterstedt, 1838)",species,valid,,Scaeva annulatus,Syrphinae,Parasyrphus,1838
+1249389,Parasyrphus distinctus,"(Kanervo, 1934)",species,invalid,Parasyrphus tarsatus,Syrphus tarsatus var. distinctus,Syrphinae,Parasyrphus,1934
+1249390,Parasyrphus immaculatus,"(Kanervo, 1934)",species,invalid,Parasyrphus tarsatus,Syrphus tarsatus var. immaculatus,Syrphinae,Parasyrphus,1934
+1177905,Parasyrphus kirgizorum,"(Peck, 1969)",species,valid,,Syrphus kirgizorum,Syrphinae,Parasyrphus,1969
+1177909,Parasyrphus lineola,"(Zetterstedt, 1843)",species,valid,,Scaeva lineola,Syrphinae,Parasyrphus,1843
+1178488,Parasyrphus macularis,"(Zetterstedt, 1843)",species,valid,,Scaeva macularis,Syrphinae,Parasyrphus,1843
+1178493,Parasyrphus malinellus,"(Collin, 1952)",species,valid,,Syrphus malinellus,Syrphinae,Parasyrphus,1952
+1249388,Parasyrphus nigrigena,"(Matsumura, 1917)",species,invalid,Parasyrphus nigritarsis,Syrphus nigrigena,Syrphinae,Parasyrphus,1917
+1178496,Parasyrphus nigritarsis,"(Zetterstedt, 1843)",species,valid,,Scaeva nigritarsis,Syrphinae,Parasyrphus,1843
+1178726,Parasyrphus punctulatus,"(Verrall, 1873)",species,valid,,Syrphus punctulatus,Syrphinae,Parasyrphus,1873
+1178736,Parasyrphus relictus,"(Zetterstedt, 1838)",species,valid,,Scaeva relictus,Syrphinae,Parasyrphus,1838
+1249391,Parasyrphus scutellatus,"(Kanervo, 1934)",species,invalid,Parasyrphus tarsatus,Syrphus tarsatus var. scutellatus,Syrphinae,Parasyrphus,1934
+1177527,Parasyrphus sinuatus,"(Palma, 1864)",species,invalid,Parasyrphus annulatus,Syrphus sinuatus,Syrphinae,Parasyrphus,1864
+1177524,Parasyrphus tarsatus,"(Zetterstedt, 1838)",species,valid,,Scaeva tarsatus,Syrphinae,Parasyrphus,1838
+1245368,Parasyrphus unifasciatus,"(Strobl, 1910)",species,invalid,Parasyrphus lineola,Syrphus lineola var. unifasciata,Syrphinae,Parasyrphus,1910
+1178742,Parasyrphus vittiger,"(Zetterstedt, 1843)",species,invalid,Parasyrphus relictus,Scaeva vittiger,Syrphinae,Parasyrphus,1843
+1249387,Parasyrphus zetterstedti,"(Verhoeff, 1891)",species,invalid,Parasyrphus annulatus,Syrphus zetterstedti,Syrphinae,Parasyrphus,1891
+1179004,Parhelophilus,"Girschner, 1897",genus,valid,,Helophilus (Parhelophilus),Eristalinae,Parhelophilus,1897
+1179007,Parhelophilus consimilis,"(Malm, 1860)",species,valid,,Helophilus consimilis,Eristalinae,Parhelophilus,1863
+1179005,Parhelophilus frutetorum,"(Fabricius, 1775)",species,valid,,Syrphus frutetorum,Eristalinae,Parhelophilus,1775
+1242011,Parhelophilus versicolor,"(Fabricius, 1794)",species,valid,,Syrphus versicolor,Eristalinae,Parhelophilus,1794
+1179015,Parhelophilus xanthopygus,"(Loew, 1846)",species,invalid,Parhelophilus frutetorum,Helophilus frutetorum xanthopygus,Eristalinae,Parhelophilus,1846
+1170032,Pelecocera,"Meigen, 1822",genus,valid,,Pelecocera,Eristalinae,Pelecocera,1822
+1179563,Pelecocera (Chamaesyrphus),"Mik, 1895",subgenus,valid,,Chamaesyrphus,Eristalinae,Pelecocera,1895
+1500642,Pelecocera (Chamaesyrphus) albifrons,"(Roser, 1840)",species,invalid,Pelecocera (Chamaesyrphus) scaevoides,Syrphus albifrons,Eristalinae,Pelecocera,1840
+1500628,Pelecocera (Chamaesyrphus) apicalis,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus pruinosomaculatus var. apicalis,Eristalinae,Pelecocera,1924
+1500629,Pelecocera (Chamaesyrphus) autumnalis,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus autumnalis,Eristalinae,Pelecocera,1924
+1500630,Pelecocera (Chamaesyrphus) defecta,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus nigricornis var. defectus,Eristalinae,Pelecocera,1924
+1500633,Pelecocera (Chamaesyrphus) dimidiata,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus dimidiatus,Eristalinae,Pelecocera,1924
+1500640,Pelecocera (Chamaesyrphus) escorialensis,"(Strobl, 1909)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus pruinosomaculatus var. escorialensis,Eristalinae,Pelecocera,1909
+1500635,Pelecocera (Chamaesyrphus) immaculata,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus nigrifacies var. immaculata,Eristalinae,Pelecocera,1924
+1500636,Pelecocera (Chamaesyrphus) intermedia,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus nigrifacies var. intermedia,Eristalinae,Pelecocera,1924
+1479533,Pelecocera (Chamaesyrphus) lugubris,"Perris, 1839",species,valid,,Pelecocera lugubris,Eristalinae,Pelecocera,1839
+1179546,Pelecocera (Chamaesyrphus) lusitanica,"(Mik, 1898)",species,valid,,Chamaesyrphus lusitanica,Eristalinae,Pelecocera,1898
+1500631,Pelecocera (Chamaesyrphus) nigricornis,"(Santos-Abreu, 1924)",species,valid,,Chamaesyrphus nigricornis,Eristalinae,Pelecocera,1924
+1500634,Pelecocera (Chamaesyrphus) nigrifacies,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus nigrifacies,Eristalinae,Pelecocera,1924
+1179702,Pelecocera (Chamaesyrphus) pruinosomaculata,"Strobl, 1906",species,valid,,Pelecocera pruinosomaculata,Eristalinae,Pelecocera,1906
+1500643,Pelecocera (Chamaesyrphus) pusilla,"(Roser, 1840)",species,invalid,Pelecocera (Chamaesyrphus) scaevoides,Syrphus pusillus,Eristalinae,Pelecocera,1840
+1179708,Pelecocera (Chamaesyrphus) quadricincta,"Rondani, 1865",species,invalid,Pelecocera (Chamaesyrphus) scaevoides,Pelecocera quadricinctus,Eristalinae,Pelecocera,1865
+1179572,Pelecocera (Chamaesyrphus) scaevoides,"(Fallén, 1817)",species,valid,,Rhingia scaevoides,Eristalinae,Pelecocera,1817
+1221247,Pelecocera (Chamaesyrphus) schinerii,"Rondani, 1865",species,invalid,Pelecocera (Chamaesyrphus) scaevoides,Pelecocera schinerii,Eristalinae,Pelecocera,1865
+1500637,Pelecocera (Chamaesyrphus) vexillifer,"(Santos-Abreu, 1924)",species,invalid,Pelecocera (Chamaesyrphus) lusitanica,Chamaesyrphus pruinosomaculatus var. vexillifer,Eristalinae,Pelecocera,1924
+1179571,Pelecocera (Pelecocera),"Meigen, 1822",subgenus,valid,,Pelecocera,Eristalinae,Pelecocera,1822
+1179712,Pelecocera (Pelecocera) tricincta,"Meigen, 1822",species,valid,,Pelecocera (Pelecocera) tricincta,Eristalinae,Pelecocera,1822
+1170031,Pelecocerina,"Williston, 1885",subtribe,valid,,,Eristalinae,,1885
+1428572,Penium,,genus,valid,,,Pipizinae,Penium,
+1434663,Penium,"Philippi, 1866",genus,invalid,Pipiza,Penium,Pipizinae,Pipiza,1866
+1434664,Penium triste,,species,valid,,,Pipizinae,Penium,
+1177523,Phalacrodira,"Enderlein, 1938",genus,invalid,Parasyrphus,Phalacrodira,Syrphinae,Parasyrphus,1938
+1249386,Phalacrodira,"Enderlein, 1938",genus,invalid,Parasyrphus,Phalacrodira,Syrphinae,Parasyrphus,1938
+1214492,Philhelius,"Coquillett, 1910",genus,invalid,Xanthogramma,Philhelius,Syrphinae,Xanthogramma,1910
+1100225,Pipiza,"Fallén, 1810",genus,valid,,Pipiza,Pipizinae,Pipiza,1810
+1434244,Pipiza albipila,"Meigen, 1830",species,invalid,Pipiza austriaca,Pipiza albipila,Pipizinae,Pipiza,1830
+1434245,Pipiza albitarsis,"Meigen, 1830",species,invalid,Pipiza noctiluca,Pipiza albitarsis,Pipizinae,Pipiza,1830
+1434243,Pipiza anthracina,"Meigen, 1822",species,invalid,Pipiza notata,Pipiza anthracina,Pipizinae,Pipiza,1822
+1433937,Pipiza artemis,"Meigen, 1822",species,invalid,Pipiza festiva,Pipiza artemis,Pipizinae,Pipiza,1822
+1179728,Pipiza austriaca,"Meigen, 1822",species,valid,,Pipiza austriaca,Pipizinae,Pipiza,1822
+1434247,Pipiza biguttula,"Zetterstedt, 1838",species,invalid,Pipiza notata,Pipiza biguttula,Pipizinae,Pipiza,1838
+1180411,Pipiza bimaculata,"Meigen, 1822",species,invalid,Pipiza notata,Pipiza bimaculata,Pipizinae,Pipiza,1822
+1434248,Pipiza binotata,"Zetterstedt, 1838",species,invalid,Pipiza notata,Pipiza binotata,Pipizinae,Pipiza,1838
+1434270,Pipiza bipunctata,"Strobl, 1898",species,invalid,Pipiza quadrimaculata,Pipiza quadrimaculata var. bipunctata,Pipizinae,Pipiza,1898
+1434266,Pipiza calceata,"Meigen, 1822",species,invalid,Pipiza noctiluca,Pipiza calceata,Pipizinae,Pipiza,1822
+1434661,Pipiza carbonaria,"Meigen, 1822",species,valid,,Pipiza carbonaria,Pipizinae,Pipiza,1822
+1433940,Pipiza chalybeata,"Meigen, 1822",species,invalid,Pipiza notata,Pipiza chalybeata,Pipizinae,Pipiza,1822
+1434155,Pipiza dirae,"(Harris, 1780)",species,invalid,Pipiza lugubris,Musca dirae,Pipizinae,Pipiza,1780
+1179730,Pipiza excalceata,"Rondani, 1857",species,invalid,Pipiza festiva,Pipiza excalceata,Pipizinae,Pipiza,1857
+1434153,Pipiza fairmairei,"(Bigot, 1884)",species,invalid,Pipiza festiva,Myolepta fairmairei,Pipizinae,Pipiza,1884
+1433944,Pipiza fasciata,"Meigen, 1822",species,valid,,Pipiza fasciata,Pipizinae,Pipiza,1822
+1433947,Pipiza fenestrata,"Meigen, 1822",species,invalid,Pipiza noctiluca,Pipiza fenestrata,Pipizinae,Pipiza,1822
+1179729,Pipiza festiva,"Meigen, 1822",species,valid,,Pipiza festiva,Pipizinae,Pipiza,1822
+1434156,Pipiza funebris,"Meigen, 1822",species,invalid,Pipiza lugubris,Pipiza funebris,Pipizinae,Pipiza,1822
+1433941,Pipiza geniculata,"Meigen, 1822",species,invalid,Pipiza lugubris,Pipiza geniculata,Pipizinae,Pipiza,1822
+1433942,Pipiza guttata,"Meigen, 1822",species,invalid,Pipiza noctiluca,Pipiza guttata,Pipizinae,Pipiza,1822
+1434249,Pipiza hyalipennis,"Zetterstedt, 1838",species,invalid,Pipiza notata,Pipiza hyalipennis,Pipizinae,Pipiza,1838
+1434271,Pipiza immaculata,"Strobl, 1898",species,invalid,Pipiza quadrimaculata,Pipiza quadrimaculata var. immaculata,Pipizinae,Pipiza,1898
+1434264,Pipiza jablonskii,"Mik, 1867",species,invalid,Pipiza lugubris,Pipiza jablonskii,Pipizinae,Pipiza,1867
+1434152,Pipiza leucopeza,"Meigen, 1838",species,invalid,Pipiza festiva,Pipiza leucopeza,Pipizinae,Pipiza,1838
+1434157,Pipiza luctuosa,"Macquart, 1829",species,invalid,Pipiza lugubris,Pipiza luctuosa,Pipizinae,Pipiza,1829
+1180400,Pipiza lugubris,"(Fabricius, 1775)",species,valid,,Syrphus lugubris,Pipizinae,Pipiza,1775
+1433949,Pipiza lunata,"Meigen, 1822",species,invalid,Pipiza festiva,Pipiza lunata,Pipizinae,Pipiza,1822
+1180403,Pipiza luteitarsis,"Zetterstedt, 1843",species,valid,,Pipiza luteitarsis,Pipizinae,Pipiza,1843
+1179717,Pipiza noctiluca,"(Linnaeus, 1758)",species,valid,,Musca noctiluca,Pipizinae,Pipiza,1758
+1180410,Pipiza notata,"Meigen, 1822",species,valid,,Pipiza notata,Pipizinae,Pipiza,1822
+1180414,Pipiza obscura,"Macquart, 1834",species,valid,,Pipiza obscura,Pipizinae,Pipiza,1834
+1434250,Pipiza obsoleta,"Zetterstedt, 1838",species,invalid,Pipiza noctiluca,Pipiza obsoleta,Pipizinae,Pipiza,1838
+1433950,Pipiza ornata,"Meigen, 1822",species,invalid,Pipiza festiva,Pipiza ornata,Pipizinae,Pipiza,1822
+1180408,Pipiza plana,"Rondani, 1857",species,invalid,Pipiza noctiluca,Pipiza plana,Pipizinae,Pipiza,1857
+1434268,Pipiza quadriguttata,"Macquart, 1829",species,invalid,Pipiza quadrimaculata,Pipiza quadriguttata,Pipizinae,Pipiza,1829
+1180412,Pipiza quadrimaculata,"(Panzer, 1804)",species,valid,,Syrphus quadrimaculata,Pipizinae,Pipiza,1804
+1434246,Pipiza rufithorax,"Meigen, 1830",species,invalid,Pipiza noctiluca,Pipiza rufithorax,Pipizinae,Pipiza,1830
+1434263,Pipiza stigmatica,"Zetterstedt, 1859",species,invalid,Pipiza notata,Pipiza stigmatica,Pipizinae,Pipiza,1859
+1434161,Pipiza tristor,"(Harris, 1780)",species,invalid,Pipiza noctiluca,Musca tristor,Pipizinae,Pipiza,1780
+1434262,Pipiza vana,"Zetterstedt, 1843",species,invalid,Pipiza noctiluca,Pipiza vana,Pipizinae,Pipiza,1843
+1180409,Pipiza vidua,"Rondani, 1857",species,invalid,Pipiza noctiluca,Pipiza vidua,Pipizinae,Pipiza,1857
+1434154,Pipiza zonata,"Szilády, 1935",species,invalid,Pipiza festiva,Pipiza festiva var. zonata,Pipizinae,Pipiza,1935
+1100365,Pipizella,"Rondani, 1856",genus,valid,,Pipizella,Pipizinae,Pipizella,1856
+1434616,Pipizella absurdens,"Lucas, 1976",species,invalid,Pipizella divicoi,Pipizella absurdens,Pipizinae,Pipizella,1976
+1180818,Pipizella annulata,"(Macquart, 1829)",species,valid,,Pipiza annulata,Pipizinae,Pipizella,1829
+1180817,Pipizella bispina,"Šimic, 1987",species,valid,,Pipizella bispina,Pipizinae,Pipizella,1987
+1180820,Pipizella calabra,"(Goeldlin de Tiefenau, 1974)",species,valid,,Heringia calabra,Pipizinae,Pipizella,1974
+1434656,Pipizella campestris,"(Fallén, 1817)",species,invalid,Pipizella virens,Pipiza campestris,Pipizinae,Pipizella,1817
+1180823,Pipizella cantabrica,"Claussen, 1991",species,valid,,Pipizella cantabrica,Pipizinae,Pipizella,1991
+1180824,Pipizella divicoi,"(Goeldlin de Tiefenau, 1974)",species,valid,,Heringia divicoi,Pipizinae,Pipizella,1974
+1180826,Pipizella elegantissima,"Lucas, 1976",species,valid,,Pipizella elegantissima,Pipizinae,Pipizella,1976
+1434657,Pipizella interrupta,"(Haliday, 1833)",species,invalid,Pipizella virens,Pipiza interrupta,Pipizinae,Pipizella,1833
+1434660,Pipizella lata,"Lucas, 1976",species,invalid,Pipizella zeneggenensis,Pipizella lata,Pipizinae,Pipizella,1976
+1180822,Pipizella macrobasalis,"Lucas, 1976",species,invalid,Pipizella calabra,Pipizella macrobasalis,Pipizinae,Pipizella,1976
+1180827,Pipizella maculipennis,"(Meigen, 1822)",species,valid,,Pipiza maculipennis,Pipizinae,Pipizella,1822
+1434658,Pipizella morosa,"(Loew, 1840)",species,invalid,Pipizella virens,Pipiza morosa,Pipizinae,Pipizella,1840
+1180940,Pipizella nigriana,"(Séguy, 1961)",species,valid,,Heringia nigriana,Pipizinae,Pipizella,1961
+1434619,Pipizella obscuripennis,"(Meigen, 1835)",species,invalid,Pipizella viduata,Pipiza obscuripennis,Pipizinae,Pipizella,1835
+1180942,Pipizella pennina,"(Goeldlin de Tiefenau, 1974)",species,valid,,Heringia pennina,Pipizinae,Pipizella,1974
+1434659,Pipizella sacculata,"Becker, 1921",species,invalid,Pipizella virens,Pipizella virens var. sacculata,Pipizinae,Pipizella,1921
+1180944,Pipizella siciliana,"Nielsen & Torp Pedersen, 1973",species,valid,,Pipizella siciliana,Pipizinae,Pipizella,1973
+1180945,Pipizella speighti,"Verlinden, 1999",species,valid,,Pipizella speighti,Pipizinae,Pipizella,1999
+1434624,Pipizella tristis,"(Meigen, 1838)",species,invalid,Pipizella viduata,Pipiza tristis,Pipizinae,Pipizella,1838
+1180939,Pipizella varians,"Rondani, 1847",species,invalid,Pipizella virens,Pipizella varians,Pipizinae,Pipizella,1847
+1180950,Pipizella varipes,"(Meigen, 1822)",species,invalid,Pipizella viduata,Pipiza varipes,Pipizinae,Pipizella,1822
+1180946,Pipizella viduata,"(Linnaeus, 1758)",species,valid,,Musca viduata,Pipizinae,Pipizella,1758
+1180415,Pipizella virens,"(Fabricius, 1805)",species,valid,,Mulio virens,Pipizinae,Pipizella,1805
+1180954,Pipizella zeneggenensis,"(Goeldlin de Tiefenau, 1974)",species,valid,,Heringia zeneggenensis,Pipizinae,Pipizella,1974
+1100224,Pipizinae,"Williston, 1885",subfamily,valid,,,Pipizinae,,1885
+1100226,Pipizini,"Williston, 1885",tribe,valid,,,Pipizinae,,1885
+1434606,Pipizopsis,"Matsumura, 1918",genus,invalid,Pipizella,Pipizopsis,Pipizinae,Pipizella,1918
+1434609,Pipizopsis biglumis,,species,valid,,,Pipizinae,Pipizopsis,
+1434613,Pizopsis [sic],"Matsumura, 1918",genus,unavailable,Pipizella,,Pipizinae,Pipizella,1988
+1180960,Platycheirus,"Le Peletier & Serville, 1828",genus,valid,,Syrphus (Platycheirus),Syrphinae,Platycheirus,1828
+1181159,Platycheirus abruzzensis,"(van der Goot, 1969)",species,valid,,Melanostoma abruzzensis,Syrphinae,Platycheirus,1969
+1182156,Platycheirus albimanus,"(Fabricius, 1781)",species,valid,,Syrphus albimanus,Syrphinae,Platycheirus,1781
+1281914,Platycheirus alpicolus,"(Schummel, 1844)",species,invalid,Platycheirus manicatus,Syrphus alpicolus,Syrphinae,Platycheirus,1844
+1182159,Platycheirus altomontis,"Merlin & Nielsen, 2004",species,valid,,Platycheirus altomontis,Syrphinae,Platycheirus,2004
+1182160,Platycheirus ambiguus,"(Fallén, 1817)",species,valid,,Scaeva ambiguus,Syrphinae,Platycheirus,1817
+1182167,Platycheirus angustatus,"(Zetterstedt, 1843)",species,valid,,Scaeva angustatus,Syrphinae,Platycheirus,1843
+1182171,Platycheirus angustipes,"Goeldlin de Tiefenau, 1974",species,valid,,Platycheirus angustipes,Syrphinae,Platycheirus,1974
+1182172,Platycheirus aurolateralis,"Stubbs, 2002",species,valid,,Platycheirus aurolateralis,Syrphinae,Platycheirus,2002
+1281915,Platycheirus ciliger,"Loew, 1856",species,invalid,Platycheirus manicatus,Platycheirus ciliger,Syrphinae,Platycheirus,1856
+1182315,Platycheirus clausseni,"Nielsen, 2004",species,valid,,Platycheirus clausseni,Syrphinae,Platycheirus,2004
+1182317,Platycheirus clypeatus,"(Meigen, 1822)",species,valid,,Syrphus clypeatus,Syrphinae,Platycheirus,1822
+1182322,Platycheirus complicatus,"Becker, 1889",species,valid,,Platychirus [sic] complicatus,Syrphinae,Platycheirus,1889
+1285281,Platycheirus cristatus,"(Schummel, 1837)",species,invalid,Platycheirus peltatus,Syrphus cristatus,Syrphinae,Platycheirus,1837
+1279389,Platycheirus cyaneus,"(Walker, 1851)",species,invalid,Platycheirus albimanus,Syrphus cyaneus,Syrphinae,Platycheirus,1851
+1281282,Platycheirus dilatatus,"(Macquart, 1834)",species,invalid,Platycheirus clypeatus,Syrphus dilatatus,Syrphinae,Platycheirus,1834
+1183026,Platycheirus discimanus,"Loew, 1871",species,valid,,Platychirus [sic] discimanus,Syrphinae,Platycheirus,1871
+1183032,Platycheirus europaeus,"Goeldlin de Tiefenau, Maibach & Speight, 1990",species,valid,,Platycheirus europaeus,Syrphinae,Platycheirus,1990
+1183033,Platycheirus fasciculatus,"Loew, 1856",species,valid,,Platycheirus fasciculatus,Syrphinae,Platycheirus,1856
+1281908,Platycheirus ferrugineus,"(Macquart, 1829)",species,invalid,Platycheirus fulviventris,Syrphus ferrugineus,Syrphinae,Platycheirus,1829
+1183034,Platycheirus fulviventris,"(Macquart, 1829)",species,valid,,Syrphus fulviventris,Syrphinae,Platycheirus,1829
+1281913,Platycheirus geniculatus,"(Zetterstedt, 1838)",species,invalid,Platycheirus manicatus,Eristalis geniculatus,Syrphinae,Platycheirus,1838
+1183037,Platycheirus goeldlini,"Nielsen, 2004",species,valid,,Platycheirus goeldlini,Syrphinae,Platycheirus,2004
+1183038,Platycheirus immaculatus,"Ôhara, 1980",species,valid,,Platycheirus immaculatus,Syrphinae,Platycheirus,1980
+1183094,Platycheirus immarginatus,"(Zetterstedt, 1849)",species,valid,,Scaeva immarginatus,Syrphinae,Platycheirus,1849
+1286391,Platycheirus islandicus,"Ringdahl, 1930",species,invalid,Platycheirus peltatus,Platychirus [sic] peltatus var. islandicus,Syrphinae,Platycheirus,1930
+1183096,Platycheirus laskai,"Nielsen, 1999",species,valid,,Platycheirus laskai,Syrphinae,Platycheirus,1999
+1281280,Platycheirus major,"Szilády, 1940",species,invalid,Platycheirus angustatus,Platychirus [sic] angustatus var. major,Syrphinae,Platycheirus,1940
+1183098,Platycheirus manicatus,"(Meigen, 1822)",species,valid,,Syrphus manicatus,Syrphinae,Platycheirus,1822
+1183102,Platycheirus melanopsis,"Loew, 1856",species,valid,,Platycheirus melanopsis,Syrphinae,Platycheirus,1856
+1279391,Platycheirus monochaetus,"(Loew, 1871)",species,invalid,Platycheirus ambiguus,Syrphus monochaetus,Syrphinae,Platycheirus,1871
+1183103,Platycheirus muelleri,"Marcuzzi, 1941",species,valid,,Platychirus [sic] muelleri,Syrphinae,Platycheirus,1941
+1184700,Platycheirus nielseni,"Vockeroth, 1990",species,valid,,Platycheirus nielseni,Syrphinae,Platycheirus,1990
+1279390,Platycheirus nigrofemoratus,"Kanervo, 1934",species,invalid,Platycheirus albimanus,Platychirus [sic] albimanus var. nigrofemoratus,Syrphinae,Platycheirus,1934
+1184704,Platycheirus occultus,"Goeldlin de Tiefenau, Maibach & Speight, 1990",species,valid,,Platycheirus occultus,Syrphinae,Platycheirus,1990
+1286386,Platycheirus octomaculatus,"(Roser, 1840)",species,invalid,Platycheirus peltatus,Syrphus octomaculatus,Syrphinae,Platycheirus,1840
+1185694,Platycheirus parmatus,"Rondani, 1857",species,valid,,Platycheirus parmatus,Syrphinae,Platycheirus,1857
+1185695,Platycheirus peltatus,"(Meigen, 1822)",species,valid,,Syrphus peltatus,Syrphinae,Platycheirus,1822
+1185699,Platycheirus perpallidus,"Verrall, 1901",species,valid,,Platychirus [sic] perpallidus,Syrphinae,Platycheirus,1901
+1185981,Platycheirus podagratus,"(Zetterstedt, 1838)",species,valid,,Scaeva podagratus,Syrphinae,Platycheirus,1838
+1220874,Platycheirus pulchellus,"Palma, 1864",species,invalid,Platycheirus albimanus,Platycheirus pulchellus,Syrphinae,Platycheirus,1864
+1286594,Platycheirus pygmaeus,"Frey, 1907",species,invalid,Platycheirus scutatus,Platychirus [sic] scutatus var. pygmaeus,Syrphinae,Platycheirus,1907
+1286581,Platycheirus quadratus,"(Macquart, 1829)",species,invalid,Platycheirus scutatus,Syrphus quadratus,Syrphinae,Platycheirus,1829
+1286487,Platycheirus rostratus,"(Zetterstedt, 1838)",species,invalid,Platycheirus peltatus,Scaeva rostratus,Syrphinae,Platycheirus,1838
+1185987,Platycheirus scambus,"(Staeger, 1843)",species,valid,,Syrphus scambus,Syrphinae,Platycheirus,1843
+1180962,Platycheirus scutatus,"(Meigen, 1822)",species,valid,,Syrphus scutatus,Syrphinae,Platycheirus,1822
+1286582,Platycheirus sexnotatus,"(Meigen, 1838)",species,invalid,Platycheirus scutatus,Syrphus sexnotatus,Syrphinae,Platycheirus,1838
+1186000,Platycheirus spathulatus,"Rondani, 1857",species,invalid,Platycheirus sticticus,Platycheirus spathulatus,Syrphinae,Platycheirus,1857
+1185990,Platycheirus speighti,"Doczkal, Stuke & Goeldlin de Tiefenau, 2002",species,valid,,Platycheirus speighti,Syrphinae,Platycheirus,2002
+1185992,Platycheirus splendidus,"Rotheray, 1998",species,valid,,Platycheirus splendidus,Syrphinae,Platycheirus,1998
+1185994,Platycheirus sticticus,"(Meigen, 1822)",species,valid,,Syrphus sticticus,Syrphinae,Platycheirus,1822
+1186002,Platycheirus subambiguus,"Nielsen, 2004",species,valid,,Platycheirus subambiguus,Syrphinae,Platycheirus,2004
+1186004,Platycheirus tarsalis,"(Schummel, 1837)",species,valid,,Syrphus tarsalis,Syrphinae,Platycheirus,1837
+1186003,Platycheirus tatricus,"Dusek & Laska, 1982",species,valid,,Platycheirus tatricus,Syrphinae,Platycheirus,1982
+1281910,Platycheirus winthemi,"(Meigen, 1830)",species,invalid,Platycheirus fulviventris,Syrphus winthemi,Syrphinae,Platycheirus,1830
+1182323,Platychirus [sic],"Agassiz, 1846",genus,invalid,Platycheirus,,Syrphinae,Platycheirus,1846
+1187636,Platynochaetus,"Wiedemann, 1830",genus,valid,,Platynochaetus,Eristalinae,Platynochaetus,1830
+1187639,Platynochaetus macquarti,"Loew, 1862",species,valid,,Platynochaetus macquarti,Eristalinae,Platynochaetus,1862
+1187638,Platynochaetus setosus,"(Fabricius, 1794)",species,valid,,Syrphus setosus,Eristalinae,Platynochaetus,1794
+1187657,Pocota,"Latreille, Le Peletier, Audinet-Serville & Guérin-Méneville, 1828",genus,valid,,Pocota,Eristalinae,Pocota,1828
+1187658,Pocota apicata,,species,valid,,,Eristalinae,Pocota,
+1187661,Pocota personata,"(Harris, 1780)",species,valid,,Musca personata,Eristalinae,Pocota,1780
+1188547,Portevinia,"Goffe, 1944",genus,valid,,Portevinia,Eristalinae,Portevinia,1944
+1188549,Portevinia maculata,"(Fallén, 1817)",species,valid,,Eristalis maculata,Eristalinae,Portevinia,1817
+1169079,Posthosyrphus,"Enderlein, 1938",genus,invalid,Eupeodes,Posthosyrphus,Syrphinae,Eupeodes,1938
+1188555,Psarina,"Shatalkin, 1975",subtribe,valid,,,Eristalinae,,1975
+1188556,Psarus,"Latreille, 1804",genus,valid,,Psarus,Eristalinae,Psarus,1804
+1188636,Psarus abdominalis,"(Fabricius, 1794)",species,valid,,Syrphus abdominalis,Eristalinae,Psarus,1794
+1172082,Psilota,"Meigen, 1822",genus,valid,,Psilota,Eristalinae,Psilota,1822
+1188639,Psilota anthracina,"Meigen, 1822",species,valid,,Psilota anthracina,Eristalinae,Psilota,1822
+1188821,Psilota atra,"(Fallén, 1817)",species,valid,,Pipiza atra,Eristalinae,Psilota,1817
+1188640,Psilota conjugata,"Rondani, 1857",species,invalid,Psilota anthracina,Psilota conjugata,Eristalinae,Psilota,1857
+1188823,Psilota innupta,"Rondani, 1857",species,valid,,Psilota innupta,Eristalinae,Psilota,1857
+1277168,Psylogaster,"Lioy, 1864",genus,invalid,Melanostoma,Psylogaster,Syrphinae,Melanostoma,1864
+1188824,Pyrophaena,"Schiner, 1860",genus,valid,,Pyrophaena,Syrphinae,Pyrophaena,1860
+1188825,Pyrophaena rosarum,"(Fabricius, 1787)",species,valid,,Syrphus rosarum,Syrphinae,Pyrophaena,1787
+1095455,Rhingia,"Scopoli, 1763",genus,valid,,Rhingia,Eristalinae,Rhingia,1763
+1233166,Rhingia austriaca,"Meigen, 1830",species,invalid,Rhingia borealis,Rhingia austriaca,Eristalinae,Rhingia,1830
+1188829,Rhingia borealis,"Ringdahl, 1928",species,valid,,Rhingia borealis,Eristalinae,Rhingia,1928
+1188830,Rhingia campestris,"Meigen, 1822",species,valid,,Rhingia campestris,Eristalinae,Rhingia,1822
+1095466,Rhingia rostrata,"(Linnaeus, 1758)",species,valid,,Conops rostrata,Eristalinae,Rhingia,1758
+1096419,Rhingiina,"Newman, 1834",subtribe,valid,,,Eristalinae,,1834
+1095451,Rhingiini,"Newman, 1834",tribe,valid,,Rhingiites,Eristalinae,,1834
+1188900,Riponnensia,"Maibach, Goeldlin de Tiefenau & Speight, 1994",genus,valid,,Riponnensia,Eristalinae,Riponnensia,1994
+1188902,Riponnensia daccordii,"(Claussen, 1991)",species,valid,,Orthonevra daccordii,Eristalinae,Riponnensia,1991
+1188905,Riponnensia insignis,"(Loew, 1843)",species,valid,,Chrysogaster insignis,Eristalinae,Riponnensia,1843
+1188908,Riponnensia longicornis,"(Loew, 1843)",species,valid,,Chrysogaster longicornis,Eristalinae,Riponnensia,1843
+1188901,Riponnensia splendens,"(Meigen, 1822)",species,valid,,Chrysogaster splendens,Eristalinae,Riponnensia,1822
+1188918,Rohdendorfia,"Smirnov, 1924",genus,valid,,Rohdendorfia,Syrphinae,Rohdendorfia,1924
+1188924,Rohdendorfia alpina,"Sack, 1938",species,valid,,Rohdendorfia alpina,Syrphinae,Rohdendorfia,1938
+1286606,Rohdendorfia alpina,"(Lindner, 1954)",species,invalid,Rohdendorfia alpina,Cheilosia reinigi var. alpina,Syrphinae,Rohdendorfia,1954
+1188923,Rohdendorfia dimorpha,,species,valid,,,Syrphinae,Rohdendorfia,
+1286607,Rohdendorfia reinigi,"(Lindner, 1954)",species,valid,,Cheilosia reinigi,Syrphinae,Rohdendorfia,1954
+1100444,Scaeva,"Fabricius, 1805",genus,valid,,Scaeva,Syrphinae,Scaeva,1805
+1188929,Scaeva albomaculata,"(Macquart, 1842)",species,valid,,Syrphus albomaculata,Syrphinae,Scaeva,1842
+1189135,Scaeva dignota,"(Rondani, 1857)",species,valid,,Lasiophthicus [sic] dignota,Syrphinae,Scaeva,1857
+1196444,Scaeva etnensis,"(van der Goot, 1964)",species,invalid,Scaeva dignota,Syrphus etnensis,Syrphinae,Scaeva,1964
+1249403,Scaeva flavoscutellata,"(Girschner, 1884)",species,invalid,Scaeva pyrastri,Syrphus (Catabomba) pyrastri var. flavoscutellata,Syrphinae,Scaeva,1884
+1214258,Scaeva gemellarii,"(Rondani, 1846)",species,invalid,Scaeva albomaculata,Lasiophticus [sic] gemellarii,Syrphinae,Scaeva,1846
+1196212,Scaeva mecogramma,"(Bigot, 1861)",species,valid,,Lasiophthicus [sic] mecogramma,Syrphinae,Scaeva,1861
+1249398,Scaeva mellina,"(Harris, 1780)",species,invalid,Scaeva pyrastri,Musca mellina,Syrphinae,Scaeva,1780
+1249394,Scaeva odessana,"(Paramonov, 1924)",species,invalid,Scaeva dignota,Catabomba odessana,Syrphinae,Scaeva,1924
+1249395,Scaeva posticata,"(Becker, 1921)",species,invalid,Scaeva mecogramma,Syrphus posticatus,Syrphinae,Scaeva,1921
+1188928,Scaeva pyrastri,"(Linnaeus, 1758)",species,valid,,Musca pyrastri,Syrphinae,Scaeva,1758
+1249396,Scaeva rosae,"(De Geer, 1776)",species,invalid,Scaeva pyrastri,Musca rosae,Syrphinae,Scaeva,1776
+1249393,Scaeva scufina,"(Dzhafarova, 1974)",species,invalid,Scaeva albomaculata,Olbiosyrphus scufina,Syrphinae,Scaeva,1974
+1206943,Scaeva selenitica,"(Meigen, 1822)",species,valid,,Syrphus selenitica,Syrphinae,Scaeva,1822
+1249399,Scaeva transfuga,"(Fabricius, 1794)",species,invalid,Scaeva pyrastri,Syrphus transfuga,Syrphinae,Scaeva,1794
+1249401,Scaeva unicolor,"Curtis, 1834",species,invalid,Scaeva pyrastri,Scaeva selenitica var. unicolor,Syrphinae,Scaeva,1834
+1245493,Scaevosyrphus,"Dusek & Laska, 1967",genus,invalid,Eupeodes,Metasyrphus (Scaevosyrphus),Syrphinae,Eupeodes,1967
+1241077,Sericomya [sic],"Meigen, 1803",genus,unavailable,Sericomyia,Sericomya [sic],Eristalinae,Sericomyia,1857
+1206947,Sericomyia,"Meigen, 1803",genus,valid,,Sericomyia,Eristalinae,Sericomyia,1803
+1206952,Sericomyia bombiformis,"(Fallén, 1810)",species,valid,,Syrphus bombiformis,Eristalinae,Sericomyia,1810
+1206948,Sericomyia lappona,"(Linnaeus, 1758)",species,valid,,Musca lappona,Eristalinae,Sericomyia,1758
+1238286,Sericomyia mussitans,"(Fabricius, 1776)",species,invalid,Sericomyia superbiens,Syrphus mussitans,Eristalinae,Sericomyia,1776
+1206971,Sericomyia silentis,"(Harris, 1776)",species,valid,,Musca silentis,Eristalinae,Sericomyia,1776
+1206974,Sericomyia superbiens,"(Müller, 1776)",species,valid,,Volucella superbiens,Eristalinae,Sericomyia,1776
+1206946,Sericomyiina,"Schiner, 1864",subtribe,valid,,,Eristalinae,,1864
+1286777,Spathiogaster [sic],"Rondani, 1843",genus,unavailable,Spazigaster,Spathiogaster [sic],Syrphinae,Spazigaster,1876
+1209131,Spazigaster,"Rondani, 1843",genus,valid,,Spazigaster,Syrphinae,Spazigaster,1843
+1209132,Spazigaster ambulans,"(Fabricius, 1798)",species,valid,,Syrphus ambulans,Syrphinae,Spazigaster,1798
+1209135,Spazigaster apennini,"Rondani, 1843",species,invalid,Spazigaster ambulans,Spazigaster apennini,Syrphinae,Spazigaster,1843
+1286780,Spazigaster coarctata,"(Schummel, 1837)",species,invalid,Spazigaster ambulans,Syrphus coarctata,Syrphinae,Spazigaster,1837
+1305208,Spazigaster dispar,"(Loew, 1841)",species,invalid,Spazigaster ambulans,Syrphus dispar,Syrphinae,Spazigaster,1841
+1209137,Spazigaster lugubris,"(Costa, 1857)",species,invalid,Spazigaster ambulans,Syrphisoma lugubris,Syrphinae,Spazigaster,1857
+1286781,Spazigaster schummeli,"Loew, 1876",species,invalid,Spazigaster ambulans,Spathiogaster [sic] schummeli,Syrphinae,Spazigaster,1876
+1209128,Sphaerophoria,"Latreille, Le Peletier, Audinet-Serville & Guérin-Méneville, 1828",genus,valid,,Syrphus (Sphaerophoria),Syrphinae,Sphaerophoria,1828
+1267044,Sphaerophoria analis,"Macquart, 1834",species,invalid,Sphaerophoria scripta,Sphaerophoria analis,Syrphinae,Sphaerophoria,1834
+1209139,Sphaerophoria bankowskae,"Goeldlin de Tiefenau, 1989",species,valid,,Sphaerophoria bankowskae,Syrphinae,Sphaerophoria,1989
+1209140,Sphaerophoria batava,"Goeldlin de Tiefenau, 1974",species,valid,,Sphaerophoria batava,Syrphinae,Sphaerophoria,1974
+1267032,Sphaerophoria calceolata,"Macquart, 1842",species,invalid,Sphaerophoria rueppelli,Sphaerophoria calceolata,Syrphinae,Sphaerophoria,1842
+1209141,Sphaerophoria chongjini,"Bankowska, 1964",species,valid,,Sphaerophoria chongjini,Syrphinae,Sphaerophoria,1964
+1267041,Sphaerophoria dispar,"(Loew, 1840)",species,invalid,Sphaerophoria scripta,Melithreptus dispar,Syrphinae,Sphaerophoria,1840
+1267026,Sphaerophoria dubia,"Zetterstedt, 1849",species,invalid,Sphaerophoria philanthus,Sphaerophoria dubia,Syrphinae,Sphaerophoria,1849
+1209142,Sphaerophoria estebani,"Goeldlin de Tiefenau, 1991",species,valid,,Sphaerophoria estebani,Syrphinae,Sphaerophoria,1991
+1209143,Sphaerophoria fatarum,"Goeldlin de Tiefenau, 1989",species,valid,,Sphaerophoria fatarum,Syrphinae,Sphaerophoria,1989
+1267033,Sphaerophoria flavicauda,"Zetterstedt, 1843",species,invalid,Sphaerophoria rueppelli,Sphaerophoria flavicauda,Syrphinae,Sphaerophoria,1843
+1249596,Sphaerophoria formosa,"(Egger, 1860)",species,invalid,Sphaerophoria loewi,Melithreptus formosa,Syrphinae,Sphaerophoria,1860
+1267036,Sphaerophoria gemmata,"(Scopoli, 1763)",species,invalid,Sphaerophoria scripta,Conops gemmata,Syrphinae,Sphaerophoria,1763
+1267052,Sphaerophoria harimensis,"(Matsumura, 1918)",species,invalid,Sphaerophoria scripta,Melithreptus harimensis,Syrphinae,Sphaerophoria,1918
+1255772,Sphaerophoria hyeroglyphica,"(Meigen, 1822)",species,invalid,Sphaerophoria scripta,Syrphus hyeroglyphica,Syrphinae,Sphaerophoria,1822
+1267030,Sphaerophoria incerta,"(Wiedemann, 1830)",species,invalid,Sphaerophoria rueppelli,Syrphus incerta,Syrphinae,Sphaerophoria,1830
+1255774,Sphaerophoria incisa,"(Loew, 1840)",species,invalid,Sphaerophoria philanthus,Melithreptus incisa,Syrphinae,Sphaerophoria,1840
+1209144,Sphaerophoria infuscata,"Goeldlin de Tiefenau, 1974",species,valid,,Sphaerophoria infuscata,Syrphinae,Sphaerophoria,1974
+1267028,Sphaerophoria insignita,"Zetterstedt, 1859",species,invalid,Sphaerophoria philanthus,Sphaerophoria insignita,Syrphinae,Sphaerophoria,1859
+1209145,Sphaerophoria interrupta,"(Fabricius, 1805)",species,valid,,Scaeva interrupta,Syrphinae,Sphaerophoria,1805
+1267038,Sphaerophoria invisito,"(Harris, 1780)",species,invalid,Sphaerophoria scripta,Musca invisito,Syrphinae,Sphaerophoria,1780
+1267051,Sphaerophoria kuwayamae,"(Matsumura, 1918)",species,invalid,Sphaerophoria scripta,Melithreptus kuwayamae,Syrphinae,Sphaerophoria,1918
+1209186,Sphaerophoria laurae,"Goeldlin de Tiefenau, 1989",species,valid,,Sphaerophoria laurae,Syrphinae,Sphaerophoria,1989
+1267040,Sphaerophoria lavandulae,"Macquart, 1829",species,invalid,Sphaerophoria scripta,Sphaerophoria lavandulae,Syrphinae,Sphaerophoria,1829
+1267037,Sphaerophoria libatrix,"(Scopoli, 1763)",species,invalid,Sphaerophoria scripta,Musca libatrix,Syrphinae,Sphaerophoria,1763
+1267043,Sphaerophoria limbata,"Macquart, 1829",species,invalid,Sphaerophoria scripta,Sphaerophoria limbata,Syrphinae,Sphaerophoria,1829
+1209187,Sphaerophoria loewi,"Zetterstedt, 1843",species,valid,,Sphaerophoria loewi,Syrphinae,Sphaerophoria,1843
+1255770,Sphaerophoria melissae,"(Meigen, 1822)",species,invalid,Sphaerophoria scripta,Syrphus melissae,Syrphinae,Sphaerophoria,1822
+1209179,Sphaerophoria menthastri,"(Linnaeus, 1758)",species,invalid,Sphaerophoria scripta,Musca menthastri,Syrphinae,Sphaerophoria,1758
+1267039,Sphaerophoria molita,"(Harris, 1780)",species,invalid,Sphaerophoria scripta,Musca molita,Syrphinae,Sphaerophoria,1780
+1209204,Sphaerophoria multipunctata,"Rondani, 1865",species,invalid,Sphaerophoria scripta,Sphaerophoria multipunctata,Syrphinae,Sphaerophoria,1865
+1209206,Sphaerophoria multipunctata,"Zetterstedt, 1859",species,invalid,Sphaerophoria philanthus,Sphaerophoria multipunctata,Syrphinae,Sphaerophoria,1859
+1267046,Sphaerophoria nigricoxa,"Zetterstedt, 1843",species,invalid,Sphaerophoria scripta,Sphaerophoria nigricoxa,Syrphinae,Sphaerophoria,1843
+1267034,Sphaerophoria nitidicollis,"Zetterstedt, 1849",species,invalid,Sphaerophoria rueppelli,Sphaerophoria nitidicollis,Syrphinae,Sphaerophoria,1849
+1209214,Sphaerophoria oleandri,"Rondani, 1857",species,invalid,Sphaerophoria rueppelli,Sphaerophoria oleandri,Syrphinae,Sphaerophoria,1857
+1255773,Sphaerophoria origanii,"Macquart, 1829",species,invalid,Sphaerophoria philanthus,Sphaerophoria origanii,Syrphinae,Sphaerophoria,1829
+1209189,Sphaerophoria philanthus,"(Meigen, 1822)",species,valid,,Syrphus philanthus,Syrphinae,Sphaerophoria,1822
+1255771,Sphaerophoria picta,"(Meigen, 1822)",species,invalid,Sphaerophoria scripta,Syrphus picta,Syrphinae,Sphaerophoria,1822
+1209192,Sphaerophoria rueppelli,"(Wiedemann, 1830)",species,valid,,Syrphus rueppelli,Syrphinae,Sphaerophoria,1830
+1267029,Sphaerophoria sarmatica,"Bankowska, 1964",species,invalid,Sphaerophoria philanthus,Sphaerophoria sarmatica,Syrphinae,Sphaerophoria,1964
+1209130,Sphaerophoria scripta,"(Linnaeus, 1758)",species,valid,,Musca scripta,Syrphinae,Sphaerophoria,1758
+1267048,Sphaerophoria scutellata,"Portevin, 1909",species,invalid,Sphaerophoria scripta,Sphaerophoria scripta var. scutellata,Syrphinae,Sphaerophoria,1909
+1209215,Sphaerophoria serpilli,"Rondani, 1857",species,invalid,Sphaerophoria rueppelli,Sphaerophoria serpilli,Syrphinae,Sphaerophoria,1857
+1267045,Sphaerophoria sinuata,"Macquart, 1834",species,invalid,Sphaerophoria scripta,Sphaerophoria sinuata,Syrphinae,Sphaerophoria,1834
+1267047,Sphaerophoria strigata,"Staeger, 1845",species,invalid,Sphaerophoria scripta,Sphaerophoria strigata,Syrphinae,Sphaerophoria,1845
+1267050,Sphaerophoria suzukii,"(Matsumura, 1916)",species,invalid,Sphaerophoria taeniata,Melithreptus suzukii,Syrphinae,Sphaerophoria,1916
+1209200,Sphaerophoria taeniata,"(Meigen, 1822)",species,valid,,Syrphus taeniata,Syrphinae,Sphaerophoria,1822
+1267049,Sphaerophoria violacea,"Santos-Abreu, 1924",species,invalid,Sphaerophoria scripta,Sphaerophoria scripta var. violacea,Syrphinae,Sphaerophoria,1924
+1209202,Sphaerophoria virgata,"Goeldlin de Tiefenau, 1974",species,valid,,Sphaerophoria virgata,Syrphinae,Sphaerophoria,1974
+1242018,Sphecomyia,"Latreille, 1809",genus,valid,,Sphecomyia,Eristalinae,Sphecomyia,1809
+1242019,Sphecomyia vittatua,,species,valid,,,Eristalinae,Sphecomyia,
+1174332,Sphegina,"Meigen, 1822",genus,valid,,Sphegina,Eristalinae,Sphegina,1822
+1209237,Sphegina (Asiosphegina),"Stackelberg, 1974",subgenus,valid,,Sphegina (Asiosphegina),Eristalinae,Sphegina,1974
+1209238,Sphegina (Asiosphegina) sibirica,"Stackelberg, 1953",species,valid,,Sphegina sibirica,Eristalinae,Sphegina,1953
+1209239,Sphegina (Sphegina),"Meigen, 1822",subgenus,valid,,Sphegina,Eristalinae,Sphegina,1822
+1210290,Sphegina (Sphegina) clavata,"(Scopoli, 1763)",species,valid,,Conops clavata,Eristalinae,Sphegina,1763
+1209236,Sphegina (Sphegina) clunipes,"(Fallén, 1816)",species,valid,,Milesia clunipes,Eristalinae,Sphegina,1816
+1210297,Sphegina (Sphegina) cornifera,"Becker, 1921",species,valid,,Sphegina (Sphegina) cornifera,Eristalinae,Sphegina,1921
+1210299,Sphegina (Sphegina) elegans,"Schummel, 1843",species,valid,,Sphegina (Sphegina) elegans,Eristalinae,Sphegina,1843
+1210300,Sphegina (Sphegina) latifrons,"Egger, 1865",species,valid,,Sphegina (Sphegina) latifrons,Eristalinae,Sphegina,1865
+1210307,Sphegina (Sphegina) montana,"Becker, 1921",species,valid,,Sphegina (Sphegina) montana,Eristalinae,Sphegina,1921
+1210308,Sphegina (Sphegina) platychira,"Szilády, 1937",species,valid,,Sphegina (Sphegina) platychira,Eristalinae,Sphegina,1937
+1210677,Sphegina (Sphegina) spheginea,"(Zetterstedt, 1838)",species,valid,,Ascia spheginea,Eristalinae,Sphegina,1838
+1210681,Sphegina (Sphegina) verecunda,"Collin, 1937",species,valid,,Sphegina (Sphegina) verecunda,Eristalinae,Sphegina,1937
+1174331,Spheginina,"Williston, 1887",subtribe,valid,,,Eristalinae,,1887
+1175001,Sphixea,"Rondani, 1845",genus,invalid,Milesia,Sphixea,Eristalinae,Milesia,1845
+1210685,Sphiximorpha,"Rondani, 1850",genus,valid,,Sphiximorpha,Eristalinae,Sphiximorpha,1850
+1210687,Sphiximorpha garibaldii,"Rondani, 1860",species,valid,,Sphiximorpha garibaldii,Eristalinae,Sphiximorpha,1860
+1210689,Sphiximorpha petronillae,"Rondani, 1850",species,valid,,Sphiximorpha petronillae,Eristalinae,Sphiximorpha,1850
+1210691,Sphiximorpha subsessilis,"(Illiger, 1807)",species,valid,,Ceria subsessilis,Eristalinae,Sphiximorpha,1807
+1210695,Spilomyia,"Meigen, 1803",genus,valid,,Spilomyia,Eristalinae,Spilomyia,1803
+1242029,Spilomyia boschmai,"Lucas, 1964",species,invalid,Spilomyia manicata,Spilomyia boschmai,Eristalinae,Spilomyia,1964
+1210697,Spilomyia digitata,"(Rondani, 1865)",species,valid,,Milesia digitata,Eristalinae,Spilomyia,1865
+1210696,Spilomyia diophthalma,"(Linnaeus, 1758)",species,valid,,Musca diophthalma,Eristalinae,Spilomyia,1758
+1210715,Spilomyia manicata,"(Rondani, 1865)",species,valid,,Milesia manicata,Eristalinae,Spilomyia,1865
+1210717,Spilomyia saltuum,"(Fabricius, 1794)",species,valid,,Syrphus saltuum,Eristalinae,Spilomyia,1794
+1210920,Spilomyia triangulata,"Steenis, 2000",species,valid,,Spilomyia triangulata,Eristalinae,Spilomyia,2000
+1243434,Stackelbergina,"Violovich, 1979",genus,invalid,Epistrophe,Stackelbergina,Syrphinae,Epistrophe,1979
+1245077,Stenosyrphus,"Matsumura & Adachi, 1917",genus,invalid,Melangyna,Stenosyrphus,Syrphinae,Melangyna,1917
+1210923,Syritta,"Latreille, Le Peletier, Audinet-Serville & Guérin-Méneville, 1828",genus,valid,,Xylota (Syritta),Eristalinae,Syritta,1828
+1210931,Syritta flaviventris,"Macquart, 1842",species,valid,,Syritta flaviventris,Eristalinae,Syritta,1842
+1210925,Syritta pipiens,"(Linnaeus, 1758)",species,valid,,Musca pipiens,Eristalinae,Syritta,1758
+1242059,Syrphella,"Goffe, 1944",genus,invalid,Dasysyrphus,Syrphella,Syrphinae,Dasysyrphus,1944
+1095229,Syrphidae,"Latreille, 1802",family,valid,,,,,1802
+1095193,Syrphinae,"Latreille, 1802",subfamily,valid,,,Syrphinae,,1802
+1095286,Syrphini,"Latreille, 1802",tribe,valid,,,Syrphinae,,1802
+1209136,Syrphisoma,"Costa, 1857",genus,invalid,Spazigaster,Syrphisoma,Syrphinae,Spazigaster,1857
+1210932,Syrphocheilosia,"Stackelberg, 1964",genus,valid,,Syrphocheilosia,Syrphinae,Syrphocheilosia,1964
+1305212,Syrphocheilosia aterrima,"Stackelberg, 1964",species,invalid,Syrphocheilosia claviventris,Syrphocheilosia aterrima,Syrphinae,Syrphocheilosia,1964
+1210933,Syrphocheilosia claviventris,"(Strobl, 1910)",species,valid,,Chilosia [sic] claviventris,Syrphinae,Syrphocheilosia,1910
+1245074,Syrphoides,"Hippa, 1968",genus,invalid,Megasyrphus,Syrphoides,Syrphinae,Megasyrphus,1968
+1095194,Syrphus,"Fabricius, 1775",genus,valid,,Syrphus,Syrphinae,Syrphus,1775
+1268041,Syrphus akakurensis,"Matsumura & Adachi, 1917",species,invalid,Syrphus vitripennis,Syrphus akakurensis,Syrphinae,Syrphus,1917
+1657507,Syrphus auberti,"Goeldlin de Tiefenau, 1996",species,valid,,Syrphus auberti,Syrphinae,Syrphus,1996
+1268037,Syrphus beringi,"Violovich, 1975",species,invalid,Syrphus ribesii,Syrphus beringi,Syrphinae,Syrphus,1975
+1268005,Syrphus blandus,"(Harris, 1780)",species,invalid,Syrphus ribesii,Musca blandus,Syrphinae,Syrphus,1780
+1268035,Syrphus brevicintus,"Kanervo, 1938",species,invalid,Syrphus ribesii,Syrphus brevicintus,Syrphinae,Syrphus,1938
+1268043,Syrphus campestris,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus campestris,Syrphinae,Syrphus,1918
+1268044,Syrphus candidus,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus candidus,Syrphinae,Syrphus,1918
+1268042,Syrphus chujenjianus,"Matsumura, 1917",species,invalid,Syrphus vitripennis,Syrphus chujenjianus,Syrphinae,Syrphus,1917
+1268040,Syrphus confinis,"(Zetterstedt, 1838)",species,invalid,Syrphus vitripennis,Scaeva confinis,Syrphinae,Syrphus,1838
+1268038,Syrphus conspicuus,"Matsumura, 1918",species,invalid,Syrphus torvus,Syrphus conspicuus,Syrphinae,Syrphus,1918
+1268045,Syrphus dubius,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus dubius,Syrphinae,Syrphus,1918
+1268034,Syrphus interruptus,"Ringdahl, 1929",species,invalid,Syrphus ribesii,Syrphus ribesii var. interruptus,Syrphinae,Syrphus,1929
+1268019,Syrphus japonicus,"Matsumura, 1917",species,invalid,Syrphus ribesii,Syrphus japonicus,Syrphinae,Syrphus,1917
+1268021,Syrphus japonicus,"Loew, 1858",species,valid,,Syrphus japonicus,Syrphinae,Syrphus,1858
+1268022,Syrphus jezoensis,"Matsumura, 1917",species,invalid,Syrphus ribesii,Syrphus jezoensis,Syrphinae,Syrphus,1917
+1268046,Syrphus kitakawae,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus kitakawae,Syrphinae,Syrphus,1918
+1268023,Syrphus kotoriensis,"Matsumura, 1917",species,invalid,Syrphus ribesii,Syrphus kotoriensis,Syrphinae,Syrphus,1917
+1268028,Syrphus kuccharensis,"Matsumura, 1918",species,invalid,Syrphus ribesii,Syrphus kuccharensis,Syrphinae,Syrphus,1918
+1268047,Syrphus kushirensis,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus kushirensis,Syrphinae,Syrphus,1918
+1268029,Syrphus maculifer,"Matsumura, 1918",species,invalid,Syrphus ribesii,Syrphus maculifer,Syrphinae,Syrphus,1918
+1268024,Syrphus moiwanus,"Matsumura, 1917",species,invalid,Syrphus ribesii,Syrphus moiwanus,Syrphinae,Syrphus,1917
+1268036,Syrphus nigrigena,"Enderlein, 1938",species,invalid,Syrphus ribesii,Syrphus ribesii var. nigrigena,Syrphinae,Syrphus,1938
+1210935,Syrphus nitidifrons,"Becker, 1921",species,valid,,Syrphus nitidifrons,Syrphinae,Syrphus,1921
+1268030,Syrphus okadensis,"Matsumura, 1918",species,invalid,Syrphus ribesii,Syrphus okadensis,Syrphinae,Syrphus,1918
+1268048,Syrphus palliventralis,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus palliventralis,Syrphinae,Syrphus,1918
+1210947,Syrphus rectus,"Osten-Sacken, 1875",species,valid,,Syrphus rectus,Syrphinae,Syrphus,1875
+1095195,Syrphus ribesii,"(Linnaeus, 1758)",species,valid,,Musca ribesii,Syrphinae,Syrphus,1758
+1268049,Syrphus shibechensis,"Matsumura, 1918",species,invalid,Syrphus vitripennis,Syrphus shibechensis,Syrphinae,Syrphus,1918
+1268031,Syrphus tenuis,"Matsumura, 1918",species,invalid,Syrphus ribesii,Syrphus tenuis,Syrphinae,Syrphus,1918
+1268032,Syrphus teshikaganus,"Matsumura, 1918",species,invalid,Syrphus ribesii,Syrphus teshikaganus,Syrphinae,Syrphus,1918
+1268006,Syrphus tetragonus,"(Geoffroy, 1785)",species,invalid,Syrphus ribesii,Musca tetragonus,Syrphinae,Syrphus,1785
+1268039,Syrphus topiarius,"Meigen, 1822",species,invalid,Syrphus vitripennis,Syrphus topiarius,Syrphinae,Syrphus,1822
+1210948,Syrphus torvus,"Osten-Sacken, 1875",species,valid,,Syrphus torvus,Syrphinae,Syrphus,1875
+1268025,Syrphus tsukisappensis,"Matsumura, 1917",species,invalid,Syrphus ribesii,,Syrphinae,Syrphus,1917
+1220851,Syrphus unicolor,"Rondani, 1857",species,invalid,Melanostoma mellinum,Syrphus unicolor,Syrphinae,Melanostoma,1857
+1268004,Syrphus vacuus,"(Scopoli, 1763)",species,invalid,Syrphus ribesii,Musca vacuus,Syrphinae,Syrphus,1763
+1268033,Syrphus velox,"Matsumura, 1918",species,invalid,Syrphus ribesii,Syrphus velox,Syrphinae,Syrphus,1918
+1210949,Syrphus vitripennis,"Meigen, 1822",species,valid,,Syrphus vitripennis,Syrphinae,Syrphus,1822
+1268027,Syrphus yamahanensis,"Matsumura & Adachi, 1917",species,invalid,Syrphus ribesii,Syrphus yamahanensis,Syrphinae,Syrphus,1917
+1174982,Temnostoma,"Latreille, Le Peletier, Audinet-Serville & Guérin-Méneville, 1828",genus,valid,,Milesia (Temnostoma),Eristalinae,Temnostoma,1828
+1210951,Temnostoma bombylans,"(Fabricius, 1805)",species,valid,,Milesia bombylans,Eristalinae,Temnostoma,1805
+1210953,Temnostoma vespiforme,"(Linnaeus, 1758)",species,valid,,Musca vespiforme,Eristalinae,Temnostoma,1758
+1174981,Temnostomina,"Shannon, 1926",subtribe,valid,,,Eristalinae,,1926
+1305209,Toxomerini,,tribe,valid,,,Syrphinae,,
+1305210,Toxomerus,"Macquart, 1855",genus,valid,,,Syrphinae,Toxomerus,1855
+1305211,Toxomerus dispar,"(Fabricius, 1794)",species,valid,,Syrphus dispar,Syrphinae,Toxomerus,1794
+1211037,Trichopsomyia,"Williston, 1888",genus,valid,,Trichopsomyia,Pipizinae,Trichopsomyia,1888
+1434677,Trichopsomyia biguttata,"(Curtis, 1837)",species,invalid,Trichopsomyia flavitarsis,Pipiza biguttata,Pipizinae,Trichopsomyia,1837
+1479162,Trichopsomyia bipunctata,"(Strobl, 1880)",species,invalid,Trichopsomyia flavitarsis,Pipiza bipunctata,Pipizinae,Trichopsomyia,1880
+1434673,Trichopsomyia caerulescens,"(Macquart, 1829)",species,invalid,Trichopsomyia flavitarsis,Pipiza caerulescens,Pipizinae,Trichopsomyia,1829
+1211039,Trichopsomyia flavitarsis,"(Meigen, 1822)",species,valid,,Pipiza flavitarsis,Pipizinae,Trichopsomyia,1822
+1434674,Trichopsomyia fulvitarsis,"(Macquart, 1829)",species,invalid,Trichopsomyia flavitarsis,Pipiza fulvitarsis,Pipizinae,Trichopsomyia,1829
+1211043,Trichopsomyia joratensis,"Goeldlin de Tiefenau, 1997",species,valid,,Trichopsomyia joratensis,Pipizinae,Trichopsomyia,1997
+1434670,Trichopsomyia melancholica,"(Meigen, 1822)",species,invalid,Trichopsomyia flavitarsis,Pipiza melancholica,Pipizinae,Trichopsomyia,1822
+1221245,Trichopsomyia neuphritica,"(Rondani, 1868)",species,invalid,Trichopsomyia flavitarsis,Pipizella neuphritica,Pipizinae,Trichopsomyia,1868
+1211038,Trichopsomyia polita,,species,valid,,,Pipizinae,Trichopsomyia,
+1434679,Trichopsomyia ratzeburgi,"(Zetterstedt, 1843)",species,invalid,Trichopsomyia flavitarsis,Pipiza ratzeburgi,Pipizinae,Trichopsomyia,1843
+1434672,Trichopsomyia vitrea,"(Meigen, 1822)",species,invalid,Trichopsomyia flavitarsis,Pipiza vitrea,Pipizinae,Trichopsomyia,1822
+1211048,Triglyphus,"Loew, 1840",genus,valid,,Triglyphus,Pipizinae,Triglyphus,1840
+1211050,Triglyphus primus,"Loew, 1840",species,valid,,Triglyphus primus,Pipizinae,Triglyphus,1840
+1210922,Tropidia,"Meigen, 1822",genus,valid,,Tropidia,Eristalinae,Tropidia,1822
+1242044,Tropidia fasciata,"Meigen, 1822",species,valid,,Tropidia fasciata,Eristalinae,Tropidia,1822
+1242041,Tropidia milesiformis,"(Fallén, 1817)",species,invalid,Tropidia scita,Eristalis milesiformis,Eristalinae,Tropidia,1817
+1242050,Tropidia scita,"(Harris, 1780)",species,valid,,Musca scita,Eristalinae,Tropidia,1780
+1210921,Tropidiina,"Hull, 1949",subtribe,valid,,,Eristalinae,,1949
+1206968,Volucella,"Geoffroy, 1762",genus,valid,,Volucella,Eristalinae,Volucella,1762
+1211176,Volucella adulterina,"Rondani, 1865",species,invalid,Volucella bombylans,Volucella adulterina,Eristalinae,Volucella,1865
+1211174,Volucella alpicola,"Rondani, 1857",species,invalid,Volucella bombylans,Volucella alpicola,Eristalinae,Volucella,1857
+1211170,Volucella bombylans,"(Linnaeus, 1758)",species,valid,,Musca bombylans,Eristalinae,Volucella,1758
+1211177,Volucella hybrida,"Rondani, 1865",species,invalid,Volucella bombylans,,Eristalinae,Volucella,1865
+1211182,Volucella inanis,"(Linnaeus, 1758)",species,valid,,Musca inanis,Eristalinae,Volucella,1758
+1211179,Volucella incestuosa,"Rondani, 1865",species,invalid,Volucella bombylans,Volucella incestuosa,Eristalinae,Volucella,1865
+1211311,Volucella inflata,"(Fabricius, 1794)",species,valid,,Syrphus inflata,Eristalinae,Volucella,1794
+1234484,Volucella micans,"(Fabricius, 1794)",species,invalid,Volucella inanis,Syrphus micans,Eristalinae,Volucella,1794
+1211314,Volucella pellucens,"(Linnaeus, 1758)",species,valid,,Musca pellucens,Eristalinae,Volucella,1758
+1211175,Volucella proxima,"Rondani, 1857",species,invalid,Volucella bombylans,Volucella proxima,Eristalinae,Volucella,1857
+1211180,Volucella spuria,"Rondani, 1865",species,invalid,Volucella bombylans,Volucella spuria,Eristalinae,Volucella,1865
+1211322,Volucella valentina,"(Müller, 1766)",species,invalid,Volucella zonaria,Musca valentina,Eristalinae,Volucella,1766
+1211318,Volucella zonaria,"(Poda, 1761)",species,valid,,Conops zonaria,Eristalinae,Volucella,1761
+1206967,Volucellini,"Newman, 1834",tribe,valid,,,Eristalinae,,1834
+1211324,Xanthandrus,"Verrall, 1901",genus,valid,,Xanthandrus,Syrphinae,Xanthandrus,1901
+1211325,Xanthandrus comtus,"(Harris, 1780)",species,valid,,Musca comtus,Syrphinae,Xanthandrus,1780
+1220871,Xanthandrus hyalinatus,"(Fallén, 1817)",species,invalid,Xanthandrus comtus,Scaeva hyalinatus,Syrphinae,Xanthandrus,1817
+1278058,Xanthandrus quadriguttulus,"(Matsumura, 1911)",species,invalid,Xanthandrus comtus,Syrphus quadriguttulus,Syrphinae,Xanthandrus,1911
+1278063,Xanthandrus reductus,"(Čepelak, 1940)",species,invalid,Xanthandrus comtus,Epistrophe reductus,Syrphinae,Xanthandrus,1940
+1278065,Xanthandrus undulatus,"(Čepelak, 1940)",species,invalid,Xanthandrus comtus,Epistrophe undulatus,Syrphinae,Xanthandrus,1940
+1214493,Xanthogramma,"Schiner, 1860",genus,valid,,Xanthogramma,Syrphinae,Xanthogramma,1860
+1268746,Xanthogramma anteambulo,"(Harris, 1776)",species,invalid,Xanthogramma citrofasciatum,Musca anteambulo,Syrphinae,Xanthogramma,1776
+1268753,Xanthogramma bilobatum,"Szilády, 1940",species,invalid,Xanthogramma pedissequum,Xanthogramma ornatum var. bilobatum,Syrphinae,Xanthogramma,1940
+1214497,Xanthogramma citrofasciatum,"(De Geer, 1776)",species,valid,,Musca citrofasciatum,Syrphinae,Xanthogramma,1776
+1268750,Xanthogramma decoratum,"(Zetterstedt, 1843)",species,invalid,Xanthogramma pedissequum,Doros decoratum,Syrphinae,Xanthogramma,1843
+1214745,Xanthogramma dives,"(Rondani, 1857)",species,valid,,Syrphus dives,Syrphinae,Xanthogramma,1857
+1268754,Xanthogramma flavifrons,"Szilády, 1940",species,invalid,Xanthogramma pedissequum,Xanthogramma dives var. flavifrons,Syrphinae,Xanthogramma,1940
+1268758,Xanthogramma flavipleura,"Coe, 1957",species,invalid,Xanthogramma pedissequum,Xanthogramma pedissequum var. flavipleura,Syrphinae,Xanthogramma,1957
+1214685,Xanthogramma laetum,"(Fabricius, 1794)",species,valid,,Syrphus laetum,Syrphinae,Xanthogramma,1794
+1214845,Xanthogramma marginale,"(Loew, 1854)",species,valid,,Doros marginale,Syrphinae,Xanthogramma,1854
+1268748,Xanthogramma morenae,"Strobl, 1899",species,invalid,Xanthogramma marginale,Xanthogramma marginale var. morenae,Syrphinae,Xanthogramma,1899
+1268755,Xanthogramma nigripes,"Szilády, 1940",species,invalid,Xanthogramma pedissequum,Xanthogramma dives var. nigripes,Syrphinae,Xanthogramma,1940
+1268757,Xanthogramma nobilitatum,"Frey, 1946",species,invalid,Xanthogramma pedissequum,Xanthogramma ornatum var. nobilitatum,Syrphinae,Xanthogramma,1946
+1214741,Xanthogramma novum,"(Rondani, 1857)",species,invalid,Xanthogramma laetum,Lasiophthicus [sic] novus,Syrphinae,Xanthogramma,1857
+1214494,Xanthogramma ornatum,"(Meigen, 1822)",species,invalid,Xanthogramma pedissequum,Syrphus ornatum,Syrphinae,Xanthogramma,1822
+1214676,Xanthogramma pedissequum,"(Harris, 1776)",species,valid,,Musca pedissequum,Syrphinae,Xanthogramma,1776
+1268747,Xanthogramma philanthinum,"(Illiger, 1807)",species,invalid,Xanthogramma citrofasciatum,Scaeva philanthinum,Syrphinae,Xanthogramma,1807
+1268749,Xanthogramma pulchrum,"(Meigen, 1835)",species,invalid,Xanthogramma pedissequum,Syrphus pulchrum,Syrphinae,Xanthogramma,1835
+1214840,Xanthogramma stackelbergi,"Violovich, 1975",species,valid,,Xanthogramma stackelbergi,Syrphinae,Xanthogramma,1975
+1095733,Xylota,"Meigen, 1822",genus,valid,,Xylota,Eristalinae,Xylota,1822
+1211919,Xylota abiens,"Meigen, 1822",species,valid,,Xylota abiens,Eristalinae,Xylota,1822
+1211920,Xylota coeruleiventris,"Zetterstedt, 1838",species,valid,,Xylota coeruleiventris,Eristalinae,Xylota,1838
+1211921,Xylota florum,"(Fabricius, 1805)",species,valid,,Scaeva florum,Eristalinae,Xylota,1805
+1211923,Xylota ignava,"(Panzer, 1798)",species,valid,,Syrphus ignava,Eristalinae,Xylota,1798
+1211926,Xylota jakutorum,"Bagachanova, 1980",species,valid,,Xylota jakutorum,Eristalinae,Xylota,1980
+1211928,Xylota segnis,"(Linnaeus, 1758)",species,valid,,Musca segnis,Eristalinae,Xylota,1758
+1211918,Xylota sylvarum,"(Linnaeus, 1758)",species,valid,,Musca sylvarum,Eristalinae,Xylota,1758
+1211936,Xylota tarda,"Meigen, 1822",species,valid,,Xylota tarda,Eristalinae,Xylota,1822
+1211937,Xylota triangularis,"Zetterstedt, 1838",species,valid,,Xylota triangularis,Eristalinae,Xylota,1838
+1211940,Xylota xanthocnema,"Collin, 1939",species,valid,,Xylota xanthocnema,Eristalinae,Xylota,1939
+1174187,Xylotaeja,"Rondani, 1845",genus,invalid,Myolepta,Xylotaeja,Eristalinae,Myolepta,1845
+1095716,Xylotina,"Shannon, 1922",subtribe,valid,,Xylotinae,Eristalinae,,1922
+1172136,Zetterstedtia,"Rondani, 1845",genus,invalid,Mallota,Zetterstedtia,Eristalinae,Mallota,1845
+1243432,Zimaera,"Hippa, 1968",genus,invalid,Epistrophe,Meligramma (Zimaera),Syrphinae,Epistrophe,1968

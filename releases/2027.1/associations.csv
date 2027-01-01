@@ -1,0 +1,51 @@
+id,subject,subject_family,subject_order,relationship,object,object_family,object_order,references,reference_ids
+250326,"Aphis fabae Scopoli, 1763",Aphididae,Hemiptera,Phytophagous on,Euonymus europaeus Linnaeus,Celastraceae,Celastrales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250300,"Aphis grossulariae Kaltenbach, 1843",Aphididae,Hemiptera,Phytophagous on,Epilobium Linnaeus,,Myrtales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250324,"Brevicoryne brassicae (Linnaeus, 1758)",Aphididae,Hemiptera,Phytophagous on,Brassica oleracea Linnaeus,Brassicaceae,Brassicales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250294,"Cavariella Del Guercio, 1911",Aphididae,Hemiptera,Phytophagous on,Heracleum Linnaeus,Apiaceae,Apiales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250512,"Cheilosia (Taeniochilosia) caerulescens (Meigen, 1822)",Syrphidae,Diptera,Phytophagous on,Geum montanum Linnaeus,Rosaceae,Rosales,"d'Aguilar & Coutin, 1988:307",256395
+250511,"Cheilosia (Taeniochilosia) caerulescens (Meigen, 1822)",Syrphidae,Diptera,Phytophagous on,Sempervivum arachnoideum Linnaeus,Crassulaceae,Saxifragales,"d'Aguilar & Coutin, 1988:307",256395
+250510,"Cheilosia (Taeniochilosia) caerulescens (Meigen, 1822)",Syrphidae,Diptera,Phytophagous on,Sempervivum tectorum Linnaeus,Crassulaceae,Saxifragales,"d'Aguilar & Coutin, 1988:307",256395
+250513,"Cheilosia (Taeniochilosia) caerulescens (Meigen, 1822)",Syrphidae,Diptera,Phytophagous on,Solidago virgaurea Linnaeus,Asteraceae,Asterales,"d'Aguilar & Coutin, 1988:307",256395
+250514,"Cheilosia (Taeniochilosia) caerulescens (Meigen, 1822)",Syrphidae,Diptera,Phytophagous on,Tussilago farfara Linnaeus,Asteraceae,Asterales,"d'Aguilar & Coutin, 1988:307",256395
+251511,"Diplazon laetatorius (Fabricius, 1781)",Ichneumonidae,Hymenoptera,Parasitoid of,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,"Sommaggio, Burgio & Guerrieri, 2014:8",94881
+250325,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Aphis fabae Scopoli, 1763",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250299,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Aphis grossulariae Kaltenbach, 1843",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250322,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Brevicoryne brassicae (Linnaeus, 1758)",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250293,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Cavariella Del Guercio, 1911",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250321,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Eriosoma Leach, 1818",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250327,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Hyalopterus Koch, 1854",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250301,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Macrosiphum rosae (Linnaeus, 1758)",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250282,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Metopolophium dirhodum (Walker, 1849)",Aphididae,Hemiptera,"Tenhumberg, 1995 | Almohamad, Verheggen & Haubruge, 2009:473",256105 | 256112
+250329,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Rhopalosiphum Koch, 1854",Aphididae,Hemiptera,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250281,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,Predator of,"Sitobion avenae (Fabricius, 1775)",Aphididae,Hemiptera,"Tenhumberg, 1995",256105
+250323,"Eriosoma Leach, 1818",Aphididae,Hemiptera,Phytophagous on,Ulmus Linnaeus,Ulmaceae,Rosales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+324157,"FieldOccurrence 454046; af4e2ca4-01db-4a55-83b8-0a88c5e580a4, 227d209a-aa3e-4daf-8bb1-d2daf1b8ca9c, https://www.inaturalist.org/observations/25752691; iNaturalist; Provincia di Mantova; 25.v.2019; 50m leg. F. Cecere",Syrphidae,Diptera,Flower visitation,Rosa Linnaeus,Rosaceae,Rosales,,
+250328,"Hyalopterus Koch, 1854",Aphididae,Hemiptera,Phytophagous on,Phragmites australis (Cav.)Trin. ex Steud.,Poaceae,Poales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250824,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Aegopodium podagraria Linnaeus,Apiaceae,Apiales,"De Buck, 1990",258221
+250823,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Allium ursinum Linnaeus,Amaryllidaceae,Asparagales,"De Buck, 1990",258221
+250825,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Alnus Miller,Betulaceae,Fagales,"De Buck, 1990",258221
+250826,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Anemone Linnaeus,Ranunculaceae,Ranunculales,"De Buck, 1990",258221
+250827,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Bellis perennis Linnaeus,Asteraceae,Asterales,"De Buck, 1990",258221
+250829,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Calluna vulgaris (Linnaeus) Hull,Ericaceae,Ericales,"De Buck, 1990",258221
+250830,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Centaurea montana Linnaeus,Asteraceae,Asterales,"De Buck, 1990",258221
+250880,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Corylus avellana Linnaeus,Betulaceae,Fagales,"De Buck, 1990",258221
+250881,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Iris pumila Linnaeus,Iridaceae,Asparagales,"De Buck, 1990",258221
+250882,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Prunus spinosa,Rosaceae,Rosales,"De Buck, 1990",258221
+250884,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Ranunculus acris Linnaeus,Ranunculaceae,Ranunculales,"De Buck, 1990",258221
+250885,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Ranunculus ficaria Linnaeus,Ranunculaceae,Ranunculales,"De Buck, 1990",258221
+250883,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Ranunculus Linnaeus,Ranunculaceae,Ranunculales,"De Buck, 1990",258221
+250886,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Ranunculus repens Linnaeus,Ranunculaceae,Ranunculales,"De Buck, 1990",258221
+250888,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Salix caprea Linnaeus,Salicaceae,Malpighiales,"De Buck, 1990",258221
+250887,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Salix Linnaeus,Salicaceae,Malpighiales,"De Buck, 1990",258221
+250889,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Saxifraga Linnaeus,Saxifragaceae,Saxifragales,"De Buck, 1990",258221
+250890,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Silene Linnaeus,Caryophyllaceae,Caryophyllales,"De Buck, 1990",258221
+250891,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Sinapis arvensis,Brassicaceae,Brassicales,"De Buck, 1990",258221
+250892,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Solidago canadensis Linnaeus,Asteraceae,Asterales,"De Buck, 1990",258221
+250893,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Symphoricarpos albus (Linnaues) Blake,Caprifoliaceae,Dipsacales,"De Buck, 1990",258221
+250894,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Taraxacum Wiggers,Asteraceae,Asterales,"De Buck, 1990",258221
+250895,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Tussilago farfara Linnaeus,Asteraceae,Asterales,"De Buck, 1990",258221
+250896,"Lapposyrphus lapponicus (Zetterstedt, 1838)",Syrphidae,Diptera,Flower visitation,Viscum album Linnaeus,Santalalaceae,Santalales,"De Buck, 1990",258221
+250302,"Macrosiphum rosae (Linnaeus, 1758)",Aphididae,Hemiptera,Phytophagous on,Rosa Linnaeus,Rosaceae,Rosales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250330,"Rhopalosiphum Koch, 1854",Aphididae,Hemiptera,Phytophagous on,Prunus padus Linnaeus,Rosaceae,Rosales,"Almohamad, Verheggen & Haubruge, 2009:473",256112
+250280,"Syrphoctonus tarsatorius (Panzer, 1809)",Ichneumonidae,Hymenoptera,Parasitoid of,"Episyrphus balteatus (De Geer, 1776)",Syrphidae,Diptera,"Sommaggio, Burgio & Guerrieri, 2014:8",94881

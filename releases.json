@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "version": "2027.1",
+    "date": "2027-01-01",
+    "doi": "",
+    "counts": {
+      "subfamilies": 4,
+      "genera": 98,
+      "species": 631,
+      "subspecies": 0,
+      "invalid_names": 677,
+      "combinations": 1034,
+      "associated_taxa": 148,
+      "associations": 50,
+      "references": 574,
+      "occurrences": 5349
+    },
+    "per_subfamily": {
+      "Eristalinae": {
+        "genera": 55,
+        "species": 352
+      },
+      "Syrphinae": {
+        "genera": 34,
+        "species": 234
+      },
+      "Pipizinae": {
+        "genera": 8,
+        "species": 38
+      },
+      "Microdontinae": {
+        "genera": 1,
+        "species": 7
+      }
+    },
+    "occurrences": {
+      "records": 5349,
+      "other_records_in_archive": 0,
+      "georeferenced": 3811,
+      "species_with_records": 542,
+      "by_basis_of_record": {
+        "PreservedSpecimen": 5218,
+        "MaterialCitation": 127,
+        "HumanObservation": 4
+      },
+      "years": [
+        1884,
+        2026
+      ],
+      "archive_date": "2026-12-26"
+    },
+    "associations": {
+      "Phytophagous on": 13,
+      "Parasitoid of": 2,
+      "Predator of": 10,
+      "Flower visitation": 25
+    },
+    "changes": null,
+    "lists": null
+  }
+]

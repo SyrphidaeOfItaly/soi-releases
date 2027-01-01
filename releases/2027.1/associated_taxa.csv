@@ -1,0 +1,149 @@
+id,name,authorship,rank,status,valid_name,family,order
+1551532,Aegopodium,Linnaeus,genus,valid,,Apiaceae,Apiales
+1551533,Aegopodium podagraria,Linnaeus,species,valid,,Apiaceae,Apiales
+1551538,Allium,,genus,valid,,Amaryllidaceae,Asparagales
+1551539,Allium ursinum,Linnaeus,species,valid,,Amaryllidaceae,Asparagales
+1551542,Alnus,Miller,genus,valid,,Betulaceae,Fagales
+1551536,Amaryllidaceae,,family,valid,,Amaryllidaceae,Asparagales
+1551545,Anemone,Linnaeus,genus,valid,,Ranunculaceae,Ranunculales
+1095230,Animalia,"Linnaeus, 1758",kingdom,valid,,,
+1543250,Aphididae,"Latreille, 1802",family,valid,,Aphididae,Hemiptera
+1543253,Aphis,"Linnaeus, 1758",genus,valid,,Aphididae,Hemiptera
+1543469,Aphis fabae,"Scopoli, 1763",species,valid,,Aphididae,Hemiptera
+1543331,Aphis grossulariae,"Kaltenbach, 1843",species,valid,,Aphididae,Hemiptera
+1543342,Apiaceae,Lindley,family,valid,,Apiaceae,Apiales
+1543341,Apiales,Nakai,order,valid,,,Apiales
+1095231,Arthropoda,"Gravenhorst, 1843",phylum,valid,,,
+1174427,Ascia,"Scopoli, 1763",genus,valid,,Pieridae,Lepidoptera
+1551535,Asparagales,,order,valid,,,Asparagales
+1544126,Asteraceae,Martinov,family,valid,,Asteraceae,Asterales
+1544125,Asterales,Lindley,order,valid,,,Asterales
+1551546,Bellis,Linnaeus,genus,valid,,Asteraceae,Asterales
+1551548,Bellis perennis,Linnaeus,species,valid,,Asteraceae,Asterales
+1551541,Betulaceae,Gray,family,valid,,Betulaceae,Fagales
+1095927,Bibio,"Geoffroy, 1762",genus,valid,,Bibionidae,Diptera
+1095925,Bibionidae,"Fleming, 1821",family,valid,,Bibionidae,Diptera
+1100126,Bombyliidae,"Latreille, 1802",family,valid,,Bombyliidae,Diptera
+1100127,Bombylius,,genus,valid,,Bombyliidae,Diptera
+1543467,Brassica,Linnaeus,genus,valid,,Brassicaceae,Brassicales
+1543468,Brassica oleracea,Linnaeus,species,valid,,Brassicaceae,Brassicales
+1551886,Brassicaceae,Burnett,family,valid,,Brassicaceae,Brassicales
+1543466,Brassicales,Bromhead,order,valid,,,Brassicales
+1543464,Brevicoryne,"van der Goot, 1915",genus,valid,,Aphididae,Hemiptera
+1543465,Brevicoryne brassicae,"(Linnaeus, 1758)",species,valid,,Aphididae,Hemiptera
+1551551,Calluna,Salisb.,genus,valid,,Ericaceae,Ericales
+1551552,Calluna vulgaris,(Linnaeus) Hull,species,valid,,Ericaceae,Ericales
+1551891,Caprifoliaceae,Jussieu,family,valid,,Caprifoliaceae,Dipsacales
+1551884,Caryophyllaceae,Jussieu,family,valid,,Caryophyllaceae,Caryophyllales
+1551883,Caryophyllales,,order,valid,,,Caryophyllales
+1543340,Cavariella,"Del Guercio, 1911",genus,valid,,Aphididae,Hemiptera
+1543471,Celastraceae,Brown,family,valid,,Celastraceae,Celastrales
+1543470,Celastrales,Baskerville,order,valid,,,Celastrales
+1551553,Centaurea,Linnaeus,genus,valid,,Asteraceae,Asterales
+1551554,Centaurea montana,Linnaeus,species,valid,,Asteraceae,Asterales
+1096050,Ceria,"Scopoli, 1763",genus,valid,,Scatopsidae,Diptera
+1243435,Chironomidae,"Newman, 1834",family,valid,,Chironomidae,Diptera
+1243445,Chironomus,,genus,valid,,Chironomidae,Diptera
+1243529,Chloromyia,"Duncan, 1837",genus,valid,,Stratiomyidae,Diptera
+1243530,Chloromyia formosa,"(Scopoli, 1763)",species,valid,,Stratiomyidae,Diptera
+1174777,Cnemodon,"Schönherr, 1823",genus,valid,,Curculionidae,Coleoptera
+1174775,Coleoptera,"Linnaeus, 1758",order,valid,,,Coleoptera
+1095459,Conopidae,"Latreille, 1802",family,valid,,Conopidae,Diptera
+1095464,Conops,"Linnaeus, 1758",genus,valid,,Conopidae,Diptera
+1551867,Corylus,Linnaeus,genus,valid,,Betulaceae,Fagales
+1551868,Corylus avellana,Linnaeus,species,valid,,Betulaceae,Fagales
+1544119,Crassulaceae,Saint-Hilarie,family,valid,,Crassulaceae,Saxifragales
+1174776,Curculionidae,"Latreille, 1802",family,valid,,Curculionidae,Coleoptera
+1543260,Diplazon,"Nees, 1818",genus,valid,,Ichneumonidae,Hymenoptera
+1543261,Diplazon laetatorius,"(Fabricius, 1781)",species,valid,,Ichneumonidae,Hymenoptera
+1543259,Diplazontinae,"Viereck, 1918",subfamily,valid,,Ichneumonidae,Hymenoptera
+1551890,Dipsacales,,order,valid,,,Dipsacales
+1095234,Diptera,"Linnaeus, 1758",order,valid,,,Diptera
+1543339,Epilobium,Linnaeus,genus,valid,,,Myrtales
+1551550,Ericaceae,Jussieu,family,valid,,Ericaceae,Ericales
+1551549,Ericales,,order,valid,,,Ericales
+1543461,Eriosoma,"Leach, 1818",genus,valid,,Aphididae,Hemiptera
+1543472,Euonymus,Linnaeus,genus,valid,,Celastraceae,Celastrales
+1543473,Euonymus europaeus,Linnaeus,species,valid,,Celastraceae,Celastrales
+1551540,Fagales,,order,valid,,,Fagales
+1544123,Geum,Linnaeus,genus,valid,,Rosaceae,Rosales
+1544124,Geum montanum,Linnaeus,species,valid,,Rosaceae,Rosales
+1543249,Hemiptera,"Linnaeus, 1758",order,valid,,,Hemiptera
+1543343,Heracleum,Linnaeus,genus,valid,,Apiaceae,Apiales
+1095232,Hexapoda,"Latreille, 1825",subphylum,valid,,,
+1543474,Hyalopterus,"Koch, 1854",genus,valid,,Aphididae,Hemiptera
+1543257,Hymenoptera,"Linnaeus, 1758",order,valid,,,Hymenoptera
+1543258,Ichneumonidae,"Latreille, 1802",family,valid,,Ichneumonidae,Hymenoptera
+1095233,Insecta,"Linnaeus, 1758",class,valid,,,
+1551869,Iridaceae,Jussieu,family,valid,,Iridaceae,Asparagales
+1551870,Iris,Tournefort ex Linnaeus,genus,valid,,Iridaceae,Asparagales
+1551871,Iris pumila,Linnaeus,species,valid,,Iridaceae,Asparagales
+1174424,Lepidoptera,"Linnaeus, 1758",order,valid,,,Lepidoptera
+1543475,Liliopsida,,class,valid,,,
+1543368,Macrosiphum,"Passerini, 1860",genus,valid,,Aphididae,Hemiptera
+1543369,Macrosiphum rosae,"(Linnaeus, 1758)",species,valid,,Aphididae,Hemiptera
+1543336,Magnoliopsida,,class,valid,,,
+1551877,Malpighiales,,order,valid,,,Malpighiales
+1543255,Metopolophium,"Mordvilko, 1914",genus,valid,,Aphididae,Hemiptera
+1543256,Metopolophium dirhodum,"(Walker, 1849)",species,valid,,Aphididae,Hemiptera
+1100128,Mulio,"Latreille, 1797",genus,valid,,Bombyliidae,Diptera
+1095236,Musca,"Linnaeus, 1758",genus,valid,,Muscidae,Diptera
+1095631,Musca conica,"Gmelin, 1790",species,valid,,Muscidae,Diptera
+1174181,Musca luteola,"Scopoli, 1763",species,valid,,Muscidae,Diptera
+1095235,Muscidae,"Latreille, 1802",family,valid,,Muscidae,Diptera
+1543337,Myrtales,Jussieau ex Berchtold & J. Presl,order,valid,,,Myrtales
+1543478,Phragmites,Adans,genus,valid,,Poaceae,Poales
+1543479,Phragmites australis,(Cav.)Trin. ex Steud.,species,valid,,Poaceae,Poales
+1174426,Pieridae,"Duponchel, 1832",family,valid,,Pieridae,Lepidoptera
+1543165,Plantae,Copel,kingdom,valid,,,
+1543477,Poaceae,Barnhart,family,valid,,Poaceae,Poales
+1543476,Poales,Small,order,valid,,,Poales
+1543481,Prunus,Linnaeus,genus,valid,,Rosaceae,Rosales
+1543482,Prunus padus,Linnaeus,species,valid,,Rosaceae,Rosales
+1551872,Prunus spinosa,,species,valid,,Rosaceae,Rosales
+1551544,Ranunculaceae,Jussieu,family,valid,,Ranunculaceae,Ranunculales
+1551543,Ranunculales,,order,valid,,,Ranunculales
+1551873,Ranunculus,Linnaeus,genus,valid,,Ranunculaceae,Ranunculales
+1551874,Ranunculus acris,Linnaeus,species,valid,,Ranunculaceae,Ranunculales
+1551875,Ranunculus ficaria,Linnaeus,species,valid,,Ranunculaceae,Ranunculales
+1551876,Ranunculus repens,Linnaeus,species,valid,,Ranunculaceae,Ranunculales
+1543480,Rhopalosiphum,"Koch, 1854",genus,valid,,Aphididae,Hemiptera
+1543372,Rosa,Linnaeus,genus,valid,,Rosaceae,Rosales
+1543371,Rosaceae,Jussieu,family,valid,,Rosaceae,Rosales
+1543370,Rosales,Berchtold & J. Presl,order,valid,,,Rosales
+1551878,Salicaceae,Mirbel,family,valid,,Salicaceae,Malpighiales
+1551879,Salix,Linnaeus,genus,valid,,Salicaceae,Malpighiales
+1551880,Salix caprea,Linnaeus,species,valid,,Salicaceae,Malpighiales
+1551896,Santalalaceae,Brown,family,valid,,Santalalaceae,Santalales
+1551895,Santalales,,order,valid,,,Santalales
+1551882,Saxifraga,Linnaeus,genus,valid,,Saxifragaceae,Saxifragales
+1551881,Saxifragaceae,Jussieu,family,valid,,Saxifragaceae,Saxifragales
+1544118,Saxifragales,Berchtold and Presl,order,valid,,,Saxifragales
+1096049,Scatopsidae,"Newman, 1834",family,valid,,Scatopsidae,Diptera
+1544120,Sempervivum,Linnaeus,genus,valid,,Crassulaceae,Saxifragales
+1544122,Sempervivum arachnoideum,Linnaeus,species,valid,,Crassulaceae,Saxifragales
+1544121,Sempervivum tectorum,Linnaeus,species,valid,,Crassulaceae,Saxifragales
+1551885,Silene,Linnaeus,genus,valid,,Caryophyllaceae,Caryophyllales
+1551887,Sinapis,Linnaeus,genus,valid,,Brassicaceae,Brassicales
+1551888,Sinapis arvensis,,species,valid,,Brassicaceae,Brassicales
+1543251,Sitobion,"Mordvilko, 1914",genus,valid,,Aphididae,Hemiptera
+1543252,Sitobion avenae,"(Fabricius, 1775)",species,valid,,Aphididae,Hemiptera
+1544127,Solidago,Linnaeus,genus,valid,,Asteraceae,Asterales
+1551889,Solidago canadensis,Linnaeus,species,valid,,Asteraceae,Asterales
+1544128,Solidago virgaurea,Linnaeus,species,valid,,Asteraceae,Asterales
+1243446,Stackelbergina,"Shilova & Zelentsov, 1978",genus,valid,,Chironomidae,Diptera
+1243528,Stratiomyidae,"Latreille, 1802",family,valid,,Stratiomyidae,Diptera
+1551892,Symphoricarpos,Duhamel,genus,valid,,Caprifoliaceae,Dipsacales
+1551893,Symphoricarpos albus,(Linnaues) Blake,species,valid,,Caprifoliaceae,Dipsacales
+1543263,Syrphoctonus,"Förster, 1869",genus,valid,,Ichneumonidae,Hymenoptera
+1543264,Syrphoctonus tarsatorius,"(Panzer, 1809)",species,valid,,Ichneumonidae,Hymenoptera
+1551894,Taraxacum,Wiggers,genus,valid,,Asteraceae,Asterales
+1174185,Thereva,"Latreille, 1797",genus,valid,,Therevidae,Diptera
+1174183,Therevidae,"Burmeister, 1837",family,valid,,Therevidae,Diptera
+1543334,Tracheophyta,,phylum,valid,,,
+1544129,Tussilago,Linnaeus,genus,valid,,Asteraceae,Asterales
+1544130,Tussilago farfara,Linnaeus,species,valid,,Asteraceae,Asterales
+1543462,Ulmaceae,Mirbel,family,valid,,Ulmaceae,Rosales
+1543463,Ulmus,Linnaeus,genus,valid,,Ulmaceae,Rosales
+1551897,Viscum,Linnaeus,genus,valid,,Santalalaceae,Santalales
+1551898,Viscum album,Linnaeus,species,valid,,Santalalaceae,Santalales
